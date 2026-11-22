@@ -1,0 +1,66 @@
+name: Garmin-Daten aktualisieren
+
+# Erste Version: nur manuell startbar ("Run workflow" im Actions-Tab).
+# Den Zeitplan erst aktivieren, wenn der Verbindungstest grün ist
+# und die Skripte in scripts/ existieren.
+on:
+  workflow_dispatch:
+  # schedule:
+  #   - cron: "0 5 * * *"   # täglich um 05:00 UTC
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: Verbindungstest Garmin (nur Statuscode, kein Token in der Ausgabe)
+        env:
+          GARMIN_PERSONAL_API_KEY: ${{ secrets.GARMIN_API }}
+        run: |
+          if [ -z "$GARMIN_PERSONAL_API_KEY" ]; then
+            echo "Das Secret GARMIN_API fehlt oder ist leer."
+            exit 1
+          fi
+          code=$(curl -s -o /dev/null -w "%{http_code}" -X POST \
+            'https://personal.connectapi.garmin.com/personalapitoken-service/personal-api/personal-api-key/token' \
+            -H "Authorization: ApiKey $GARMIN_PERSONAL_API_KEY")
+          echo "Statuscode der Token-Anfrage: $code"
+          if [ "$code" -lt 200 ] || [ "$code" -ge 300 ]; then
+            echo "Token-Anfrage fehlgeschlagen. Schluessel abgelaufen oder falsch eingetragen?"
+            exit 1
+          fi
+
+      - name: Python einrichten
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Daten holen und berechnen (nur wenn die Skripte vorhanden sind)
+        env:
+          GARMIN_PERSONAL_API_KEY: ${{ secrets.GARMIN_API }}
+        run: |
+          if [ -f scripts/fetch_garmin.py ] && [ -f scripts/compute.py ]; then
+            python scripts/fetch_garmin.py
+            python scripts/compute.py
+          else
+            echo "scripts/fetch_garmin.py und scripts/compute.py sind noch nicht vorhanden. Schritt uebersprungen."
+          fi
+
+      - name: Geaenderte Daten committen
+        run: |
+          git config user.name "dashboard-bot"
+          git config user.email "dashboard-bot@users.noreply.github.com"
+          if [ -d data ]; then
+            git add data
+          fi
+          if git diff --cached --quiet; then
+            echo "Keine Aenderungen an den Daten."
+          else
+            git commit -m "Daten aktualisiert"
+            git push
+          fi
