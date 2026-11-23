@@ -92,7 +92,9 @@ def get_token(api_key):
         TOKEN_URL,
         data=b"",
         method="POST",
-        headers={"Authorization": "ApiKey " + api_key, "Accept": "application/json"},
+        # Accept bewusst "*/*": Garmin antwortet auf "application/json" mit 406,
+        # der curl-Test (ohne Accept-Header) lief dagegen durch.
+        headers={"Authorization": "ApiKey " + api_key, "Accept": "*/*"},
     )
     body = http_call(req, "Token-Anfrage")
     try:
