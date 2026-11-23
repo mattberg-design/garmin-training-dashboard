@@ -77,12 +77,12 @@
   "qualifyingDive": false,
   "activityUUID": "f2be6567-9ff3-4153-83e1-0ac93871513b",
   "decoDive": false,
-  "elevationCorrected": false,
   "pr": false,
-  "manualActivity": false,
-  "autoCalcCalories": false,
+  "parent": false,
   "favorite": false,
-  "parent": false
+  "elevationCorrected": false,
+  "autoCalcCalories": false,
+  "manualActivity": false
  },
  {
   "activityId": 25153353137,
@@ -193,12 +193,12 @@
   "avgStandingPower": 318.0,
   "avgSeatedPower": 225.0,
   "decoDive": false,
-  "elevationCorrected": false,
   "pr": false,
-  "manualActivity": false,
-  "autoCalcCalories": false,
+  "parent": false,
   "favorite": false,
-  "parent": false
+  "elevationCorrected": false,
+  "autoCalcCalories": false,
+  "manualActivity": false
  },
  {
   "activityId": 24953395111,
@@ -274,12 +274,12 @@
   "qualifyingDive": false,
   "activityUUID": "0120881e-463b-4f9d-85a1-e353e1f8189e",
   "decoDive": false,
-  "elevationCorrected": false,
   "pr": false,
-  "manualActivity": false,
-  "autoCalcCalories": false,
+  "parent": false,
   "favorite": false,
-  "parent": false
+  "elevationCorrected": false,
+  "autoCalcCalories": false,
+  "manualActivity": false
  },
  {
   "activityId": 24421515018,
@@ -358,12 +358,12 @@
   "qualifyingDive": false,
   "activityUUID": "1f1d0b24-5d21-4da3-957e-f6f10c399fef",
   "decoDive": false,
-  "elevationCorrected": false,
   "pr": false,
-  "manualActivity": false,
-  "autoCalcCalories": false,
+  "parent": false,
   "favorite": false,
-  "parent": false
+  "elevationCorrected": false,
+  "autoCalcCalories": false,
+  "manualActivity": false
  },
  {
   "activityId": 22946342148,
@@ -479,13 +479,13 @@
   "endTimeGMT": "2026-05-20 10:57:09",
   "qualifyingDive": false,
   "activityUUID": "6a2bf5d7-62ae-4ee8-9922-d30ba21b5839",
-  "decoDive": false,
-  "elevationCorrected": false,
-  "pr": false,
-  "manualActivity": false,
-  "autoCalcCalories": false,
   "favorite": false,
-  "parent": false
+  "elevationCorrected": false,
+  "autoCalcCalories": false,
+  "decoDive": false,
+  "parent": false,
+  "pr": false,
+  "manualActivity": false
  },
  {
   "activityId": 22403989104,
@@ -557,12 +557,12 @@
   "endTimeGMT": "2026-04-04 11:38:05",
   "qualifyingDive": false,
   "activityUUID": "ad6fffc6-7376-484d-9a71-502f1a1343b0",
-  "decoDive": false,
-  "elevationCorrected": false,
-  "pr": false,
-  "manualActivity": false,
-  "autoCalcCalories": false,
   "favorite": false,
-  "parent": false
+  "elevationCorrected": false,
+  "autoCalcCalories": false,
+  "decoDive": false,
+  "parent": false,
+  "pr": false,
+  "manualActivity": false
  }
 ]
