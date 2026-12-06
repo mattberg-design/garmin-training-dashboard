@@ -28,7 +28,7 @@ SHOES_FILE = os.environ.get("SHOES_FILE", os.path.join("data", "shoes.json"))
 
 # Garmin-Feld fuer die Zeit: "duration" (Timerzeit, wie "Zeit" im CSV-Export)
 # oder "movingDuration" (ohne Pausen).
-DAUER_FELD = "duration"
+DAUER_FELD = "movingDuration"
 SCHUH_SICHTBAR_TAGE = 90
 K4_TAGE = 28
 
