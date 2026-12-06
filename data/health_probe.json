@@ -1,0 +1,1628 @@
+{
+ "schlaf_tage": {
+  "variante": "/sleep-service/sleep/dailySleepSummariesByDate?startDate={a}&endDate={b}",
+  "status": 200,
+  "antwort": "Liste mit 7 Eintraegen",
+  "felder": {
+   "[].autoSleepEndTimestampGMT": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "[].autoSleepStartTimestampGMT": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "[].awakeSleepSeconds": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "[].calendarDate": {
+    "gefuellt": 7,
+    "typen": [
+     "str"
+    ]
+   },
+   "[].deepSleepSeconds": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "[].deviceRemCapable": {
+    "gefuellt": 7,
+    "typen": [
+     "bool"
+    ]
+   },
+   "[].id": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "[].lightSleepSeconds": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "[].napTimeSeconds": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "[].remSleepSeconds": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "[].retro": {
+    "gefuellt": 7,
+    "typen": [
+     "bool"
+    ]
+   },
+   "[].sleepEndTimestampGMT": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "[].sleepEndTimestampLocal": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "[].sleepQualityTypePK": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "[].sleepResultTypePK": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "[].sleepStartTimestampGMT": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "[].sleepStartTimestampLocal": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "[].sleepTimeSeconds": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "[].sleepWindowConfirmationType": {
+    "gefuellt": 7,
+    "typen": [
+     "str"
+    ]
+   },
+   "[].sleepWindowConfirmed": {
+    "gefuellt": 7,
+    "typen": [
+     "bool"
+    ]
+   },
+   "[].unmeasurableSleepSeconds": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "[].userProfilePK": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   }
+  }
+ },
+ "schlaf_detail": {
+  "variante": "/sleep-service/sleep/dailySleep?date={d}",
+  "status": 200,
+  "antwort": "dict",
+  "felder": {
+   "autoSleepEndTimestampGMT": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "autoSleepStartTimestampGMT": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "awakeSleepSeconds": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "calendarDate": {
+    "gefuellt": 1,
+    "typen": [
+     "str"
+    ]
+   },
+   "deepSleepSeconds": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "deviceRemCapable": {
+    "gefuellt": 1,
+    "typen": [
+     "bool"
+    ]
+   },
+   "id": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "lightSleepSeconds": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "napTimeSeconds": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "remSleepSeconds": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "retro": {
+    "gefuellt": 1,
+    "typen": [
+     "bool"
+    ]
+   },
+   "sleepEndTimestampGMT": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "sleepEndTimestampLocal": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "sleepQualityTypePK": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "sleepResultTypePK": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "sleepStartTimestampGMT": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "sleepStartTimestampLocal": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "sleepTimeSeconds": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "sleepWindowConfirmationType": {
+    "gefuellt": 1,
+    "typen": [
+     "str"
+    ]
+   },
+   "sleepWindowConfirmed": {
+    "gefuellt": 1,
+    "typen": [
+     "bool"
+    ]
+   },
+   "unmeasurableSleepSeconds": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "userProfilePK": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   }
+  }
+ },
+ "herzfrequenz_tag": {
+  "variante": "/wellness-service/wellness/dailyHeartRate?date={d}",
+  "status": 200,
+  "antwort": "dict",
+  "felder": {
+   "calendarDate": {
+    "gefuellt": 1,
+    "typen": [
+     "str"
+    ]
+   },
+   "endTimestampGMT": {
+    "gefuellt": 1,
+    "typen": [
+     "str"
+    ]
+   },
+   "endTimestampLocal": {
+    "gefuellt": 1,
+    "typen": [
+     "str"
+    ]
+   },
+   "heartRateValueDescriptors": {
+    "gefuellt": 1,
+    "typen": [
+     "list"
+    ]
+   },
+   "heartRateValueDescriptors.[].index": {
+    "gefuellt": 2,
+    "typen": [
+     "int"
+    ]
+   },
+   "heartRateValueDescriptors.[].key": {
+    "gefuellt": 2,
+    "typen": [
+     "str"
+    ]
+   },
+   "heartRateValues": {
+    "gefuellt": 1,
+    "typen": [
+     "list"
+    ]
+   },
+   "lastSevenDaysAvgRestingHeartRate": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "maxHeartRate": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "minHeartRate": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "restingHeartRate": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "startTimestampGMT": {
+    "gefuellt": 1,
+    "typen": [
+     "str"
+    ]
+   },
+   "startTimestampLocal": {
+    "gefuellt": 1,
+    "typen": [
+     "str"
+    ]
+   },
+   "userProfilePK": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   }
+  }
+ },
+ "tageszusammenfassung": {
+  "variante": "/usersummary-service/usersummary/daily?calendarDate={d}",
+  "status": 200,
+  "antwort": "dict",
+  "felder": {
+   "abnormalHeartRateAlertsCount": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "activeKilocalories": {
+    "gefuellt": 1,
+    "typen": [
+     "float"
+    ]
+   },
+   "activeSeconds": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "activityStressDuration": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "activityStressPercentage": {
+    "gefuellt": 1,
+    "typen": [
+     "float"
+    ]
+   },
+   "averageMonitoringEnvironmentAltitude": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "averageSpo2": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "averageStressLevel": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "bmrKilocalories": {
+    "gefuellt": 1,
+    "typen": [
+     "float"
+    ]
+   },
+   "bodyBatteryAtWakeTime": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "bodyBatteryChargedValue": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "bodyBatteryDrainedValue": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "bodyBatteryDuringSleep": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "bodyBatteryHighestValue": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "bodyBatteryLowestValue": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "bodyBatteryMostRecentValue": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "bodyBatteryVersion": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "calendarDate": {
+    "gefuellt": 1,
+    "typen": [
+     "str"
+    ]
+   },
+   "consumedKilocalories": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "dailyStepGoal": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "durationInMilliseconds": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "floorsAscended": {
+    "gefuellt": 1,
+    "typen": [
+     "float"
+    ]
+   },
+   "floorsAscendedInMeters": {
+    "gefuellt": 1,
+    "typen": [
+     "float"
+    ]
+   },
+   "floorsDescended": {
+    "gefuellt": 1,
+    "typen": [
+     "float"
+    ]
+   },
+   "floorsDescendedInMeters": {
+    "gefuellt": 1,
+    "typen": [
+     "float"
+    ]
+   },
+   "highStressDuration": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "highStressPercentage": {
+    "gefuellt": 1,
+    "typen": [
+     "float"
+    ]
+   },
+   "highlyActiveSeconds": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "includesActivityData": {
+    "gefuellt": 1,
+    "typen": [
+     "bool"
+    ]
+   },
+   "includesCalorieConsumedData": {
+    "gefuellt": 1,
+    "typen": [
+     "bool"
+    ]
+   },
+   "includesWellnessData": {
+    "gefuellt": 1,
+    "typen": [
+     "bool"
+    ]
+   },
+   "intensityMinutesGoal": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "lastSevenDaysAvgRestingHeartRate": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "lastSyncTimestampGMT": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "latestSpo2": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "latestSpo2ReadingTimeGmt": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "latestSpo2ReadingTimeLocal": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "lowStressDuration": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "lowStressPercentage": {
+    "gefuellt": 1,
+    "typen": [
+     "float"
+    ]
+   },
+   "lowestSpo2": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "maxAvgHeartRate": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "maxHeartRate": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "maxStressLevel": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "measurableAsleepDuration": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "measurableAwakeDuration": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "mediumStressDuration": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "mediumStressPercentage": {
+    "gefuellt": 1,
+    "typen": [
+     "float"
+    ]
+   },
+   "minAvgHeartRate": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "minHeartRate": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "moderateIntensityMinutes": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "netCalorieGoal": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "remainingKilocalories": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "restStressDuration": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "restStressPercentage": {
+    "gefuellt": 1,
+    "typen": [
+     "float"
+    ]
+   },
+   "restingHeartRate": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "sedentarySeconds": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "sleepingSeconds": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "source": {
+    "gefuellt": 1,
+    "typen": [
+     "str"
+    ]
+   },
+   "stressDuration": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "stressPercentage": {
+    "gefuellt": 1,
+    "typen": [
+     "float"
+    ]
+   },
+   "stressQualifier": {
+    "gefuellt": 1,
+    "typen": [
+     "str"
+    ]
+   },
+   "totalDistanceMeters": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "totalKilocalories": {
+    "gefuellt": 1,
+    "typen": [
+     "float"
+    ]
+   },
+   "totalSteps": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "totalStressDuration": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "uncategorizedStressDuration": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "uncategorizedStressPercentage": {
+    "gefuellt": 1,
+    "typen": [
+     "float"
+    ]
+   },
+   "userDailySummaryId": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "userFloorsAscendedGoal": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "userProfileId": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "uuid": {
+    "gefuellt": 1,
+    "typen": [
+     "str"
+    ]
+   },
+   "vigorousIntensityMinutes": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "wellnessDescription": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "wellnessDistanceMeters": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "wellnessEndTimeGmt": {
+    "gefuellt": 1,
+    "typen": [
+     "str"
+    ]
+   },
+   "wellnessEndTimeLocal": {
+    "gefuellt": 1,
+    "typen": [
+     "str"
+    ]
+   },
+   "wellnessStartTimeGmt": {
+    "gefuellt": 1,
+    "typen": [
+     "str"
+    ]
+   },
+   "wellnessStartTimeLocal": {
+    "gefuellt": 1,
+    "typen": [
+     "str"
+    ]
+   }
+  }
+ },
+ "tageszusammenfassungen_v2": {
+  "variante": "/usersummary-service/v2/dailysummaries?startDate={a}&endDate={b}",
+  "status": 200,
+  "antwort": "dict",
+  "felder": {
+   "data": {
+    "gefuellt": 1,
+    "typen": [
+     "list"
+    ]
+   },
+   "data.[].bodyBattery": {
+    "gefuellt": 0,
+    "typen": [
+     "dict"
+    ]
+   },
+   "data.[].calendarDate": {
+    "gefuellt": 7,
+    "typen": [
+     "str"
+    ]
+   },
+   "data.[].calories": {
+    "gefuellt": 7,
+    "typen": [
+     "dict"
+    ]
+   },
+   "data.[].calories.burnedActive": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "data.[].calories.burnedResting": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "data.[].calories.burnedTotal": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "data.[].heartRate": {
+    "gefuellt": 7,
+    "typen": [
+     "dict"
+    ]
+   },
+   "data.[].heartRate.maxValue": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "data.[].heartRate.minValue": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "data.[].heartRate.restingValue": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "data.[].hydration": {
+    "gefuellt": 0,
+    "typen": [
+     "dict"
+    ]
+   },
+   "data.[].includesActivityData": {
+    "gefuellt": 7,
+    "typen": [
+     "bool"
+    ]
+   },
+   "data.[].includesWellnessData": {
+    "gefuellt": 7,
+    "typen": [
+     "bool"
+    ]
+   },
+   "data.[].intensityMinutes": {
+    "gefuellt": 7,
+    "typen": [
+     "dict"
+    ]
+   },
+   "data.[].intensityMinutes.goal": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "data.[].intensityMinutes.moderate": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "data.[].intensityMinutes.vigorous": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "data.[].jetLag": {
+    "gefuellt": 0,
+    "typen": [
+     "dict"
+    ]
+   },
+   "data.[].movement": {
+    "gefuellt": 7,
+    "typen": [
+     "dict"
+    ]
+   },
+   "data.[].movement.floorsAscended": {
+    "gefuellt": 7,
+    "typen": [
+     "dict"
+    ]
+   },
+   "data.[].movement.floorsDescended": {
+    "gefuellt": 7,
+    "typen": [
+     "dict"
+    ]
+   },
+   "data.[].movement.pushes": {
+    "gefuellt": 0,
+    "typen": [
+     "dict"
+    ]
+   },
+   "data.[].movement.steps": {
+    "gefuellt": 7,
+    "typen": [
+     "dict"
+    ]
+   },
+   "data.[].pulseOx": {
+    "gefuellt": 0,
+    "typen": [
+     "dict"
+    ]
+   },
+   "data.[].respiration": {
+    "gefuellt": 0,
+    "typen": [
+     "dict"
+    ]
+   },
+   "data.[].source": {
+    "gefuellt": 7,
+    "typen": [
+     "str"
+    ]
+   },
+   "data.[].stress": {
+    "gefuellt": 7,
+    "typen": [
+     "dict"
+    ]
+   },
+   "data.[].stress.activityDurationInMillis": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "data.[].stress.activityProportion": {
+    "gefuellt": 7,
+    "typen": [
+     "float"
+    ]
+   },
+   "data.[].stress.avgLevel": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "data.[].stress.highStressDurationInMillis": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "data.[].stress.highStressProportion": {
+    "gefuellt": 7,
+    "typen": [
+     "float"
+    ]
+   },
+   "data.[].stress.lowStressDurationInMillis": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "data.[].stress.lowStressProportion": {
+    "gefuellt": 7,
+    "typen": [
+     "float"
+    ]
+   },
+   "data.[].stress.maxLevel": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "data.[].stress.mediumStressDurationInMillis": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "data.[].stress.mediumStressProportion": {
+    "gefuellt": 7,
+    "typen": [
+     "float"
+    ]
+   },
+   "data.[].stress.qualifier": {
+    "gefuellt": 7,
+    "typen": [
+     "str"
+    ]
+   },
+   "data.[].stress.restDurationInMillis": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "data.[].stress.restProportion": {
+    "gefuellt": 7,
+    "typen": [
+     "float"
+    ]
+   },
+   "data.[].stress.totalDurationInMillis": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "data.[].stress.uncategorizedDurationInMillis": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "data.[].stress.uncategorizedProportion": {
+    "gefuellt": 7,
+    "typen": [
+     "float"
+    ]
+   },
+   "data.[].userProfilePk": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "data.[].uuid": {
+    "gefuellt": 7,
+    "typen": [
+     "str"
+    ]
+   },
+   "data.[].wellnessChronology": {
+    "gefuellt": 7,
+    "typen": [
+     "dict"
+    ]
+   },
+   "data.[].wellnessChronology.endTimestampGmt": {
+    "gefuellt": 7,
+    "typen": [
+     "str"
+    ]
+   },
+   "data.[].wellnessChronology.endTimestampLocal": {
+    "gefuellt": 7,
+    "typen": [
+     "str"
+    ]
+   },
+   "data.[].wellnessChronology.startTimestampGmt": {
+    "gefuellt": 7,
+    "typen": [
+     "str"
+    ]
+   },
+   "data.[].wellnessChronology.startTimestampLocal": {
+    "gefuellt": 7,
+    "typen": [
+     "str"
+    ]
+   },
+   "data.[].wellnessChronology.totalDurationInMillis": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   }
+  }
+ },
+ "stress": {
+  "variante": "/usersummary-service/stats/stress/daily/{a}/{b}",
+  "status": 200,
+  "antwort": "Liste mit 7 Eintraegen",
+  "felder": {
+   "[].calendarDate": {
+    "gefuellt": 7,
+    "typen": [
+     "str"
+    ]
+   },
+   "[].values": {
+    "gefuellt": 7,
+    "typen": [
+     "dict"
+    ]
+   },
+   "[].values.highStressDuration": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "[].values.lowStressDuration": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "[].values.mediumStressDuration": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "[].values.overallStressLevel": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "[].values.restStressDuration": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   }
+  }
+ },
+ "schritte": {
+  "variante": "/usersummary-service/stats/steps/daily/{a}/{b}",
+  "status": 200,
+  "antwort": "Liste mit 7 Eintraegen",
+  "felder": {
+   "[].calendarDate": {
+    "gefuellt": 7,
+    "typen": [
+     "str"
+    ]
+   },
+   "[].stepGoal": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "[].totalDistance": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   },
+   "[].totalSteps": {
+    "gefuellt": 7,
+    "typen": [
+     "int"
+    ]
+   }
+  }
+ },
+ "body_battery": {
+  "variante": "/wellness-service/wellness/bodyBattery/reports/daily?startDate={a}&endDate={b}",
+  "status": 200,
+  "antwort": "Liste mit 7 Eintraegen",
+  "felder": {
+   "[].bodyBatteryValueDescriptorDTOList": {
+    "gefuellt": 7,
+    "typen": [
+     "list"
+    ]
+   },
+   "[].bodyBatteryValueDescriptorDTOList.[].bodyBatteryValueDescriptorIndex": {
+    "gefuellt": 14,
+    "typen": [
+     "int"
+    ]
+   },
+   "[].bodyBatteryValueDescriptorDTOList.[].bodyBatteryValueDescriptorKey": {
+    "gefuellt": 14,
+    "typen": [
+     "str"
+    ]
+   },
+   "[].bodyBatteryValuesArray": {
+    "gefuellt": 7,
+    "typen": [
+     "list"
+    ]
+   },
+   "[].charged": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "[].date": {
+    "gefuellt": 7,
+    "typen": [
+     "str"
+    ]
+   },
+   "[].drained": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "[].endTimestampGMT": {
+    "gefuellt": 7,
+    "typen": [
+     "str"
+    ]
+   },
+   "[].endTimestampLocal": {
+    "gefuellt": 7,
+    "typen": [
+     "str"
+    ]
+   },
+   "[].startTimestampGMT": {
+    "gefuellt": 7,
+    "typen": [
+     "str"
+    ]
+   },
+   "[].startTimestampLocal": {
+    "gefuellt": 7,
+    "typen": [
+     "str"
+    ]
+   }
+  }
+ },
+ "vo2max": {
+  "variante": "/metrics-service/metrics/maxmet/daily/{a}/{b}",
+  "status": 200,
+  "antwort": "Liste mit 3 Eintraegen",
+  "felder": {
+   "[].cycling": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "[].generic": {
+    "gefuellt": 3,
+    "typen": [
+     "dict"
+    ]
+   },
+   "[].generic.calendarDate": {
+    "gefuellt": 3,
+    "typen": [
+     "str"
+    ]
+   },
+   "[].generic.sport": {
+    "gefuellt": 3,
+    "typen": [
+     "str"
+    ]
+   },
+   "[].generic.subSport": {
+    "gefuellt": 3,
+    "typen": [
+     "str"
+    ]
+   },
+   "[].generic.vo2MaxPreciseValue": {
+    "gefuellt": 3,
+    "typen": [
+     "float"
+    ]
+   },
+   "[].generic.vo2MaxValue": {
+    "gefuellt": 3,
+    "typen": [
+     "float"
+    ]
+   }
+  }
+ },
+ "fitnessalter": {
+  "variante": "/fitnessage-service/fitnessage/v2/{d}",
+  "status": 200,
+  "antwort": "dict",
+  "felder": {
+   "invalidReason": {
+    "gefuellt": 1,
+    "typen": [
+     "str"
+    ]
+   }
+  }
+ },
+ "gewicht": {
+  "variante": "/weight-service/weight/range/{a}/{b}",
+  "status": 200,
+  "antwort": "dict",
+  "felder": {
+   "dailyWeightSummaries": {
+    "gefuellt": 0,
+    "typen": [
+     "list"
+    ]
+   },
+   "nextDateWeight": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "previousDateWeight": {
+    "gefuellt": 1,
+    "typen": [
+     "dict"
+    ]
+   },
+   "previousDateWeight.bmi": {
+    "gefuellt": 1,
+    "typen": [
+     "float"
+    ]
+   },
+   "previousDateWeight.bodyFat": {
+    "gefuellt": 1,
+    "typen": [
+     "float"
+    ]
+   },
+   "previousDateWeight.bodyWater": {
+    "gefuellt": 1,
+    "typen": [
+     "float"
+    ]
+   },
+   "previousDateWeight.boneMass": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "previousDateWeight.calendarDate": {
+    "gefuellt": 1,
+    "typen": [
+     "str"
+    ]
+   },
+   "previousDateWeight.date": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "previousDateWeight.metabolicAge": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "previousDateWeight.muscleMass": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "previousDateWeight.physiqueRating": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "previousDateWeight.timestampGMT": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "previousDateWeight.visceralFat": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "previousDateWeight.weight": {
+    "gefuellt": 1,
+    "typen": [
+     "float"
+    ]
+   },
+   "previousDateWeight.weightDelta": {
+    "gefuellt": 1,
+    "typen": [
+     "float"
+    ]
+   },
+   "totalAverage": {
+    "gefuellt": 1,
+    "typen": [
+     "dict"
+    ]
+   },
+   "totalAverage.bmi": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "totalAverage.bodyFat": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "totalAverage.bodyWater": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "totalAverage.boneMass": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "totalAverage.from": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "totalAverage.metabolicAge": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "totalAverage.muscleMass": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "totalAverage.physiqueRating": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "totalAverage.until": {
+    "gefuellt": 1,
+    "typen": [
+     "int"
+    ]
+   },
+   "totalAverage.visceralFat": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   },
+   "totalAverage.weight": {
+    "gefuellt": 0,
+    "typen": [
+     "NoneType"
+    ]
+   }
+  }
+ },
+ "pulszonen": {
+  "variante": "/biometric-service/heartRateZones/v2",
+  "status": 200,
+  "antwort": "Liste mit 3 Eintraegen",
+  "felder": {
+   "[].lactateThresholdHeartRateUsed": {
+    "gefuellt": 3,
+    "typen": [
+     "int"
+    ]
+   },
+   "[].maxHeartRateUsed": {
+    "gefuellt": 3,
+    "typen": [
+     "int"
+    ]
+   },
+   "[].restingHeartRateUsed": {
+    "gefuellt": 3,
+    "typen": [
+     "int"
+    ]
+   },
+   "[].restingHrAutoUpdateUsed": {
+    "gefuellt": 3,
+    "typen": [
+     "bool"
+    ]
+   },
+   "[].sport": {
+    "gefuellt": 3,
+    "typen": [
+     "str"
+    ]
+   },
+   "[].trainingMethod": {
+    "gefuellt": 3,
+    "typen": [
+     "str"
+    ]
+   },
+   "[].zone1Floor": {
+    "gefuellt": 3,
+    "typen": [
+     "int"
+    ]
+   },
+   "[].zone2Floor": {
+    "gefuellt": 3,
+    "typen": [
+     "int"
+    ]
+   },
+   "[].zone3Floor": {
+    "gefuellt": 3,
+    "typen": [
+     "int"
+    ]
+   },
+   "[].zone4Floor": {
+    "gefuellt": 3,
+    "typen": [
+     "int"
+    ]
+   },
+   "[].zone5Floor": {
+    "gefuellt": 3,
+    "typen": [
+     "int"
+    ]
+   }
+  }
+ }
+}
