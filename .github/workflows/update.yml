@@ -1,19 +1,24 @@
 name: Garmin-Daten aktualisieren
 
-# Nur manuell startbar ("Run workflow" im Actions-Tab).
-# Den Zeitplan erst aktivieren, wenn alles sauber laeuft.
+# Taeglich um 05:00 UTC (06:00 oder 07:00 in Deutschland) und manuell
+# ("Run workflow" im Actions-Tab). Beim manuellen Start kannst du ein Startdatum
+# setzen. Leer lassen = automatisch ab 14 Tage vor der letzten gespeicherten Aktivitaet.
 on:
   workflow_dispatch:
     inputs:
       start_date:
         description: "Startdatum JJJJ-MM-TT (leer = automatisch ab letzter gespeicherter Aktivitaet)"
         required: false
-        default: "2025-01-01"
-  # schedule:
-  #   - cron: "0 5 * * *"   # taeglich um 05:00 UTC
+  schedule:
+    - cron: "0 5 * * *"
 
 permissions:
   contents: write
+
+# Verhindert, dass zwei Laeufe gleichzeitig committen.
+concurrency:
+  group: garmin-update
+  cancel-in-progress: false
 
 jobs:
   update:
@@ -21,6 +26,17 @@ jobs:
     steps:
       - name: Repository auschecken
         uses: actions/checkout@v4
+
+      - name: Ablauf des Garmin-Schluessels pruefen
+        env:
+          # Nach dem Erneuern des Schluessels hier das neue Ablaufdatum eintragen.
+          KEY_ABLAUF: "2027-11-22"
+        run: |
+          rest=$(( ( $(date -d "$KEY_ABLAUF" +%s) - $(date +%s) ) / 86400 ))
+          echo "Der Garmin-Schluessel laeuft in $rest Tagen ab ($KEY_ABLAUF)."
+          if [ "$rest" -le 21 ]; then
+            echo "::warning title=Garmin-Schluessel laeuft bald ab::Noch $rest Tage. Neuen Schluessel erzeugen, Secret GARMIN_API ersetzen und KEY_ABLAUF anpassen."
+          fi
 
       - name: Verbindungstest Garmin (nur Statuscode, kein Token in der Ausgabe)
         env:
@@ -50,24 +66,25 @@ jobs:
           START_DATE: ${{ inputs.start_date }}
         run: python scripts/fetch_garmin.py
 
-      - name: Berechnen (nur wenn scripts/compute.py vorhanden ist)
-        run: |
-          if [ -f scripts/compute.py ]; then
-            python scripts/compute.py
-          else
-            echo "scripts/compute.py ist noch nicht vorhanden. Schritt uebersprungen."
-          fi
+      # Deaktiviert: schreibt bei jedem Lauf einen neuen Zeitstempel in
+      # data/dashboard.json und wuerde so taeglich einen Commit ausloesen.
+      # Das Dashboard braucht diese Datei nicht. Zum Reaktivieren die
+      # Zeilen einkommentieren.
+      # - name: Berechnen
+      #   run: python scripts/compute.py
+
+      - name: Dashboard bauen
+        run: python scripts/build_dashboard.py
 
       - name: Geaenderte Daten committen
         run: |
           git config user.name "dashboard-bot"
           git config user.email "dashboard-bot@users.noreply.github.com"
-          if [ -d data ]; then
-            git add data
-          fi
+          git add data training-os.html
           if git diff --cached --quiet; then
-            echo "Keine Aenderungen an den Daten."
+            echo "Keine Aenderungen."
           else
             git commit -m "Daten aktualisiert"
+            git pull --rebase
             git push
           fi
