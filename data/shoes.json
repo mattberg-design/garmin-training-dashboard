@@ -1,0 +1,10 @@
+{
+  "stand": "2026-11-14",
+  "schuhe": [
+    {"name": "Nike Zoom", "sport": ["Lauf"], "km_stand": 684.7, "von": "2025-10-02", "bis": null, "zuletzt": "2026-11-13"},
+    {"name": "Adidas evo sl atr", "sport": ["Lauf"], "km_stand": 289.7, "von": "2026-05-20", "bis": null, "zuletzt": "2026-11-14"},
+    {"name": "La Sportiva Prodigio", "sport": ["Trail"], "km_stand": 143.1, "von": "2026-05-02", "bis": null, "zuletzt": "2026-11-03"},
+    {"name": "Salomon ultra glide", "sport": ["Trail"], "km_stand": 100.2, "von": "2025-12-21", "bis": "2026-04-07", "zuletzt": "2026-04-07"}
+  ],
+  "manuell": {}
+}
