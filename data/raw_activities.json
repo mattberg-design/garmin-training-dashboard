@@ -67,15 +67,15 @@
   "activityUUID": "dd3d35b0-9096-4b71-815c-d3a633e3bead",
   "parent": false,
   "decoDive": false,
-  "pr": false,
-  "favorite": false,
-  "manualActivity": false,
   "elevationCorrected": false,
-  "autoCalcCalories": false
+  "autoCalcCalories": false,
+  "favorite": false,
+  "pr": false,
+  "manualActivity": false
  },
  {
   "activityId": 25297513906,
-  "activityName": "München Laufen",
+  "activityName": "Long run",
   "startTimeLocal": "2026-12-05 09:20:14",
   "startTimeGMT": "2026-12-05 08:20:14",
   "activityType": {
@@ -153,15 +153,15 @@
   "activityUUID": "ac20086d-a569-475f-8e99-39f33db453fe",
   "parent": false,
   "decoDive": false,
-  "pr": false,
-  "favorite": false,
-  "manualActivity": false,
   "elevationCorrected": false,
-  "autoCalcCalories": false
+  "autoCalcCalories": false,
+  "favorite": false,
+  "pr": false,
+  "manualActivity": false
  },
  {
   "activityId": 25289941205,
-  "activityName": "München Laufen",
+  "activityName": "Z2",
   "startTimeLocal": "2026-12-04 14:39:46",
   "startTimeGMT": "2026-12-04 13:39:46",
   "activityType": {
@@ -238,11 +238,11 @@
   "activityUUID": "ea3672e9-4d66-45e0-8a0e-60bd8c946891",
   "parent": false,
   "decoDive": false,
-  "pr": false,
-  "favorite": false,
-  "manualActivity": false,
   "elevationCorrected": false,
-  "autoCalcCalories": false
+  "autoCalcCalories": false,
+  "favorite": false,
+  "pr": false,
+  "manualActivity": false
  },
  {
   "activityId": 25279932410,
@@ -323,15 +323,15 @@
   "activityUUID": "0bedda27-abc6-4d96-9d5a-27350dc390a4",
   "parent": false,
   "decoDive": false,
-  "pr": true,
-  "favorite": false,
-  "manualActivity": false,
   "elevationCorrected": false,
-  "autoCalcCalories": false
+  "autoCalcCalories": false,
+  "favorite": false,
+  "pr": true,
+  "manualActivity": false
  },
  {
   "activityId": 25256960105,
-  "activityName": "Laufbandtraining",
+  "activityName": "Treadmill",
   "startTimeLocal": "2026-12-01 15:14:28",
   "startTimeGMT": "2026-12-01 14:14:28",
   "activityType": {
@@ -397,15 +397,15 @@
   "activityUUID": "4d16ad96-31ad-4842-aa9f-49d9a4cac38f",
   "parent": false,
   "decoDive": false,
-  "pr": false,
-  "favorite": false,
-  "manualActivity": false,
   "elevationCorrected": false,
-  "autoCalcCalories": false
+  "autoCalcCalories": false,
+  "favorite": false,
+  "pr": false,
+  "manualActivity": false
  },
  {
   "activityId": 25216692886,
-  "activityName": "München Laufen",
+  "activityName": "Norwegian 4x4 ",
   "startTimeLocal": "2026-11-27 16:12:40",
   "startTimeGMT": "2026-11-27 15:12:40",
   "activityType": {
@@ -482,15 +482,15 @@
   "activityUUID": "7582365b-d148-4063-9203-f575ec45d8ea",
   "parent": false,
   "decoDive": false,
-  "pr": false,
-  "favorite": false,
-  "manualActivity": false,
   "elevationCorrected": false,
-  "autoCalcCalories": false
+  "autoCalcCalories": false,
+  "favorite": false,
+  "pr": false,
+  "manualActivity": false
  },
  {
   "activityId": 25173802278,
-  "activityName": "München Radfahren",
+  "activityName": "Z2",
   "startTimeLocal": "2026-11-23 14:52:37",
   "startTimeGMT": "2026-11-23 13:52:37",
   "activityType": {
@@ -598,15 +598,15 @@
   "avgSeatedPower": 192.0,
   "parent": false,
   "decoDive": false,
-  "pr": false,
-  "favorite": false,
-  "manualActivity": false,
   "elevationCorrected": false,
-  "autoCalcCalories": false
+  "autoCalcCalories": false,
+  "favorite": false,
+  "pr": false,
+  "manualActivity": false
  },
  {
   "activityId": 25161988847,
-  "activityName": "München Laufen",
+  "activityName": "Long run",
   "startTimeLocal": "2026-11-22 11:43:26",
   "startTimeGMT": "2026-11-22 10:43:26",
   "activityType": {
@@ -684,11 +684,11 @@
   "activityUUID": "f2be6567-9ff3-4153-83e1-0ac93871513b",
   "parent": false,
   "decoDive": false,
-  "pr": false,
-  "favorite": false,
-  "manualActivity": false,
   "elevationCorrected": false,
-  "autoCalcCalories": false
+  "autoCalcCalories": false,
+  "favorite": false,
+  "pr": false,
+  "manualActivity": false
  },
  {
   "activityId": 25153353137,

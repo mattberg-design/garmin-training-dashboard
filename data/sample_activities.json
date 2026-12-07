@@ -67,15 +67,15 @@
   "activityUUID": "dd3d35b0-9096-4b71-815c-d3a633e3bead",
   "parent": false,
   "decoDive": false,
-  "pr": false,
-  "favorite": false,
-  "manualActivity": false,
   "elevationCorrected": false,
-  "autoCalcCalories": false
+  "autoCalcCalories": false,
+  "favorite": false,
+  "pr": false,
+  "manualActivity": false
  },
  {
   "activityId": 25297513906,
-  "activityName": "München Laufen",
+  "activityName": "Long run",
   "startTimeLocal": "2026-12-05 09:20:14",
   "startTimeGMT": "2026-12-05 08:20:14",
   "activityType": {
@@ -153,15 +153,15 @@
   "activityUUID": "ac20086d-a569-475f-8e99-39f33db453fe",
   "parent": false,
   "decoDive": false,
-  "pr": false,
-  "favorite": false,
-  "manualActivity": false,
   "elevationCorrected": false,
-  "autoCalcCalories": false
+  "autoCalcCalories": false,
+  "favorite": false,
+  "pr": false,
+  "manualActivity": false
  },
  {
   "activityId": 25173802278,
-  "activityName": "München Radfahren",
+  "activityName": "Z2",
   "startTimeLocal": "2026-11-23 14:52:37",
   "startTimeGMT": "2026-11-23 13:52:37",
   "activityType": {
@@ -269,11 +269,11 @@
   "avgSeatedPower": 192.0,
   "parent": false,
   "decoDive": false,
-  "pr": false,
-  "favorite": false,
-  "manualActivity": false,
   "elevationCorrected": false,
-  "autoCalcCalories": false
+  "autoCalcCalories": false,
+  "favorite": false,
+  "pr": false,
+  "manualActivity": false
  },
  {
   "activityId": 24953395111,
