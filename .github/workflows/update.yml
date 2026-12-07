@@ -66,6 +66,14 @@ jobs:
           START_DATE: ${{ inputs.start_date }}
         run: python scripts/fetch_garmin.py
 
+      # Ein Fehler hier (z. B. Abruflimit) stoppt die Aktivitaeten nicht.
+      - name: Gesundheitsdaten abrufen
+        continue-on-error: true
+        env:
+          GARMIN_PERSONAL_API_KEY: ${{ secrets.GARMIN_API }}
+          START_DATE: ${{ inputs.start_date }}
+        run: python scripts/fetch_health.py
+
       # Deaktiviert: schreibt bei jedem Lauf einen neuen Zeitstempel in
       # data/dashboard.json und wuerde so taeglich einen Commit ausloesen.
       # Das Dashboard braucht diese Datei nicht. Zum Reaktivieren die
