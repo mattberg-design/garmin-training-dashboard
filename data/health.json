@@ -41,6 +41,6517 @@
 }
 ],
 "tage": {
+"2024-01-01": {
+"auf": "08:45",
+"bett": "23:53",
+"int_mod": 80,
+"int_vig": 12,
+"kcal": 2333,
+"leicht_min": 235,
+"rem_min": 295,
+"ruhepuls": 55,
+"schlaf_min": 530,
+"schritte": {
+"distanceInMeters": 5384.0,
+"goal": 6490,
+"value": 6541
+},
+"stress": 41,
+"tief_min": 0,
+"wach_min": 2
+},
+"2024-01-02": {
+"auf": "08:24",
+"bett": "22:20",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1903,
+"leicht_min": 295,
+"rem_min": 293,
+"ruhepuls": 58,
+"schlaf_min": 588,
+"schritte": {
+"distanceInMeters": 1293.0,
+"goal": 6500,
+"value": 1640
+},
+"stress": 25,
+"tief_min": 0,
+"vo2max": 62.3,
+"wach_min": 16
+},
+"2024-01-03": {
+"auf": "07:44",
+"bett": "22:49",
+"int_mod": 46,
+"int_vig": 0,
+"kcal": 2081,
+"leicht_min": 330,
+"rem_min": 184,
+"ruhepuls": 52,
+"schlaf_min": 533,
+"schritte": {
+"distanceInMeters": 6036.0,
+"goal": 6020,
+"value": 6747
+},
+"stress": 34,
+"tief_min": 19,
+"wach_min": 2
+},
+"2024-01-04": {
+"auf": "08:23",
+"bett": "23:07",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2037,
+"leicht_min": 306,
+"rem_min": 202,
+"ruhepuls": 54,
+"schlaf_min": 536,
+"schritte": {
+"distanceInMeters": 4152.0,
+"goal": 6100,
+"value": 4708
+},
+"stress": 28,
+"tief_min": 28,
+"wach_min": 20
+},
+"2024-01-05": {
+"auf": "08:43",
+"bett": "23:24",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1959,
+"leicht_min": 184,
+"rem_min": 374,
+"ruhepuls": 49,
+"schlaf_min": 558,
+"schritte": {
+"distanceInMeters": 1916.0,
+"goal": 5960,
+"value": 2400
+},
+"stress": 28,
+"tief_min": 0,
+"wach_min": 1
+},
+"2024-01-06": {
+"int_mod": 53,
+"int_vig": 0,
+"kcal": 2311,
+"ruhepuls": 54,
+"schritte": {
+"distanceInMeters": 7433.0,
+"goal": 5250,
+"value": 8874
+},
+"stress": 47
+},
+"2024-01-07": {
+"auf": "08:00",
+"bett": "22:54",
+"int_mod": 28,
+"int_vig": 1,
+"kcal": 2598,
+"leicht_min": 279,
+"rem_min": 232,
+"ruhepuls": 51,
+"schlaf_min": 545,
+"schritte": {
+"distanceInMeters": 13388.0,
+"goal": 5620,
+"value": 15574
+},
+"stress": 34,
+"tief_min": 34,
+"wach_min": 1
+},
+"2024-01-08": {
+"auf": "07:30",
+"bett": "22:08",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2011,
+"leicht_min": 235,
+"rem_min": 322,
+"ruhepuls": 53,
+"schlaf_min": 557,
+"schritte": {
+"distanceInMeters": 4761.0,
+"goal": 7610,
+"value": 5981
+},
+"stress": 29,
+"tief_min": 0,
+"vo2max": 62.1,
+"wach_min": 5
+},
+"2024-01-09": {
+"auf": "07:29",
+"bett": "23:12",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2010,
+"leicht_min": 250,
+"rem_min": 192,
+"ruhepuls": 50,
+"schlaf_min": 497,
+"schritte": {
+"distanceInMeters": 4990.0,
+"goal": 7450,
+"value": 6341
+},
+"stress": 22,
+"tief_min": 55,
+"wach_min": 0
+},
+"2024-01-10": {
+"auf": "07:24",
+"bett": "22:37",
+"int_mod": 7,
+"int_vig": 3,
+"kcal": 2169,
+"leicht_min": 269,
+"rem_min": 196,
+"ruhepuls": 51,
+"schlaf_min": 526,
+"schritte": {
+"distanceInMeters": 8358.0,
+"goal": 7230,
+"value": 10642
+},
+"stress": 22,
+"tief_min": 61,
+"vo2max": 62.5,
+"wach_min": 1
+},
+"2024-01-11": {
+"auf": "07:23",
+"bett": "22:34",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2044,
+"leicht_min": 268,
+"rem_min": 202,
+"ruhepuls": 51,
+"schlaf_min": 528,
+"schritte": {
+"distanceInMeters": 9514.0,
+"goal": 7580,
+"value": 11743
+},
+"stress": 29,
+"tief_min": 58,
+"vo2max": 63.1,
+"wach_min": 1
+},
+"2024-01-12": {
+"auf": "07:28",
+"bett": "23:26",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2165,
+"leicht_min": 257,
+"rem_min": 185,
+"ruhepuls": 52,
+"schlaf_min": 479,
+"schritte": {
+"distanceInMeters": 12689.0,
+"goal": 8420,
+"value": 14579
+},
+"stress": 28,
+"tief_min": 37,
+"wach_min": 3
+},
+"2024-01-13": {
+"auf": "08:22",
+"bett": "23:04",
+"int_mod": 60,
+"int_vig": 6,
+"kcal": 2287,
+"leicht_min": 238,
+"rem_min": 320,
+"ruhepuls": 53,
+"schlaf_min": 558,
+"schritte": {
+"distanceInMeters": 10389.0,
+"goal": 9660,
+"value": 11362
+},
+"stress": 32,
+"tief_min": 0,
+"vo2max": 63.5,
+"wach_min": 0
+},
+"2024-01-14": {
+"auf": "08:19",
+"bett": "23:50",
+"int_mod": 58,
+"int_vig": 0,
+"kcal": 2616,
+"leicht_min": 314,
+"rem_min": 144,
+"ruhepuls": 53,
+"schlaf_min": 484,
+"schritte": {
+"distanceInMeters": 19069.0,
+"goal": 10000,
+"value": 20017
+},
+"stress": 38,
+"tief_min": 26,
+"wach_min": 25
+},
+"2024-01-15": {
+"auf": "07:23",
+"bett": "22:47",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2014,
+"leicht_min": 186,
+"rem_min": 317,
+"ruhepuls": 55,
+"schlaf_min": 513,
+"schritte": {
+"distanceInMeters": 4831.0,
+"goal": 12000,
+"value": 6151
+},
+"stress": 43,
+"tief_min": 10,
+"vo2max": 63.3,
+"wach_min": 3
+},
+"2024-01-16": {
+"auf": "07:28",
+"bett": "22:52",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2153,
+"leicht_min": 350,
+"rem_min": 123,
+"ruhepuls": 52,
+"schlaf_min": 516,
+"schritte": {
+"distanceInMeters": 7641.0,
+"goal": 11420,
+"value": 9697
+},
+"stress": 36,
+"tief_min": 43,
+"wach_min": 0
+},
+"2024-01-17": {
+"auf": "07:23",
+"bett": "23:06",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2175,
+"leicht_min": 328,
+"rem_min": 168,
+"ruhepuls": 54,
+"schlaf_min": 496,
+"schritte": {
+"distanceInMeters": 5823.0,
+"goal": 11080,
+"value": 7382
+},
+"stress": 38,
+"tief_min": 0,
+"vo2max": 63.5,
+"wach_min": 1
+},
+"2024-01-18": {
+"auf": "06:53",
+"bett": "23:03",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1958,
+"leicht_min": 300,
+"rem_min": 125,
+"ruhepuls": 53,
+"schlaf_min": 470,
+"schritte": {
+"distanceInMeters": 5421.0,
+"goal": 10340,
+"value": 6875
+},
+"stress": 18,
+"tief_min": 45,
+"vo2max": 63.5,
+"wach_min": 0
+},
+"2024-01-19": {
+"auf": "07:20",
+"bett": "22:41",
+"int_mod": 12,
+"int_vig": 0,
+"kcal": 2327,
+"leicht_min": 252,
+"rem_min": 193,
+"ruhepuls": 53,
+"schlaf_min": 519,
+"schritte": {
+"distanceInMeters": 10900.0,
+"goal": 9650,
+"value": 12748
+},
+"stress": 21,
+"tief_min": 74,
+"wach_min": 0
+},
+"2024-01-20": {
+"auf": "06:30",
+"bett": "22:54",
+"int_mod": 259,
+"int_vig": 72,
+"kcal": 3382,
+"leicht_min": 281,
+"rem_min": 126,
+"ruhepuls": 52,
+"schlaf_min": 454,
+"schritte": {
+"distanceInMeters": 8099.0,
+"goal": 9960,
+"value": 10029
+},
+"stress": 27,
+"tief_min": 47,
+"vo2max": 62.7,
+"wach_min": 2
+},
+"2024-01-21": {
+"auf": "08:21",
+"bett": "22:17",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1859,
+"leicht_min": 315,
+"rem_min": 281,
+"ruhepuls": 52,
+"schlaf_min": 596,
+"schritte": {
+"distanceInMeters": 1576.0,
+"goal": 9980,
+"value": 1970
+},
+"stress": 17,
+"tief_min": 0,
+"wach_min": 8
+},
+"2024-01-22": {
+"auf": "07:00",
+"bett": "23:07",
+"int_mod": 9,
+"int_vig": 18,
+"kcal": 2355,
+"leicht_min": 228,
+"rem_min": 188,
+"ruhepuls": 52,
+"schlaf_min": 472,
+"schritte": {
+"distanceInMeters": 8242.0,
+"goal": 9180,
+"value": 10455
+},
+"stress": 31,
+"tief_min": 56,
+"wach_min": 1
+},
+"2024-01-23": {
+"auf": "07:27",
+"bett": "23:07",
+"int_mod": 24,
+"int_vig": 7,
+"kcal": 2445,
+"leicht_min": 251,
+"rem_min": 202,
+"ruhepuls": 54,
+"schlaf_min": 499,
+"schritte": {
+"distanceInMeters": 12768.0,
+"goal": 9310,
+"value": 14141
+},
+"stress": 33,
+"tief_min": 46,
+"vo2max": 62.7,
+"wach_min": 1
+},
+"2024-01-24": {
+"auf": "07:22",
+"bett": "22:36",
+"int_mod": 24,
+"int_vig": 9,
+"kcal": 2301,
+"leicht_min": 273,
+"rem_min": 218,
+"ruhepuls": 54,
+"schlaf_min": 526,
+"schritte": {
+"distanceInMeters": 6924.0,
+"goal": 10280,
+"value": 8766
+},
+"stress": 42,
+"tief_min": 35,
+"wach_min": 0
+},
+"2024-01-25": {
+"auf": "07:15",
+"bett": "22:28",
+"int_mod": 70,
+"int_vig": 45,
+"kcal": 2678,
+"leicht_min": 269,
+"rem_min": 258,
+"ruhepuls": 55,
+"schlaf_min": 527,
+"schritte": {
+"distanceInMeters": 13463.0,
+"goal": 10130,
+"value": 14386
+},
+"stress": 31,
+"tief_min": 0,
+"vo2max": 62.9,
+"wach_min": 0
+},
+"2024-01-26": {
+"auf": "07:33",
+"bett": "22:42",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2438,
+"leicht_min": 195,
+"rem_min": 335,
+"ruhepuls": 54,
+"schlaf_min": 530,
+"schritte": {
+"distanceInMeters": 15992.0,
+"goal": 10560,
+"value": 18433
+},
+"stress": 32,
+"tief_min": 0,
+"wach_min": 1
+},
+"2024-01-27": {
+"auf": "07:39",
+"bett": "23:07",
+"int_mod": 23,
+"int_vig": 10,
+"kcal": 2083,
+"leicht_min": 193,
+"rem_min": 319,
+"ruhepuls": 54,
+"schlaf_min": 512,
+"schritte": {
+"distanceInMeters": 1843.0,
+"goal": 12140,
+"value": 2355
+},
+"stress": 25,
+"tief_min": 0,
+"wach_min": 0
+},
+"2024-01-28": {
+"auf": "08:06",
+"bett": "22:56",
+"int_mod": 40,
+"int_vig": 19,
+"kcal": 2186,
+"leicht_min": 312,
+"rem_min": 234,
+"ruhepuls": 51,
+"schlaf_min": 546,
+"schritte": {
+"distanceInMeters": 10044.0,
+"goal": 11170,
+"value": 11366
+},
+"stress": 19,
+"tief_min": 0,
+"wach_min": 4
+},
+"2024-01-29": {
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2021,
+"ruhepuls": 48,
+"schritte": {
+"distanceInMeters": 5507.0,
+"goal": 11190,
+"value": 6909
+},
+"stress": 12
+},
+"2024-01-30": {
+"auf": "07:25",
+"bett": "23:22",
+"int_mod": 62,
+"int_vig": 64,
+"kcal": 2685,
+"leicht_min": 283,
+"rem_min": 136,
+"ruhepuls": 49,
+"schlaf_min": 482,
+"schritte": {
+"distanceInMeters": 17988.0,
+"goal": 10770,
+"value": 17648
+},
+"stress": 23,
+"tief_min": 63,
+"vo2max": 61.9,
+"wach_min": 1
+},
+"2024-01-31": {
+"auf": "07:26",
+"bett": "22:19",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2021,
+"leicht_min": 240,
+"rem_min": 303,
+"ruhepuls": 49,
+"schlaf_min": 543,
+"schritte": {
+"distanceInMeters": 5220.0,
+"goal": 11460,
+"value": 6606
+},
+"stress": 26,
+"tief_min": 0,
+"wach_min": 4
+},
+"2024-02-01": {
+"auf": "07:21",
+"bett": "23:04",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2015,
+"leicht_min": 338,
+"rem_min": 118,
+"ruhepuls": 48,
+"schlaf_min": 491,
+"schritte": {
+"distanceInMeters": 5464.0,
+"goal": 10980,
+"value": 6877
+},
+"stress": 27,
+"tief_min": 35,
+"wach_min": 6
+},
+"2024-02-02": {
+"auf": "07:18",
+"bett": "22:47",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2176,
+"leicht_min": 247,
+"rem_min": 221,
+"ruhepuls": 50,
+"schlaf_min": 507,
+"schritte": {
+"distanceInMeters": 10469.0,
+"goal": 10160,
+"value": 12217
+},
+"stress": 24,
+"tief_min": 39,
+"wach_min": 4
+},
+"2024-02-03": {
+"auf": "08:17",
+"bett": "22:49",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2041,
+"leicht_min": 308,
+"rem_min": 247,
+"ruhepuls": 47,
+"schlaf_min": 566,
+"schritte": {
+"distanceInMeters": 5499.0,
+"goal": 10370,
+"value": 5946
+},
+"stress": 23,
+"tief_min": 11,
+"wach_min": 2
+},
+"2024-02-04": {
+"auf": "07:48",
+"bett": "22:47",
+"int_mod": 32,
+"int_vig": 2,
+"kcal": 2408,
+"leicht_min": 357,
+"rem_min": 147,
+"ruhepuls": 50,
+"schlaf_min": 533,
+"schritte": {
+"distanceInMeters": 12907.0,
+"goal": 9930,
+"value": 15269
+},
+"stress": 29,
+"tief_min": 29,
+"wach_min": 8
+},
+"2024-02-05": {
+"auf": "07:23",
+"bett": "23:11",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2025,
+"leicht_min": 247,
+"rem_min": 216,
+"ruhepuls": 50,
+"schlaf_min": 491,
+"schritte": {
+"distanceInMeters": 4960.0,
+"goal": 10470,
+"value": 6276
+},
+"stress": 28,
+"tief_min": 28,
+"wach_min": 1
+},
+"2024-02-06": {
+"auf": "07:00",
+"bett": "22:45",
+"int_mod": 38,
+"int_vig": 42,
+"kcal": 2639,
+"leicht_min": 332,
+"rem_min": 128,
+"ruhepuls": 49,
+"schlaf_min": 495,
+"schritte": {
+"distanceInMeters": 8818.0,
+"goal": 10050,
+"value": 10481
+},
+"stress": 34,
+"tief_min": 35,
+"wach_min": 0
+},
+"2024-02-07": {
+"auf": "07:29",
+"bett": "22:30",
+"int_mod": 32,
+"int_vig": 11,
+"kcal": 2248,
+"leicht_min": 311,
+"rem_min": 220,
+"ruhepuls": 50,
+"schlaf_min": 531,
+"schritte": {
+"distanceInMeters": 8879.0,
+"goal": 10100,
+"value": 10349
+},
+"stress": 35,
+"tief_min": 0,
+"wach_min": 8
+},
+"2024-02-08": {
+"auf": "07:14",
+"bett": "22:44",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2033,
+"leicht_min": 202,
+"rem_min": 303,
+"ruhepuls": 49,
+"schlaf_min": 505,
+"schritte": {
+"distanceInMeters": 5636.0,
+"goal": 10150,
+"value": 7060
+},
+"stress": 25,
+"tief_min": 0,
+"wach_min": 5
+},
+"2024-02-09": {
+"auf": "06:17",
+"bett": "23:10",
+"int_mod": 23,
+"int_vig": 115,
+"kcal": 2632,
+"leicht_min": 253,
+"rem_min": 102,
+"ruhepuls": 48,
+"schlaf_min": 426,
+"schritte": {
+"distanceInMeters": 11022.0,
+"goal": 9850,
+"value": 13054
+},
+"stress": 25,
+"tief_min": 71,
+"wach_min": 1
+},
+"2024-02-10": {
+"auf": "07:05",
+"bett": "23:00",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1933,
+"leicht_min": 231,
+"rem_min": 199,
+"ruhepuls": 49,
+"schlaf_min": 483,
+"schritte": {
+"distanceInMeters": 3794.0,
+"goal": 10170,
+"value": 4566
+},
+"stress": 25,
+"tief_min": 53,
+"wach_min": 2
+},
+"2024-02-11": {
+"auf": "07:25",
+"bett": "22:30",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2093,
+"leicht_min": 283,
+"rem_min": 201,
+"ruhepuls": 51,
+"schlaf_min": 534,
+"schritte": {
+"distanceInMeters": 7603.0,
+"goal": 9610,
+"value": 8522
+},
+"stress": 22,
+"tief_min": 50,
+"wach_min": 1
+},
+"2024-02-12": {
+"auf": "07:21",
+"bett": "23:28",
+"int_mod": 455,
+"int_vig": 52,
+"kcal": 3189,
+"leicht_min": 178,
+"rem_min": 287,
+"ruhepuls": 50,
+"schlaf_min": 465,
+"schritte": {
+"distanceInMeters": 6872.0,
+"goal": 9400,
+"value": 8541
+},
+"stress": 17,
+"tief_min": 0,
+"wach_min": 8
+},
+"2024-02-13": {
+"int_mod": 287,
+"int_vig": 81,
+"kcal": 3038,
+"ruhepuls": 65,
+"schritte": {
+"distanceInMeters": 5472.0,
+"goal": 9400,
+"value": 6854
+},
+"stress": 46
+},
+"2024-02-14": {
+"int_mod": 250,
+"int_vig": 0,
+"kcal": 2542,
+"ruhepuls": 47,
+"schritte": {
+"distanceInMeters": 5720.0,
+"goal": 9400,
+"value": 6771
+},
+"stress": 16
+},
+"2024-02-15": {
+"auf": "08:02",
+"bett": "23:25",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2037,
+"leicht_min": 258,
+"rem_min": 195,
+"ruhepuls": 42,
+"schlaf_min": 516,
+"schritte": {
+"distanceInMeters": 12059.0,
+"goal": 8880,
+"value": 13726
+},
+"stress": 15,
+"tief_min": 63,
+"wach_min": 1
+},
+"2024-02-16": {
+"auf": "08:46",
+"bett": "21:35",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2265,
+"leicht_min": 405,
+"rem_min": 241,
+"ruhepuls": 49,
+"schlaf_min": 646,
+"schritte": {
+"distanceInMeters": 12519.0,
+"goal": 9370,
+"value": 14337
+},
+"stress": 17,
+"tief_min": 0,
+"wach_min": 25
+},
+"2024-02-17": {
+"auf": "08:04",
+"bett": "23:32",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1988,
+"leicht_min": 303,
+"rem_min": 151,
+"ruhepuls": 47,
+"schlaf_min": 510,
+"schritte": {
+"distanceInMeters": 4655.0,
+"goal": 10370,
+"value": 5652
+},
+"stress": 20,
+"tief_min": 56,
+"wach_min": 2
+},
+"2024-02-18": {
+"auf": "08:08",
+"bett": "22:59",
+"int_mod": 28,
+"int_vig": 51,
+"kcal": 2289,
+"leicht_min": 303,
+"rem_min": 149,
+"ruhepuls": 48,
+"schlaf_min": 547,
+"schritte": {
+"distanceInMeters": 5712.0,
+"goal": 9900,
+"value": 6483
+},
+"stress": 16,
+"tief_min": 95,
+"wach_min": 2
+},
+"2024-02-19": {
+"auf": "07:27",
+"bett": "22:32",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1909,
+"leicht_min": 285,
+"rem_min": 215,
+"ruhepuls": 49,
+"schlaf_min": 531,
+"schritte": {
+"distanceInMeters": 4793.0,
+"goal": 9220,
+"value": 6115
+},
+"stress": 22,
+"tief_min": 31,
+"wach_min": 4
+},
+"2024-02-20": {
+"auf": "07:23",
+"bett": "22:48",
+"int_mod": 64,
+"int_vig": 47,
+"kcal": 2744,
+"leicht_min": 288,
+"rem_min": 112,
+"ruhepuls": 47,
+"schlaf_min": 514,
+"schritte": {
+"distanceInMeters": 13511.0,
+"goal": 8600,
+"value": 14436
+},
+"stress": 26,
+"tief_min": 114,
+"wach_min": 1
+},
+"2024-02-21": {
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2100,
+"ruhepuls": 47,
+"schritte": {
+"distanceInMeters": 5199.0,
+"goal": 9190,
+"value": 6581
+},
+"stress": 43
+},
+"2024-02-22": {
+"auf": "07:16",
+"bett": "22:53",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2047,
+"leicht_min": 284,
+"rem_min": 219,
+"ruhepuls": 48,
+"schlaf_min": 503,
+"schritte": {
+"distanceInMeters": 6522.0,
+"goal": 8930,
+"value": 8165
+},
+"stress": 29,
+"tief_min": 0,
+"wach_min": 0
+},
+"2024-02-23": {
+"auf": "07:47",
+"bett": "23:12",
+"int_mod": 21,
+"int_vig": 4,
+"kcal": 2310,
+"leicht_min": 278,
+"rem_min": 153,
+"ruhepuls": 47,
+"schlaf_min": 514,
+"schritte": {
+"distanceInMeters": 10313.0,
+"goal": 8780,
+"value": 11519
+},
+"stress": 31,
+"tief_min": 83,
+"wach_min": 1
+},
+"2024-02-24": {
+"auf": "07:54",
+"bett": "23:25",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2219,
+"leicht_min": 294,
+"rem_min": 180,
+"ruhepuls": 51,
+"schlaf_min": 508,
+"schritte": {
+"distanceInMeters": 9487.0,
+"goal": 9060,
+"value": 10095
+},
+"stress": 31,
+"tief_min": 34,
+"wach_min": 1
+},
+"2024-02-25": {
+"auf": "07:11",
+"bett": "22:58",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2139,
+"leicht_min": 243,
+"rem_min": 237,
+"ruhepuls": 50,
+"schlaf_min": 489,
+"schritte": {
+"distanceInMeters": 9503.0,
+"goal": 9270,
+"value": 11635
+},
+"stress": 26,
+"tief_min": 9,
+"wach_min": 4
+},
+"2024-02-26": {
+"auf": "06:54",
+"bett": "22:31",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2024,
+"leicht_min": 246,
+"rem_min": 195,
+"ruhepuls": 81,
+"schlaf_min": 502,
+"schritte": {
+"distanceInMeters": 11.0,
+"goal": 7500,
+"value": 13
+},
+"stress": 60,
+"tief_min": 61,
+"wach_min": 1
+},
+"2024-02-27": {
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2021,
+"schritte": {
+"goal": 7500
+},
+"stress": -1
+},
+"2024-02-28": {
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2053,
+"ruhepuls": 100,
+"schritte": {
+"distanceInMeters": 378.0,
+"goal": 7500,
+"value": 467
+},
+"stress": -1
+},
+"2024-02-29": {
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 724,
+"schritte": {
+"distanceInMeters": 19.0,
+"goal": 7500,
+"value": 23
+},
+"stress": -1
+},
+"2024-03-01": {
+"auf": "07:14",
+"bett": "22:19",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2335,
+"leicht_min": 283,
+"rem_min": 211,
+"ruhepuls": 53,
+"schlaf_min": 529,
+"schritte": {
+"distanceInMeters": 10672.0,
+"goal": 9180,
+"value": 13037
+},
+"stress": 50,
+"tief_min": 35,
+"wach_min": 6
+},
+"2024-03-02": {
+"auf": "07:28",
+"bett": "22:27",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2284,
+"leicht_min": 400,
+"rem_min": 115,
+"ruhepuls": 57,
+"schlaf_min": 515,
+"schritte": {
+"distanceInMeters": 10296.0,
+"goal": 9570,
+"value": 12383
+},
+"stress": 64,
+"tief_min": 0,
+"vo2max": 61.7,
+"wach_min": 26
+},
+"2024-03-03": {
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 927,
+"ruhepuls": 61,
+"schritte": {
+"distanceInMeters": 6.0,
+"goal": 7500,
+"value": 7
+},
+"stress": 39
+},
+"2024-03-04": {
+"auf": "07:20",
+"bett": "22:03",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2069,
+"leicht_min": 283,
+"rem_min": 269,
+"ruhepuls": 53,
+"schlaf_min": 552,
+"schritte": {
+"distanceInMeters": 5384.0,
+"goal": 9310,
+"value": 6835
+},
+"stress": 39,
+"tief_min": 0,
+"wach_min": 5
+},
+"2024-03-05": {
+"auf": "07:36",
+"bett": "22:46",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1942,
+"leicht_min": 347,
+"rem_min": 136,
+"ruhepuls": 47,
+"schlaf_min": 524,
+"schritte": {
+"distanceInMeters": 3595.0,
+"goal": 8820,
+"value": 4555
+},
+"stress": 13,
+"tief_min": 41,
+"vo2max": 61.8,
+"wach_min": 6
+},
+"2024-03-06": {
+"auf": "07:30",
+"bett": "22:25",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1990,
+"leicht_min": 299,
+"rem_min": 163,
+"ruhepuls": 45,
+"schlaf_min": 545,
+"schritte": {
+"distanceInMeters": 5018.0,
+"goal": 7970,
+"value": 6402
+},
+"stress": 17,
+"tief_min": 83,
+"wach_min": 0
+},
+"2024-03-07": {
+"auf": "07:20",
+"bett": "22:50",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1905,
+"leicht_min": 310,
+"rem_min": 145,
+"ruhepuls": 43,
+"schlaf_min": 509,
+"schritte": {
+"distanceInMeters": 5652.0,
+"goal": 7660,
+"value": 7089
+},
+"stress": 18,
+"tief_min": 54,
+"vo2max": 62.3,
+"wach_min": 1
+},
+"2024-03-08": {
+"auf": "07:16",
+"bett": "22:19",
+"int_mod": 14,
+"int_vig": 99,
+"kcal": 2480,
+"leicht_min": 284,
+"rem_min": 171,
+"ruhepuls": 45,
+"schlaf_min": 537,
+"schritte": {
+"distanceInMeters": 11219.0,
+"goal": 7550,
+"value": 13074
+},
+"stress": 22,
+"tief_min": 82,
+"wach_min": 0
+},
+"2024-03-09": {
+"auf": "08:03",
+"bett": "23:29",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2014,
+"leicht_min": 259,
+"rem_min": 217,
+"ruhepuls": 46,
+"schlaf_min": 513,
+"schritte": {
+"distanceInMeters": 7123.0,
+"goal": 8110,
+"value": 8855
+},
+"stress": 24,
+"tief_min": 37,
+"wach_min": 1
+},
+"2024-03-10": {
+"auf": "06:08",
+"bett": "22:40",
+"int_mod": 240,
+"int_vig": 15,
+"kcal": 2927,
+"leicht_min": 311,
+"rem_min": 82,
+"ruhepuls": 46,
+"schlaf_min": 447,
+"schritte": {
+"distanceInMeters": 4349.0,
+"goal": 8260,
+"value": 5461
+},
+"stress": 37,
+"tief_min": 54,
+"wach_min": 1
+},
+"2024-03-11": {
+"auf": "07:18",
+"bett": "21:16",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2056,
+"leicht_min": 378,
+"rem_min": 219,
+"ruhepuls": 48,
+"schlaf_min": 597,
+"schritte": {
+"distanceInMeters": 6650.0,
+"goal": 7980,
+"value": 8463
+},
+"stress": 25,
+"tief_min": 0,
+"wach_min": 5
+},
+"2024-03-12": {
+"auf": "07:00",
+"bett": "22:10",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2131,
+"leicht_min": 278,
+"rem_min": 182,
+"ruhepuls": 47,
+"schlaf_min": 529,
+"schritte": {
+"distanceInMeters": 8532.0,
+"goal": 8030,
+"value": 10192
+},
+"stress": 26,
+"tief_min": 69,
+"wach_min": 1
+},
+"2024-03-13": {
+"auf": "06:50",
+"bett": "22:30",
+"int_mod": 29,
+"int_vig": 53,
+"kcal": 2596,
+"leicht_min": 273,
+"rem_min": 165,
+"ruhepuls": 49,
+"schlaf_min": 499,
+"schritte": {
+"distanceInMeters": 6216.0,
+"goal": 8470,
+"value": 7794
+},
+"stress": 30,
+"tief_min": 61,
+"vo2max": 62.4,
+"wach_min": 1
+},
+"2024-03-14": {
+"auf": "06:58",
+"bett": "22:00",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2026,
+"leicht_min": 317,
+"rem_min": 212,
+"ruhepuls": 49,
+"schlaf_min": 529,
+"schritte": {
+"distanceInMeters": 7370.0,
+"goal": 8410,
+"value": 9111
+},
+"stress": 30,
+"tief_min": 0,
+"wach_min": 9
+},
+"2024-03-15": {
+"auf": "07:01",
+"bett": "22:57",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2123,
+"leicht_min": 292,
+"rem_min": 106,
+"ruhepuls": 50,
+"schlaf_min": 483,
+"schritte": {
+"distanceInMeters": 10275.0,
+"goal": 8480,
+"value": 11726
+},
+"stress": 35,
+"tief_min": 85,
+"vo2max": 62.7,
+"wach_min": 1
+},
+"2024-03-16": {
+"auf": "07:29",
+"bett": "23:22",
+"int_mod": 46,
+"int_vig": 45,
+"kcal": 2709,
+"leicht_min": 283,
+"rem_min": 158,
+"ruhepuls": 50,
+"schlaf_min": 487,
+"schritte": {
+"distanceInMeters": 9188.0,
+"goal": 9130,
+"value": 11402
+},
+"stress": 27,
+"tief_min": 46,
+"vo2max": 62.8,
+"wach_min": 0
+},
+"2024-03-17": {
+"auf": "07:25",
+"bett": "23:21",
+"int_mod": 35,
+"int_vig": 98,
+"kcal": 2709,
+"leicht_min": 257,
+"rem_min": 175,
+"ruhepuls": 47,
+"schlaf_min": 482,
+"schritte": {
+"distanceInMeters": 2710.0,
+"goal": 9590,
+"value": 3442
+},
+"stress": 21,
+"tief_min": 50,
+"vo2max": 62.4,
+"wach_min": 2
+},
+"2024-03-18": {
+"auf": "07:35",
+"bett": "22:57",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2178,
+"leicht_min": 369,
+"rem_min": 115,
+"ruhepuls": 49,
+"schlaf_min": 513,
+"schritte": {
+"distanceInMeters": 8659.0,
+"goal": 8980,
+"value": 10933
+},
+"stress": 28,
+"tief_min": 29,
+"vo2max": 62.6,
+"wach_min": 5
+},
+"2024-03-19": {
+"auf": "07:27",
+"bett": "22:41",
+"int_mod": 63,
+"int_vig": 3,
+"kcal": 2448,
+"leicht_min": 267,
+"rem_min": 189,
+"ruhepuls": 48,
+"schlaf_min": 525,
+"schritte": {
+"distanceInMeters": 13266.0,
+"goal": 9180,
+"value": 14817
+},
+"stress": 32,
+"tief_min": 69,
+"vo2max": 62.8,
+"wach_min": 1
+},
+"2024-03-20": {
+"auf": "07:19",
+"bett": "22:40",
+"int_mod": 8,
+"int_vig": 93,
+"kcal": 2722,
+"leicht_min": 227,
+"rem_min": 291,
+"ruhepuls": 54,
+"schlaf_min": 518,
+"schritte": {
+"distanceInMeters": 4226.0,
+"goal": 10310,
+"value": 5291
+},
+"stress": 36,
+"tief_min": 0,
+"vo2max": 62.6,
+"wach_min": 1
+},
+"2024-03-21": {
+"auf": "07:20",
+"bett": "23:22",
+"int_mod": 23,
+"int_vig": 1,
+"kcal": 2100,
+"leicht_min": 227,
+"rem_min": 239,
+"ruhepuls": 48,
+"schlaf_min": 476,
+"schritte": {
+"distanceInMeters": 4262.0,
+"goal": 9810,
+"value": 5349
+},
+"stress": 24,
+"tief_min": 10,
+"wach_min": 2
+},
+"2024-03-22": {
+"auf": "07:25",
+"bett": "22:27",
+"int_mod": 73,
+"int_vig": 10,
+"kcal": 2450,
+"leicht_min": 274,
+"rem_min": 220,
+"ruhepuls": 47,
+"schlaf_min": 529,
+"schritte": {
+"distanceInMeters": 12227.0,
+"goal": 8920,
+"value": 14167
+},
+"stress": 31,
+"tief_min": 35,
+"vo2max": 63.0,
+"wach_min": 9
+},
+"2024-03-23": {
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1988,
+"ruhepuls": 45,
+"schritte": {
+"distanceInMeters": 2703.0,
+"goal": 9450,
+"value": 3214
+},
+"stress": 42
+},
+"2024-03-24": {
+"auf": "06:58",
+"bett": "23:37",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1891,
+"leicht_min": 274,
+"rem_min": 143,
+"ruhepuls": 48,
+"schlaf_min": 440,
+"schritte": {
+"distanceInMeters": 2648.0,
+"goal": 8830,
+"value": 3341
+},
+"stress": 31,
+"tief_min": 23,
+"wach_min": 1
+},
+"2024-03-25": {
+"auf": "07:14",
+"bett": "22:34",
+"int_mod": 205,
+"int_vig": 47,
+"kcal": 2829,
+"leicht_min": 335,
+"rem_min": 155,
+"ruhepuls": 51,
+"schlaf_min": 520,
+"schritte": {
+"distanceInMeters": 5695.0,
+"goal": 7740,
+"value": 6901
+},
+"stress": 39,
+"tief_min": 30,
+"wach_min": 0
+},
+"2024-03-26": {
+"auf": "07:58",
+"bett": "22:44",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2214,
+"leicht_min": 260,
+"rem_min": 293,
+"ruhepuls": 54,
+"schlaf_min": 553,
+"schritte": {
+"distanceInMeters": 6943.0,
+"goal": 7580,
+"value": 8402
+},
+"stress": 35,
+"tief_min": 0,
+"wach_min": 1
+},
+"2024-03-27": {
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1909,
+"ruhepuls": 50,
+"schritte": {
+"distanceInMeters": 3045.0,
+"goal": 7670,
+"value": 3547
+},
+"stress": 38,
+"vo2max": 62.4
+},
+"2024-03-28": {
+"auf": "07:14",
+"bett": "23:12",
+"int_mod": 19,
+"int_vig": 28,
+"kcal": 2535,
+"leicht_min": 285,
+"rem_min": 143,
+"ruhepuls": 50,
+"schlaf_min": 481,
+"schritte": {
+"distanceInMeters": 9504.0,
+"goal": 7260,
+"value": 10684
+},
+"stress": 31,
+"tief_min": 53,
+"wach_min": 1
+},
+"2024-03-29": {
+"auf": "08:06",
+"bett": "22:11",
+"int_mod": 107,
+"int_vig": 86,
+"kcal": 2853,
+"leicht_min": 463,
+"rem_min": 125,
+"ruhepuls": 55,
+"schlaf_min": 594,
+"schritte": {
+"distanceInMeters": 5670.0,
+"goal": 7610,
+"value": 6757
+},
+"stress": 35,
+"tief_min": 6,
+"vo2max": 62.5,
+"wach_min": 1
+},
+"2024-03-30": {
+"auf": "09:02",
+"bett": "23:10",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1961,
+"leicht_min": 191,
+"rem_min": 377,
+"ruhepuls": 54,
+"schlaf_min": 568,
+"schritte": {
+"distanceInMeters": 3683.0,
+"goal": 7530,
+"value": 4384
+},
+"stress": 18,
+"tief_min": 0,
+"wach_min": 24
+},
+"2024-03-31": {
+"auf": "09:07",
+"bett": "00:08",
+"int_mod": 38,
+"int_vig": 74,
+"kcal": 2908,
+"leicht_min": 353,
+"rem_min": 105,
+"ruhepuls": 52,
+"schlaf_min": 532,
+"schritte": {
+"distanceInMeters": 9832.0,
+"goal": 6900,
+"value": 10911
+},
+"stress": 30,
+"tief_min": 74,
+"vo2max": 62.4,
+"wach_min": 7
+},
+"2024-04-01": {
+"auf": "06:41",
+"bett": "21:17",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2242,
+"leicht_min": 318,
+"rem_min": 243,
+"ruhepuls": 52,
+"schlaf_min": 561,
+"schritte": {
+"distanceInMeters": 6232.0,
+"goal": 7310,
+"value": 7866
+},
+"stress": 29,
+"tief_min": 0,
+"wach_min": 3
+},
+"2024-04-02": {
+"auf": "07:51",
+"bett": "22:24",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2301,
+"leicht_min": 354,
+"rem_min": 164,
+"ruhepuls": 48,
+"schlaf_min": 567,
+"schritte": {
+"distanceInMeters": 14326.0,
+"goal": 7430,
+"value": 17930
+},
+"stress": 24,
+"tief_min": 49,
+"wach_min": 0
+},
+"2024-04-03": {
+"auf": "07:39",
+"bett": "22:01",
+"int_mod": 14,
+"int_vig": 0,
+"kcal": 2421,
+"leicht_min": 291,
+"rem_min": 196,
+"ruhepuls": 50,
+"schlaf_min": 577,
+"schritte": {
+"distanceInMeters": 14717.0,
+"goal": 9430,
+"value": 18248
+},
+"stress": 41,
+"tief_min": 90,
+"vo2max": 62.2,
+"wach_min": 1
+},
+"2024-04-04": {
+"auf": "07:41",
+"bett": "22:57",
+"int_mod": 14,
+"int_vig": 1,
+"kcal": 1852,
+"leicht_min": 291,
+"rem_min": 182,
+"ruhepuls": 51,
+"schlaf_min": 520,
+"schritte": {
+"distanceInMeters": 5668.0,
+"goal": 11200,
+"value": 7116
+},
+"stress": 11,
+"tief_min": 47,
+"vo2max": 61.5,
+"wach_min": 4
+},
+"2024-04-05": {
+"int_mod": 10,
+"int_vig": 0,
+"kcal": 2075,
+"ruhepuls": 55,
+"schritte": {
+"distanceInMeters": 6106.0,
+"goal": 11200,
+"value": 6263
+},
+"stress": 40
+},
+"2024-04-06": {
+"auf": "09:21",
+"bett": "22:37",
+"int_mod": 95,
+"int_vig": 57,
+"kcal": 2872,
+"leicht_min": 468,
+"rem_min": 173,
+"ruhepuls": 55,
+"schlaf_min": 641,
+"schritte": {
+"distanceInMeters": 10378.0,
+"goal": 10710,
+"value": 11517
+},
+"stress": 31,
+"tief_min": 0,
+"wach_min": 3
+},
+"2024-04-07": {
+"auf": "05:03",
+"bett": "22:56",
+"int_mod": 29,
+"int_vig": 116,
+"kcal": 2811,
+"leicht_min": 255,
+"rem_min": 57,
+"ruhepuls": 48,
+"schlaf_min": 363,
+"schritte": {
+"distanceInMeters": 2563.0,
+"goal": 10790,
+"value": 3172
+},
+"stress": 20,
+"tief_min": 51,
+"wach_min": 4
+},
+"2024-04-08": {
+"auf": "07:17",
+"bett": "22:10",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2047,
+"leicht_min": 364,
+"rem_min": 108,
+"ruhepuls": 51,
+"schlaf_min": 543,
+"schritte": {
+"distanceInMeters": 4917.0,
+"goal": 10030,
+"value": 6130
+},
+"stress": 31,
+"tief_min": 71,
+"wach_min": 4
+},
+"2024-04-09": {
+"auf": "07:21",
+"bett": "22:56",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1189,
+"leicht_min": 306,
+"rem_min": 120,
+"ruhepuls": 54,
+"schlaf_min": 505,
+"schritte": {
+"distanceInMeters": 2795.0,
+"goal": 9250,
+"value": 3510
+},
+"stress": 29,
+"tief_min": 79,
+"vo2max": 61.4,
+"wach_min": 0
+},
+"2024-04-11": {
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1842,
+"ruhepuls": 48,
+"schritte": {
+"distanceInMeters": 687.0,
+"goal": 9250,
+"value": 737
+},
+"stress": 9
+},
+"2024-04-12": {
+"auf": "07:20",
+"bett": "23:14",
+"int_mod": 110,
+"int_vig": 135,
+"kcal": 2992,
+"leicht_min": 262,
+"rem_min": 144,
+"ruhepuls": 48,
+"schlaf_min": 485,
+"schritte": {
+"distanceInMeters": 16280.0,
+"goal": 9250,
+"value": 18362
+},
+"stress": 32,
+"tief_min": 79,
+"vo2max": 58.9,
+"wach_min": 1
+},
+"2024-04-13": {
+"auf": "08:10",
+"bett": "23:08",
+"int_mod": 86,
+"int_vig": 177,
+"kcal": 3433,
+"leicht_min": 394,
+"rem_min": 146,
+"ruhepuls": 51,
+"schlaf_min": 540,
+"schritte": {
+"distanceInMeters": 8513.0,
+"goal": 9250,
+"value": 10200
+},
+"stress": 19,
+"tief_min": 0,
+"vo2max": 56.2,
+"wach_min": 2
+},
+"2024-04-14": {
+"auf": "07:45",
+"bett": "23:39",
+"int_mod": 67,
+"int_vig": 112,
+"kcal": 2852,
+"leicht_min": 310,
+"rem_min": 97,
+"ruhepuls": 48,
+"schlaf_min": 481,
+"schritte": {
+"distanceInMeters": 6419.0,
+"goal": 9250,
+"value": 7594
+},
+"stress": 21,
+"tief_min": 74,
+"vo2max": 55.7,
+"wach_min": 5
+},
+"2024-04-15": {
+"auf": "07:03",
+"bett": "23:03",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2174,
+"leicht_min": 201,
+"rem_min": 0,
+"ruhepuls": 45,
+"schlaf_min": 465,
+"schritte": {
+"distanceInMeters": 11024.0,
+"goal": 9250,
+"value": 13511
+},
+"stress": 28,
+"tief_min": 264,
+"wach_min": 15
+},
+"2024-04-16": {
+"auf": "07:21",
+"bett": "22:41",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1978,
+"leicht_min": 259,
+"rem_min": 224,
+"ruhepuls": 48,
+"schlaf_min": 520,
+"schritte": {
+"distanceInMeters": 5661.0,
+"goal": 9250,
+"value": 7082
+},
+"stress": 26,
+"tief_min": 37,
+"vo2max": 56.0,
+"wach_min": 0
+},
+"2024-04-17": {
+"auf": "07:20",
+"bett": "23:09",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1914,
+"leicht_min": 255,
+"rem_min": 148,
+"ruhepuls": 47,
+"schlaf_min": 490,
+"schritte": {
+"distanceInMeters": 2851.0,
+"goal": 9250,
+"value": 3614
+},
+"stress": 16,
+"tief_min": 87,
+"wach_min": 1
+},
+"2024-04-18": {
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1968,
+"ruhepuls": 47,
+"schritte": {
+"distanceInMeters": 5103.0,
+"goal": 9250,
+"value": 6413
+},
+"stress": 22
+},
+"2024-04-19": {
+"auf": "07:23",
+"bett": "21:53",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1975,
+"leicht_min": 344,
+"rem_min": 184,
+"ruhepuls": 47,
+"schlaf_min": 560,
+"schritte": {
+"distanceInMeters": 5416.0,
+"goal": 9250,
+"value": 6550
+},
+"stress": 29,
+"tief_min": 32,
+"vo2max": 56.7,
+"wach_min": 10
+},
+"2024-04-20": {
+"auf": "07:20",
+"bett": "23:36",
+"int_mod": 42,
+"int_vig": 23,
+"kcal": 2492,
+"leicht_min": 243,
+"rem_min": 157,
+"ruhepuls": 48,
+"schlaf_min": 463,
+"schritte": {
+"distanceInMeters": 7321.0,
+"goal": 9250,
+"value": 9210
+},
+"stress": 30,
+"tief_min": 63,
+"vo2max": 57.2,
+"wach_min": 1
+},
+"2024-04-21": {
+"auf": "07:30",
+"bett": "23:07",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1854,
+"leicht_min": 285,
+"rem_min": 161,
+"ruhepuls": 48,
+"schlaf_min": 499,
+"schritte": {
+"distanceInMeters": 1834.0,
+"goal": 9250,
+"value": 2172
+},
+"stress": 24,
+"tief_min": 53,
+"wach_min": 4
+},
+"2024-04-22": {
+"auf": "07:29",
+"bett": "22:34",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1979,
+"leicht_min": 302,
+"rem_min": 168,
+"ruhepuls": 49,
+"schlaf_min": 534,
+"schritte": {
+"distanceInMeters": 6316.0,
+"goal": 9250,
+"value": 7709
+},
+"stress": 35,
+"tief_min": 64,
+"wach_min": 1
+},
+"2024-04-23": {
+"auf": "07:22",
+"bett": "23:20",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1969,
+"leicht_min": 308,
+"rem_min": 165,
+"ruhepuls": 48,
+"schlaf_min": 480,
+"schritte": {
+"distanceInMeters": 4556.0,
+"goal": 8950,
+"value": 5526
+},
+"stress": 30,
+"tief_min": 7,
+"vo2max": 57.9,
+"wach_min": 2
+},
+"2024-04-24": {
+"auf": "07:17",
+"bett": "22:35",
+"int_mod": 72,
+"int_vig": 55,
+"kcal": 2521,
+"leicht_min": 302,
+"rem_min": 152,
+"ruhepuls": 53,
+"schlaf_min": 518,
+"schritte": {
+"distanceInMeters": 11651.0,
+"goal": 8950,
+"value": 13115
+},
+"stress": 36,
+"tief_min": 64,
+"vo2max": 59.0,
+"wach_min": 4
+},
+"2024-04-25": {
+"auf": "07:10",
+"bett": "22:54",
+"int_mod": 17,
+"int_vig": 103,
+"kcal": 2915,
+"leicht_min": 356,
+"rem_min": 103,
+"ruhepuls": 56,
+"schlaf_min": 494,
+"schritte": {
+"distanceInMeters": 8897.0,
+"goal": 8950,
+"value": 10664
+},
+"stress": 42,
+"tief_min": 35,
+"vo2max": 57.7,
+"wach_min": 2
+},
+"2024-04-26": {
+"auf": "06:29",
+"bett": "22:50",
+"int_mod": 8,
+"int_vig": 94,
+"kcal": 2472,
+"leicht_min": 273,
+"rem_min": 170,
+"ruhepuls": 62,
+"schlaf_min": 458,
+"schritte": {
+"distanceInMeters": 10044.0,
+"goal": 8950,
+"value": 11308
+},
+"stress": 34,
+"tief_min": 15,
+"vo2max": 57.8,
+"wach_min": 1
+},
+"2024-04-27": {
+"auf": "06:39",
+"bett": "22:50",
+"int_mod": 70,
+"int_vig": 0,
+"kcal": 2326,
+"leicht_min": 331,
+"rem_min": 137,
+"ruhepuls": 50,
+"schlaf_min": 468,
+"schritte": {
+"distanceInMeters": 16478.0,
+"goal": 8950,
+"value": 18081
+},
+"stress": 29,
+"tief_min": 0,
+"wach_min": 1
+},
+"2024-04-28": {
+"auf": "07:10",
+"bett": "22:51",
+"int_mod": 73,
+"int_vig": 105,
+"kcal": 2987,
+"leicht_min": 282,
+"rem_min": 190,
+"ruhepuls": 50,
+"schlaf_min": 494,
+"schritte": {
+"distanceInMeters": 7861.0,
+"goal": 8950,
+"value": 8977
+},
+"stress": 34,
+"tief_min": 22,
+"vo2max": 56.9,
+"wach_min": 5
+},
+"2024-04-29": {
+"auf": "07:18",
+"bett": "22:31",
+"int_mod": 4,
+"int_vig": 34,
+"kcal": 2408,
+"leicht_min": 293,
+"rem_min": 189,
+"ruhepuls": 53,
+"schlaf_min": 526,
+"schritte": {
+"distanceInMeters": 7493.0,
+"goal": 8950,
+"value": 9221
+},
+"stress": 31,
+"tief_min": 44,
+"vo2max": 57.5,
+"wach_min": 1
+},
+"2024-04-30": {
+"auf": "06:37",
+"bett": "22:31",
+"int_mod": 86,
+"int_vig": 168,
+"kcal": 3094,
+"leicht_min": 240,
+"rem_min": 239,
+"ruhepuls": 49,
+"schlaf_min": 479,
+"schritte": {
+"distanceInMeters": 19112.0,
+"goal": 8950,
+"value": 21247
+},
+"stress": 29,
+"tief_min": 0,
+"vo2max": 57.9,
+"wach_min": 7
+},
+"2024-05-01": {
+"auf": "08:09",
+"bett": "22:08",
+"int_mod": 68,
+"int_vig": 147,
+"kcal": 3380,
+"leicht_min": 432,
+"rem_min": 146,
+"ruhepuls": 53,
+"schlaf_min": 578,
+"schritte": {
+"distanceInMeters": 9381.0,
+"goal": 8950,
+"value": 10595
+},
+"stress": 24,
+"tief_min": 0,
+"vo2max": 55.3,
+"wach_min": 23
+},
+"2024-05-02": {
+"auf": "07:02",
+"bett": "22:45",
+"int_mod": 13,
+"int_vig": 3,
+"kcal": 2129,
+"leicht_min": 223,
+"rem_min": 273,
+"ruhepuls": 48,
+"schlaf_min": 496,
+"schritte": {
+"distanceInMeters": 7451.0,
+"goal": 8950,
+"value": 9364
+},
+"stress": 22,
+"tief_min": 0,
+"wach_min": 1
+},
+"2024-05-03": {
+"auf": "07:11",
+"bett": "22:50",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2285,
+"leicht_min": 265,
+"rem_min": 193,
+"ruhepuls": 46,
+"schlaf_min": 499,
+"schritte": {
+"distanceInMeters": 23610.0,
+"goal": 8950,
+"value": 27011
+},
+"stress": 30,
+"tief_min": 41,
+"vo2max": 55.1,
+"wach_min": 2
+},
+"2024-05-04": {
+"auf": "07:17",
+"bett": "22:55",
+"int_mod": 25,
+"int_vig": 18,
+"kcal": 2448,
+"leicht_min": 296,
+"rem_min": 160,
+"ruhepuls": 46,
+"schlaf_min": 501,
+"schritte": {
+"distanceInMeters": 14871.0,
+"goal": 8950,
+"value": 18002
+},
+"stress": 27,
+"tief_min": 45,
+"vo2max": 54.5,
+"wach_min": 1
+},
+"2024-05-05": {
+"auf": "06:34",
+"bett": "23:28",
+"int_mod": 18,
+"int_vig": 81,
+"kcal": 2394,
+"leicht_min": 228,
+"rem_min": 143,
+"ruhepuls": 46,
+"schlaf_min": 425,
+"schritte": {
+"distanceInMeters": 2555.0,
+"goal": 8950,
+"value": 3150
+},
+"stress": 12,
+"tief_min": 54,
+"wach_min": 1
+},
+"2024-05-06": {
+"auf": "07:18",
+"bett": "22:04",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2008,
+"leicht_min": 338,
+"rem_min": 205,
+"ruhepuls": 46,
+"schlaf_min": 544,
+"schritte": {
+"distanceInMeters": 5545.0,
+"goal": 8950,
+"value": 6949
+},
+"stress": 29,
+"tief_min": 1,
+"wach_min": 10
+},
+"2024-05-07": {
+"auf": "07:25",
+"bett": "22:44",
+"int_mod": 24,
+"int_vig": 2,
+"kcal": 2262,
+"leicht_min": 285,
+"rem_min": 225,
+"ruhepuls": 49,
+"schlaf_min": 521,
+"schritte": {
+"distanceInMeters": 10444.0,
+"goal": 8950,
+"value": 11846
+},
+"stress": 31,
+"tief_min": 11,
+"vo2max": 55.1,
+"wach_min": 0
+},
+"2024-05-08": {
+"auf": "07:22",
+"bett": "22:35",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2109,
+"leicht_min": 359,
+"rem_min": 160,
+"ruhepuls": 44,
+"schlaf_min": 519,
+"schritte": {
+"distanceInMeters": 8113.0,
+"goal": 8950,
+"value": 10015
+},
+"stress": 26,
+"tief_min": 0,
+"wach_min": 8
+},
+"2024-05-09": {
+"auf": "07:36",
+"bett": "23:36",
+"int_mod": 87,
+"int_vig": 120,
+"kcal": 2968,
+"leicht_min": 237,
+"rem_min": 168,
+"ruhepuls": 44,
+"schlaf_min": 472,
+"schritte": {
+"distanceInMeters": 9499.0,
+"goal": 8950,
+"value": 10596
+},
+"stress": 19,
+"tief_min": 67,
+"vo2max": 55.6,
+"wach_min": 8
+},
+"2024-05-10": {
+"auf": "07:19",
+"bett": "22:57",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2131,
+"leicht_min": 302,
+"rem_min": 194,
+"ruhepuls": 45,
+"schlaf_min": 502,
+"schritte": {
+"distanceInMeters": 9575.0,
+"goal": 8950,
+"value": 11029
+},
+"stress": 17,
+"tief_min": 6,
+"vo2max": 56.4,
+"wach_min": 0
+},
+"2024-05-11": {
+"auf": "07:19",
+"bett": "23:10",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2083,
+"leicht_min": 261,
+"rem_min": 156,
+"ruhepuls": 48,
+"schlaf_min": 489,
+"schritte": {
+"distanceInMeters": 6965.0,
+"goal": 8950,
+"value": 8452
+},
+"stress": 32,
+"tief_min": 72,
+"wach_min": 0
+},
+"2024-05-12": {
+"auf": "07:43",
+"bett": "23:56",
+"int_mod": 24,
+"int_vig": 118,
+"kcal": 3200,
+"leicht_min": 238,
+"rem_min": 227,
+"ruhepuls": 54,
+"schlaf_min": 465,
+"schritte": {
+"distanceInMeters": 9817.0,
+"goal": 8950,
+"value": 12325
+},
+"stress": 26,
+"tief_min": 0,
+"vo2max": 56.3,
+"wach_min": 2
+},
+"2024-05-13": {
+"auf": "07:23",
+"bett": "22:11",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1994,
+"leicht_min": 315,
+"rem_min": 227,
+"ruhepuls": 46,
+"schlaf_min": 542,
+"schritte": {
+"distanceInMeters": 8926.0,
+"goal": 8950,
+"value": 9841
+},
+"stress": 17,
+"tief_min": 0,
+"wach_min": 10
+},
+"2024-05-14": {
+"auf": "07:15",
+"bett": "22:41",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2214,
+"leicht_min": 297,
+"rem_min": 198,
+"ruhepuls": 49,
+"schlaf_min": 511,
+"schritte": {
+"distanceInMeters": 12088.0,
+"goal": 8950,
+"value": 14201
+},
+"stress": 29,
+"tief_min": 16,
+"vo2max": 56.9,
+"wach_min": 3
+},
+"2024-05-15": {
+"auf": "06:56",
+"bett": "22:51",
+"int_mod": 29,
+"int_vig": 18,
+"kcal": 2193,
+"leicht_min": 219,
+"rem_min": 196,
+"ruhepuls": 47,
+"schlaf_min": 484,
+"schritte": {
+"distanceInMeters": 10250.0,
+"goal": 8950,
+"value": 12124
+},
+"stress": 27,
+"tief_min": 69,
+"vo2max": 56.4,
+"wach_min": 1
+},
+"2024-05-16": {
+"auf": "07:14",
+"bett": "23:06",
+"int_mod": 11,
+"int_vig": 119,
+"kcal": 2854,
+"leicht_min": 257,
+"rem_min": 186,
+"ruhepuls": 47,
+"schlaf_min": 486,
+"schritte": {
+"distanceInMeters": 5518.0,
+"goal": 8950,
+"value": 6854
+},
+"stress": 30,
+"tief_min": 43,
+"vo2max": 57.3,
+"wach_min": 2
+},
+"2024-05-17": {
+"auf": "07:35",
+"bett": "22:28",
+"int_mod": 86,
+"int_vig": 8,
+"kcal": 2234,
+"leicht_min": 365,
+"rem_min": 160,
+"ruhepuls": 49,
+"schlaf_min": 544,
+"schritte": {
+"distanceInMeters": 9570.0,
+"goal": 8950,
+"value": 10895
+},
+"stress": 23,
+"tief_min": 19,
+"vo2max": 57.8,
+"wach_min": 3
+},
+"2024-05-18": {
+"auf": "06:44",
+"bett": "23:22",
+"int_mod": 10,
+"int_vig": 3,
+"kcal": 2210,
+"leicht_min": 255,
+"rem_min": 147,
+"ruhepuls": 48,
+"schlaf_min": 442,
+"schritte": {
+"distanceInMeters": 14557.0,
+"goal": 8950,
+"value": 16723
+},
+"stress": 24,
+"tief_min": 40,
+"wach_min": 0
+},
+"2024-05-19": {
+"auf": "06:51",
+"bett": "23:11",
+"int_mod": 112,
+"int_vig": 81,
+"kcal": 2726,
+"leicht_min": 238,
+"rem_min": 170,
+"ruhepuls": 49,
+"schlaf_min": 459,
+"schritte": {
+"distanceInMeters": 6667.0,
+"goal": 8950,
+"value": 7473
+},
+"stress": 25,
+"tief_min": 51,
+"vo2max": 56.1,
+"wach_min": 1
+},
+"2024-05-20": {
+"auf": "07:40",
+"bett": "22:42",
+"int_mod": 88,
+"int_vig": 11,
+"kcal": 2444,
+"leicht_min": 239,
+"rem_min": 228,
+"ruhepuls": 45,
+"schlaf_min": 537,
+"schritte": {
+"distanceInMeters": 11907.0,
+"goal": 8950,
+"value": 18598
+},
+"stress": 17,
+"tief_min": 70,
+"vo2max": 58.3,
+"wach_min": 1
+},
+"2024-05-21": {
+"auf": "07:02",
+"bett": "22:26",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2012,
+"leicht_min": 287,
+"rem_min": 133,
+"ruhepuls": 46,
+"schlaf_min": 516,
+"schritte": {
+"distanceInMeters": 7537.0,
+"goal": 8950,
+"value": 9143
+},
+"stress": 21,
+"tief_min": 96,
+"wach_min": 0
+},
+"2024-05-22": {
+"auf": "07:09",
+"bett": "22:56",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2166,
+"leicht_min": 256,
+"rem_min": 150,
+"ruhepuls": 43,
+"schlaf_min": 491,
+"schritte": {
+"distanceInMeters": 11454.0,
+"goal": 8950,
+"value": 13649
+},
+"stress": 24,
+"tief_min": 85,
+"wach_min": 2
+},
+"2024-05-23": {
+"auf": "07:14",
+"bett": "22:58",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2151,
+"leicht_min": 252,
+"rem_min": 158,
+"ruhepuls": 46,
+"schlaf_min": 494,
+"schritte": {
+"distanceInMeters": 12306.0,
+"goal": 8950,
+"value": 14167
+},
+"stress": 23,
+"tief_min": 84,
+"wach_min": 2
+},
+"2024-05-24": {
+"auf": "06:36",
+"bett": "22:46",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2040,
+"leicht_min": 220,
+"rem_min": 137,
+"ruhepuls": 44,
+"schlaf_min": 469,
+"schritte": {
+"distanceInMeters": 8564.0,
+"goal": 8950,
+"value": 10264
+},
+"stress": 29,
+"tief_min": 112,
+"wach_min": 1
+},
+"2024-05-25": {
+"int_mod": 41,
+"int_vig": 66,
+"kcal": 2576,
+"ruhepuls": 46,
+"schritte": {
+"distanceInMeters": 6099.0,
+"goal": 8950,
+"value": 7787
+},
+"stress": 48
+},
+"2024-05-26": {
+"auf": "09:07",
+"bett": "22:10",
+"int_mod": 65,
+"int_vig": 26,
+"kcal": 3485,
+"leicht_min": 440,
+"rem_min": 176,
+"ruhepuls": 47,
+"schlaf_min": 619,
+"schritte": {
+"distanceInMeters": 6562.0,
+"goal": 8950,
+"value": 9542
+},
+"stress": 25,
+"tief_min": 3,
+"wach_min": 24
+},
+"2024-05-27": {
+"auf": "08:15",
+"bett": "23:19",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1908,
+"leicht_min": 337,
+"rem_min": 170,
+"ruhepuls": 47,
+"schlaf_min": 534,
+"schritte": {
+"distanceInMeters": 3803.0,
+"goal": 8950,
+"value": 4376
+},
+"stress": 30,
+"tief_min": 27,
+"wach_min": 2
+},
+"2024-05-28": {
+"auf": "04:36",
+"bett": "23:47",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2317,
+"leicht_min": 161,
+"rem_min": 66,
+"ruhepuls": 46,
+"schlaf_min": 287,
+"schritte": {
+"distanceInMeters": 12855.0,
+"goal": 8950,
+"value": 16350
+},
+"stress": 39,
+"tief_min": 60,
+"wach_min": 2
+},
+"2024-05-29": {
+"auf": "09:07",
+"bett": "22:27",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2030,
+"leicht_min": 331,
+"rem_min": 265,
+"ruhepuls": 50,
+"schlaf_min": 637,
+"schritte": {
+"distanceInMeters": 7267.0,
+"goal": 8950,
+"value": 8942
+},
+"stress": 31,
+"tief_min": 41,
+"wach_min": 3
+},
+"2024-05-30": {
+"auf": "07:58",
+"bett": "21:54",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2190,
+"leicht_min": 322,
+"rem_min": 263,
+"ruhepuls": 51,
+"schlaf_min": 585,
+"schritte": {
+"distanceInMeters": 8744.0,
+"goal": 8950,
+"value": 10692
+},
+"stress": 28,
+"tief_min": 0,
+"wach_min": 19
+},
+"2024-05-31": {
+"auf": "08:19",
+"bett": "22:45",
+"int_mod": 11,
+"int_vig": 0,
+"kcal": 2196,
+"leicht_min": 294,
+"rem_min": 218,
+"ruhepuls": 44,
+"schlaf_min": 559,
+"schritte": {
+"distanceInMeters": 9675.0,
+"goal": 8950,
+"value": 12058
+},
+"stress": 28,
+"tief_min": 47,
+"wach_min": 15
+},
+"2024-06-01": {
+"int_mod": 30,
+"int_vig": 51,
+"kcal": 2481,
+"ruhepuls": 53,
+"schritte": {
+"distanceInMeters": 3175.0,
+"goal": 8950,
+"value": 3937
+},
+"stress": 57
+},
+"2024-06-02": {
+"auf": "08:11",
+"bett": "23:00",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1961,
+"leicht_min": 274,
+"rem_min": 276,
+"ruhepuls": 47,
+"schlaf_min": 550,
+"schritte": {
+"distanceInMeters": 2470.0,
+"goal": 8950,
+"value": 3025
+},
+"stress": 24,
+"tief_min": 0,
+"wach_min": 1
+},
+"2024-06-03": {
+"auf": "07:19",
+"bett": "22:48",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2124,
+"leicht_min": 294,
+"rem_min": 185,
+"ruhepuls": 45,
+"schlaf_min": 509,
+"schritte": {
+"distanceInMeters": 6063.0,
+"goal": 8950,
+"value": 7433
+},
+"stress": 25,
+"tief_min": 30,
+"wach_min": 2
+},
+"2024-06-04": {
+"auf": "07:28",
+"bett": "23:05",
+"int_mod": 5,
+"int_vig": 118,
+"kcal": 3008,
+"leicht_min": 257,
+"rem_min": 157,
+"ruhepuls": 48,
+"schlaf_min": 501,
+"schritte": {
+"distanceInMeters": 6209.0,
+"goal": 8950,
+"value": 7566
+},
+"stress": 20,
+"tief_min": 87,
+"wach_min": 2
+},
+"2024-06-05": {
+"auf": "07:25",
+"bett": "22:53",
+"int_mod": 64,
+"int_vig": 50,
+"kcal": 2556,
+"leicht_min": 394,
+"rem_min": 107,
+"ruhepuls": 52,
+"schlaf_min": 510,
+"schritte": {
+"distanceInMeters": 10887.0,
+"goal": 8950,
+"value": 12453
+},
+"stress": 23,
+"tief_min": 9,
+"wach_min": 2
+},
+"2024-06-06": {
+"auf": "07:27",
+"bett": "22:56",
+"int_mod": 61,
+"int_vig": 37,
+"kcal": 2505,
+"leicht_min": 266,
+"rem_min": 202,
+"ruhepuls": 48,
+"schlaf_min": 508,
+"schritte": {
+"distanceInMeters": 12736.0,
+"goal": 8950,
+"value": 13897
+},
+"stress": 26,
+"tief_min": 40,
+"wach_min": 3
+},
+"2024-06-07": {
+"auf": "07:16",
+"bett": "23:01",
+"int_mod": 75,
+"int_vig": 5,
+"kcal": 2701,
+"leicht_min": 255,
+"rem_min": 203,
+"ruhepuls": 50,
+"schlaf_min": 490,
+"schritte": {
+"distanceInMeters": 21473.0,
+"goal": 8950,
+"value": 22867
+},
+"stress": 34,
+"tief_min": 32,
+"wach_min": 5
+},
+"2024-06-08": {
+"auf": "07:02",
+"bett": "23:12",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2322,
+"leicht_min": 320,
+"rem_min": 113,
+"ruhepuls": 47,
+"schlaf_min": 468,
+"schritte": {
+"distanceInMeters": 8916.0,
+"goal": 8950,
+"value": 10030
+},
+"stress": 27,
+"tief_min": 35,
+"wach_min": 2
+},
+"2024-06-09": {
+"int_mod": 18,
+"int_vig": 81,
+"kcal": 2542,
+"ruhepuls": 46,
+"schritte": {
+"distanceInMeters": 5984.0,
+"goal": 8950,
+"value": 6490
+},
+"stress": -2
+},
+"2024-06-10": {
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1990,
+"ruhepuls": 49,
+"schritte": {
+"distanceInMeters": 4969.0,
+"goal": 8950,
+"value": 6158
+},
+"stress": 32
+},
+"2024-06-11": {
+"auf": "07:21",
+"bett": "22:05",
+"int_mod": 10,
+"int_vig": 104,
+"kcal": 2928,
+"leicht_min": 307,
+"rem_min": 164,
+"ruhepuls": 46,
+"schlaf_min": 538,
+"schritte": {
+"distanceInMeters": 5913.0,
+"goal": 8950,
+"value": 7229
+},
+"stress": 21,
+"tief_min": 67,
+"wach_min": 18
+},
+"2024-06-12": {
+"auf": "07:20",
+"bett": "22:47",
+"int_mod": 77,
+"int_vig": 3,
+"kcal": 2513,
+"leicht_min": 287,
+"rem_min": 191,
+"ruhepuls": 50,
+"schlaf_min": 509,
+"schritte": {
+"distanceInMeters": 12832.0,
+"goal": 8950,
+"value": 14403
+},
+"stress": 33,
+"tief_min": 31,
+"wach_min": 4
+},
+"2024-06-13": {
+"auf": "07:16",
+"bett": "23:09",
+"int_mod": 11,
+"int_vig": 133,
+"kcal": 2911,
+"leicht_min": 272,
+"rem_min": 213,
+"ruhepuls": 48,
+"schlaf_min": 485,
+"schritte": {
+"distanceInMeters": 4808.0,
+"goal": 8950,
+"value": 5882
+},
+"stress": 25,
+"tief_min": 0,
+"wach_min": 2
+},
+"2024-06-14": {
+"int_mod": 44,
+"int_vig": 2,
+"kcal": 2760,
+"ruhepuls": 53,
+"schritte": {
+"distanceInMeters": 22438.0,
+"goal": 8950,
+"value": 25030
+},
+"stress": 51
+},
+"2024-06-15": {
+"auf": "06:45",
+"bett": "23:49",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2294,
+"leicht_min": 272,
+"rem_min": 111,
+"ruhepuls": 47,
+"schlaf_min": 413,
+"schritte": {
+"distanceInMeters": 13908.0,
+"goal": 8950,
+"value": 16161
+},
+"stress": 13,
+"tief_min": 30,
+"wach_min": 3
+},
+"2024-06-16": {
+"auf": "07:15",
+"bett": "22:25",
+"int_mod": 8,
+"int_vig": 188,
+"kcal": 3184,
+"leicht_min": 310,
+"rem_min": 168,
+"ruhepuls": 46,
+"schlaf_min": 528,
+"schritte": {
+"distanceInMeters": 2328.0,
+"goal": 8950,
+"value": 2855
+},
+"stress": 18,
+"tief_min": 50,
+"wach_min": 2
+},
+"2024-06-17": {
+"auf": "07:18",
+"bett": "22:43",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2080,
+"leicht_min": 257,
+"rem_min": 213,
+"ruhepuls": 45,
+"schlaf_min": 514,
+"schritte": {
+"distanceInMeters": 5894.0,
+"goal": 8950,
+"value": 7264
+},
+"stress": 18,
+"tief_min": 44,
+"wach_min": 1
+},
+"2024-06-18": {
+"auf": "07:23",
+"bett": "21:44",
+"int_mod": 61,
+"int_vig": 36,
+"kcal": 2510,
+"leicht_min": 356,
+"rem_min": 195,
+"ruhepuls": 44,
+"schlaf_min": 568,
+"schritte": {
+"distanceInMeters": 9208.0,
+"goal": 8950,
+"value": 11050
+},
+"stress": 21,
+"tief_min": 17,
+"wach_min": 11
+},
+"2024-06-19": {
+"auf": "07:13",
+"bett": "23:26",
+"int_mod": 93,
+"int_vig": 24,
+"kcal": 2514,
+"leicht_min": 298,
+"rem_min": 107,
+"ruhepuls": 48,
+"schlaf_min": 466,
+"schritte": {
+"distanceInMeters": 12256.0,
+"goal": 8950,
+"value": 13530
+},
+"stress": 23,
+"tief_min": 61,
+"wach_min": 1
+},
+"2024-06-20": {
+"auf": "07:32",
+"bett": "23:01",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2272,
+"leicht_min": 301,
+"rem_min": 203,
+"ruhepuls": 45,
+"schlaf_min": 504,
+"schritte": {
+"distanceInMeters": 10097.0,
+"goal": 8950,
+"value": 11661
+},
+"stress": 28,
+"tief_min": 0,
+"wach_min": 7
+},
+"2024-06-21": {
+"auf": "07:10",
+"bett": "23:17",
+"int_mod": 17,
+"int_vig": 76,
+"kcal": 2658,
+"leicht_min": 270,
+"rem_min": 166,
+"ruhepuls": 45,
+"schlaf_min": 471,
+"schritte": {
+"distanceInMeters": 16944.0,
+"goal": 8950,
+"value": 19021
+},
+"stress": 32,
+"tief_min": 35,
+"vo2max": 59.4,
+"wach_min": 2
+},
+"2024-06-22": {
+"int_mod": 46,
+"int_vig": 23,
+"kcal": 2958,
+"ruhepuls": 49,
+"schritte": {
+"distanceInMeters": 25520.0,
+"goal": 8950,
+"value": 30002
+},
+"stress": 35,
+"vo2max": 59.1
+},
+"2024-06-23": {
+"auf": "07:29",
+"bett": "23:26",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1891,
+"leicht_min": 256,
+"rem_min": 150,
+"ruhepuls": 45,
+"schlaf_min": 483,
+"schritte": {
+"distanceInMeters": 1224.0,
+"goal": 8950,
+"value": 1465
+},
+"stress": 11,
+"tief_min": 77,
+"vo2max": 59.3,
+"wach_min": 0
+},
+"2024-06-24": {
+"auf": "07:26",
+"bett": "23:37",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2037,
+"leicht_min": 254,
+"rem_min": 106,
+"ruhepuls": 46,
+"schlaf_min": 468,
+"schritte": {
+"distanceInMeters": 4970.0,
+"goal": 8950,
+"value": 6067
+},
+"stress": 28,
+"tief_min": 108,
+"wach_min": 1
+},
+"2024-06-25": {
+"auf": "07:25",
+"bett": "23:13",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2136,
+"leicht_min": 307,
+"rem_min": 150,
+"ruhepuls": 49,
+"schlaf_min": 490,
+"schritte": {
+"distanceInMeters": 6864.0,
+"goal": 8950,
+"value": 8379
+},
+"stress": 36,
+"tief_min": 33,
+"vo2max": 59.5,
+"wach_min": 2
+},
+"2024-06-26": {
+"auf": "07:19",
+"bett": "00:01",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1443,
+"leicht_min": 199,
+"rem_min": 190,
+"ruhepuls": 50,
+"schlaf_min": 438,
+"schritte": {
+"distanceInMeters": 5130.0,
+"goal": 8950,
+"value": 6347
+},
+"stress": 33,
+"tief_min": 49,
+"vo2max": 58.3,
+"wach_min": 0
+},
+"2024-06-29": {
+"schritte": {}
+},
+"2024-06-30": {
+"kcal": 314,
+"schritte": {}
+},
+"2024-07-07": {
+"schritte": {}
+},
+"2024-07-08": {
+"auf": "07:04",
+"bett": "00:04",
+"int_mod": 10,
+"int_vig": 0,
+"kcal": 2559,
+"leicht_min": 300,
+"rem_min": 0,
+"ruhepuls": 45,
+"schlaf_min": 414,
+"schritte": {
+"distanceInMeters": 19417.0,
+"goal": 8950,
+"value": 23412
+},
+"stress": 32,
+"tief_min": 114,
+"wach_min": 6
+},
+"2024-07-09": {
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1952,
+"ruhepuls": 48,
+"schritte": {
+"distanceInMeters": 7223.0,
+"goal": 8950,
+"value": 8969
+},
+"stress": 6
+},
+"2024-07-10": {
+"auf": "05:43",
+"bett": "23:53",
+"int_mod": 9,
+"int_vig": 4,
+"kcal": 2477,
+"leicht_min": 268,
+"rem_min": 0,
+"ruhepuls": 47,
+"schlaf_min": 345,
+"schritte": {
+"distanceInMeters": 24169.0,
+"goal": 8950,
+"value": 27670
+},
+"stress": 33,
+"tief_min": 77,
+"wach_min": 5
+},
+"2024-07-11": {
+"int_mod": 17,
+"int_vig": 2,
+"kcal": 2391,
+"ruhepuls": 43,
+"schritte": {
+"distanceInMeters": 19648.0,
+"goal": 8950,
+"value": 22916
+},
+"stress": 49
+},
+"2024-07-12": {
+"auf": "07:00",
+"bett": "23:46",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2517,
+"leicht_min": 281,
+"rem_min": 0,
+"ruhepuls": 47,
+"schlaf_min": 432,
+"schritte": {
+"distanceInMeters": 21136.0,
+"goal": 8950,
+"value": 25500
+},
+"stress": 20,
+"tief_min": 151,
+"wach_min": 2
+},
+"2024-07-13": {
+"auf": "09:16",
+"bett": "00:50",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2185,
+"leicht_min": 371,
+"rem_min": 0,
+"ruhepuls": 44,
+"schlaf_min": 499,
+"schritte": {
+"distanceInMeters": 11050.0,
+"goal": 8950,
+"value": 13481
+},
+"stress": 29,
+"tief_min": 128,
+"wach_min": 7
+},
+"2024-07-14": {
+"int_mod": 16,
+"int_vig": 0,
+"kcal": 3087,
+"ruhepuls": 51,
+"schritte": {
+"distanceInMeters": 11364.0,
+"goal": 8950,
+"value": 12639
+},
+"stress": 26
+},
+"2024-07-15": {
+"auf": "07:24",
+"bett": "23:30",
+"int_mod": 26,
+"int_vig": 0,
+"kcal": 2424,
+"leicht_min": 377,
+"rem_min": 0,
+"ruhepuls": 48,
+"schlaf_min": 467,
+"schritte": {
+"distanceInMeters": 12998.0,
+"goal": 8950,
+"value": 14105
+},
+"stress": 34,
+"tief_min": 90,
+"wach_min": 7
+},
+"2024-07-16": {
+"auf": "07:38",
+"bett": "23:29",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2082,
+"leicht_min": 370,
+"rem_min": 0,
+"ruhepuls": 48,
+"schlaf_min": 475,
+"schritte": {
+"distanceInMeters": 7253.0,
+"goal": 8950,
+"value": 8925
+},
+"stress": 25,
+"tief_min": 105,
+"wach_min": 14
+},
+"2024-07-17": {
+"auf": "07:42",
+"bett": "23:36",
+"int_mod": 3,
+"int_vig": 32,
+"kcal": 2241,
+"leicht_min": 319,
+"rem_min": 0,
+"ruhepuls": 43,
+"schlaf_min": 480,
+"schritte": {
+"distanceInMeters": 15328.0,
+"goal": 8950,
+"value": 12483
+},
+"stress": 23,
+"tief_min": 161,
+"vo2max": 59.9,
+"wach_min": 6
+},
+"2024-07-18": {
+"auf": "07:30",
+"bett": "23:20",
+"int_mod": 68,
+"int_vig": 21,
+"kcal": 2601,
+"leicht_min": 383,
+"rem_min": 0,
+"ruhepuls": 42,
+"schlaf_min": 483,
+"schritte": {
+"distanceInMeters": 16921.0,
+"goal": 8950,
+"value": 19569
+},
+"stress": 25,
+"tief_min": 100,
+"wach_min": 7
+},
+"2024-07-19": {
+"auf": "07:17",
+"bett": "23:00",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2152,
+"leicht_min": 321,
+"rem_min": 0,
+"ruhepuls": 45,
+"schlaf_min": 495,
+"schritte": {
+"distanceInMeters": 8073.0,
+"goal": 8950,
+"value": 9326
+},
+"stress": 26,
+"tief_min": 174,
+"wach_min": 2
+},
+"2024-07-20": {
+"auf": "06:03",
+"bett": "23:34",
+"int_mod": 68,
+"int_vig": 55,
+"kcal": 2464,
+"leicht_min": 262,
+"rem_min": 0,
+"ruhepuls": 42,
+"schlaf_min": 388,
+"schritte": {
+"distanceInMeters": 11633.0,
+"goal": 8950,
+"value": 12903
+},
+"stress": 13,
+"tief_min": 126,
+"wach_min": 1
+},
+"2024-07-21": {
+"auf": "07:52",
+"bett": "23:26",
+"int_mod": 20,
+"int_vig": 2,
+"kcal": 3719,
+"leicht_min": 391,
+"rem_min": 0,
+"ruhepuls": 47,
+"schlaf_min": 506,
+"schritte": {
+"distanceInMeters": 3858.0,
+"goal": 8950,
+"value": 4363
+},
+"stress": 36,
+"tief_min": 115,
+"wach_min": 0
+},
+"2024-07-22": {
+"auf": "07:25",
+"bett": "23:40",
+"int_mod": 2,
+"int_vig": 34,
+"kcal": 2265,
+"leicht_min": 348,
+"rem_min": 0,
+"ruhepuls": 46,
+"schlaf_min": 446,
+"schritte": {
+"distanceInMeters": 10919.0,
+"goal": 8950,
+"value": 9604
+},
+"stress": 26,
+"tief_min": 98,
+"vo2max": 62.0,
+"wach_min": 19
+},
+"2024-07-23": {
+"auf": "07:31",
+"bett": "22:48",
+"int_mod": 11,
+"int_vig": 114,
+"kcal": 3153,
+"leicht_min": 280,
+"rem_min": 0,
+"ruhepuls": 43,
+"schlaf_min": 515,
+"schritte": {
+"distanceInMeters": 9073.0,
+"goal": 8950,
+"value": 10276
+},
+"stress": 27,
+"tief_min": 235,
+"wach_min": 8
+},
+"2024-07-24": {
+"auf": "07:24",
+"bett": "22:53",
+"int_mod": 51,
+"int_vig": 66,
+"kcal": 2860,
+"leicht_min": 319,
+"rem_min": 0,
+"ruhepuls": 43,
+"schlaf_min": 500,
+"schritte": {
+"distanceInMeters": 24932.0,
+"goal": 8950,
+"value": 25136
+},
+"stress": 25,
+"tief_min": 181,
+"wach_min": 11
+},
+"2024-07-25": {
+"auf": "07:13",
+"bett": "22:54",
+"int_mod": 11,
+"int_vig": 106,
+"kcal": 2649,
+"leicht_min": 386,
+"rem_min": 0,
+"ruhepuls": 43,
+"schlaf_min": 494,
+"schritte": {
+"distanceInMeters": 4466.0,
+"goal": 8950,
+"value": 5393
+},
+"stress": 15,
+"tief_min": 108,
+"wach_min": 5
+},
+"2024-07-26": {
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2031,
+"ruhepuls": 41,
+"schritte": {
+"distanceInMeters": 9178.0,
+"goal": 8950,
+"value": 10860
+},
+"stress": 20
+},
+"2024-07-27": {
+"auf": "06:27",
+"bett": "23:13",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2648,
+"leicht_min": 289,
+"rem_min": 0,
+"ruhepuls": 42,
+"schlaf_min": 434,
+"schritte": {
+"distanceInMeters": 27189.0,
+"goal": 8950,
+"value": 28681
+},
+"stress": 26,
+"tief_min": 145,
+"wach_min": 0
+},
+"2024-07-28": {
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1904,
+"ruhepuls": 44,
+"schritte": {
+"distanceInMeters": 1613.0,
+"goal": 8950,
+"value": 1986
+},
+"stress": 15
+},
+"2024-07-29": {
+"auf": "07:12",
+"bett": "22:35",
+"int_mod": 91,
+"int_vig": 122,
+"kcal": 3123,
+"leicht_min": 346,
+"rem_min": 0,
+"ruhepuls": 43,
+"schlaf_min": 512,
+"schritte": {
+"distanceInMeters": 16142.0,
+"goal": 8950,
+"value": 17572
+},
+"stress": 25,
+"tief_min": 166,
+"wach_min": 5
+},
+"2024-07-30": {
+"auf": "06:13",
+"bett": "23:03",
+"int_mod": 59,
+"int_vig": 48,
+"kcal": 2911,
+"leicht_min": 335,
+"rem_min": 0,
+"ruhepuls": 45,
+"schlaf_min": 424,
+"schritte": {
+"distanceInMeters": 17672.0,
+"goal": 8950,
+"value": 19716
+},
+"stress": 16,
+"tief_min": 89,
+"wach_min": 6
+},
+"2024-07-31": {
+"auf": "07:23",
+"bett": "22:59",
+"int_mod": 23,
+"int_vig": 83,
+"kcal": 2862,
+"leicht_min": 392,
+"rem_min": 0,
+"ruhepuls": 41,
+"schlaf_min": 504,
+"schritte": {
+"distanceInMeters": 11900.0,
+"goal": 8950,
+"value": 13590
+},
+"stress": 27,
+"tief_min": 112,
+"wach_min": 0
+},
+"2024-08-01": {
+"auf": "07:31",
+"bett": "23:18",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2360,
+"leicht_min": 392,
+"rem_min": 0,
+"ruhepuls": 43,
+"schlaf_min": 470,
+"schritte": {
+"distanceInMeters": 14146.0,
+"goal": 8950,
+"value": 16142
+},
+"stress": 22,
+"tief_min": 78,
+"wach_min": 23
+},
+"2024-08-02": {
+"auf": "06:35",
+"bett": "23:18",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2300,
+"leicht_min": 254,
+"rem_min": 0,
+"ruhepuls": 44,
+"schlaf_min": 437,
+"schritte": {
+"distanceInMeters": 15763.0,
+"goal": 8950,
+"value": 17057
+},
+"stress": 24,
+"tief_min": 183,
+"wach_min": 0
+},
+"2024-08-03": {
+"int_mod": 17,
+"int_vig": 30,
+"kcal": 2173,
+"ruhepuls": 43,
+"schritte": {
+"distanceInMeters": 4035.0,
+"goal": 8950,
+"value": 4808
+},
+"stress": 18
+},
+"2024-08-04": {
+"auf": "06:10",
+"bett": "22:42",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2287,
+"leicht_min": 284,
+"rem_min": 0,
+"ruhepuls": 42,
+"schlaf_min": 442,
+"schritte": {
+"distanceInMeters": 12835.0,
+"goal": 8950,
+"value": 13689
+},
+"stress": 21,
+"tief_min": 158,
+"wach_min": 6
+},
+"2024-08-05": {
+"auf": "07:50",
+"bett": "23:08",
+"int_mod": 70,
+"int_vig": 55,
+"kcal": 3399,
+"leicht_min": 322,
+"rem_min": 0,
+"ruhepuls": 44,
+"schlaf_min": 515,
+"schritte": {
+"distanceInMeters": 8447.0,
+"goal": 8950,
+"value": 9648
+},
+"stress": 34,
+"tief_min": 193,
+"wach_min": 7
+},
+"2024-08-06": {
+"auf": "06:22",
+"bett": "23:25",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2689,
+"leicht_min": 298,
+"rem_min": 0,
+"ruhepuls": 45,
+"schlaf_min": 412,
+"schritte": {
+"distanceInMeters": 20760.0,
+"goal": 8950,
+"value": 22359
+},
+"stress": 31,
+"tief_min": 114,
+"wach_min": 5
+},
+"2024-08-07": {
+"int_mod": 38,
+"int_vig": 84,
+"kcal": 3948,
+"ruhepuls": 41,
+"schritte": {
+"distanceInMeters": 3303.0,
+"goal": 8950,
+"value": 3997
+},
+"stress": 18
+},
+"2024-08-08": {
+"auf": "07:38",
+"bett": "23:35",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2286,
+"leicht_min": 236,
+"rem_min": 0,
+"ruhepuls": 40,
+"schlaf_min": 475,
+"schritte": {
+"distanceInMeters": 10928.0,
+"goal": 8950,
+"value": 12503
+},
+"stress": 34,
+"tief_min": 239,
+"wach_min": 8
+},
+"2024-08-09": {
+"auf": "07:37",
+"bett": "00:16",
+"int_mod": 12,
+"int_vig": 105,
+"kcal": 2981,
+"leicht_min": 285,
+"rem_min": 0,
+"ruhepuls": 36,
+"schlaf_min": 433,
+"schritte": {
+"distanceInMeters": 6751.0,
+"goal": 8950,
+"value": 7345
+},
+"stress": 30,
+"tief_min": 148,
+"wach_min": 8
+},
+"2024-08-10": {
+"auf": "08:21",
+"bett": "22:58",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2097,
+"leicht_min": 404,
+"rem_min": 0,
+"ruhepuls": 39,
+"schlaf_min": 544,
+"schritte": {
+"distanceInMeters": 276.0,
+"goal": 8950,
+"value": 272
+},
+"stress": 15,
+"tief_min": 140,
+"wach_min": 19
+},
+"2024-08-11": {
+"int_mod": 50,
+"int_vig": 36,
+"kcal": 2758,
+"ruhepuls": 47,
+"schritte": {
+"distanceInMeters": 13518.0,
+"goal": 8950,
+"value": 18242
+},
+"stress": 48
+},
+"2024-08-12": {
+"auf": "06:17",
+"bett": "22:01",
+"int_mod": 10,
+"int_vig": 35,
+"kcal": 2944,
+"leicht_min": 404,
+"rem_min": 0,
+"ruhepuls": 46,
+"schlaf_min": 496,
+"schritte": {
+"distanceInMeters": 11667.0,
+"goal": 8950,
+"value": 13176
+},
+"stress": 31,
+"tief_min": 92,
+"wach_min": 0
+},
+"2024-08-13": {
+"int_mod": 76,
+"int_vig": 13,
+"kcal": 2450,
+"ruhepuls": 45,
+"schritte": {
+"distanceInMeters": 14184.0,
+"goal": 8950,
+"value": 18381
+},
+"stress": 50
+},
+"2024-08-14": {
+"auf": "08:09",
+"bett": "00:40",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2193,
+"leicht_min": 215,
+"rem_min": 0,
+"ruhepuls": 45,
+"schlaf_min": 442,
+"schritte": {
+"distanceInMeters": 10657.0,
+"goal": 8950,
+"value": 11746
+},
+"stress": 25,
+"tief_min": 227,
+"wach_min": 7
+},
+"2024-08-15": {
+"auf": "04:30",
+"bett": "20:38",
+"int_mod": 58,
+"int_vig": 70,
+"kcal": 3331,
+"leicht_min": 359,
+"rem_min": 0,
+"ruhepuls": 42,
+"schlaf_min": 470,
+"schritte": {
+"distanceInMeters": 12348.0,
+"goal": 8950,
+"value": 13761
+},
+"stress": 38,
+"tief_min": 111,
+"wach_min": 2
+},
+"2024-08-16": {
+"auf": "07:52",
+"bett": "23:33",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2259,
+"leicht_min": 390,
+"rem_min": 0,
+"ruhepuls": 45,
+"schlaf_min": 491,
+"schritte": {
+"distanceInMeters": 13107.0,
+"goal": 8950,
+"value": 13937
+},
+"stress": 27,
+"tief_min": 101,
+"wach_min": 8
+},
+"2024-08-17": {
+"auf": "07:17",
+"bett": "22:25",
+"int_mod": 13,
+"int_vig": 43,
+"kcal": 2910,
+"leicht_min": 433,
+"rem_min": 0,
+"ruhepuls": 43,
+"schlaf_min": 530,
+"schritte": {
+"distanceInMeters": 11550.0,
+"goal": 8950,
+"value": 12631
+},
+"stress": 27,
+"tief_min": 97,
+"wach_min": 2
+},
+"2024-08-18": {
+"auf": "06:52",
+"bett": "22:34",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2085,
+"leicht_min": 343,
+"rem_min": 0,
+"ruhepuls": 43,
+"schlaf_min": 493,
+"schritte": {
+"distanceInMeters": 7929.0,
+"goal": 8950,
+"value": 9084
+},
+"stress": 19,
+"tief_min": 150,
+"wach_min": 5
+},
+"2024-08-19": {
+"auf": "07:37",
+"bett": "22:27",
+"int_mod": 37,
+"int_vig": 106,
+"kcal": 3727,
+"leicht_min": 404,
+"rem_min": 0,
+"ruhepuls": 42,
+"schlaf_min": 532,
+"schritte": {
+"distanceInMeters": 9165.0,
+"goal": 8950,
+"value": 10603
+},
+"stress": 28,
+"tief_min": 128,
+"wach_min": 18
+},
+"2024-08-20": {
+"auf": "06:59",
+"bett": "22:19",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2192,
+"leicht_min": 412,
+"rem_min": 0,
+"ruhepuls": 46,
+"schlaf_min": 515,
+"schritte": {
+"distanceInMeters": 8060.0,
+"goal": 8950,
+"value": 8935
+},
+"stress": 17,
+"tief_min": 103,
+"wach_min": 5
+},
+"2024-08-21": {
+"auf": "07:12",
+"bett": "22:10",
+"int_mod": 24,
+"int_vig": 144,
+"kcal": 3866,
+"leicht_min": 421,
+"rem_min": 0,
+"ruhepuls": 43,
+"schlaf_min": 535,
+"schritte": {
+"distanceInMeters": 7907.0,
+"goal": 8950,
+"value": 8574
+},
+"stress": 28,
+"tief_min": 114,
+"wach_min": 7
+},
+"2024-08-22": {
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2234,
+"ruhepuls": 46,
+"schritte": {
+"distanceInMeters": 9502.0,
+"goal": 8950,
+"value": 10800
+},
+"stress": 20
+},
+"2024-08-23": {
+"auf": "06:34",
+"bett": "22:40",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2199,
+"leicht_min": 329,
+"rem_min": 0,
+"ruhepuls": 45,
+"schlaf_min": 467,
+"schritte": {
+"distanceInMeters": 9404.0,
+"goal": 8950,
+"value": 10677
+},
+"stress": 22,
+"tief_min": 138,
+"vo2max": 62.1,
+"wach_min": 7
+},
+"2024-08-24": {
+"auf": "08:28",
+"bett": "22:35",
+"int_mod": 4,
+"int_vig": 15,
+"kcal": 2686,
+"leicht_min": 437,
+"rem_min": 0,
+"ruhepuls": 46,
+"schlaf_min": 581,
+"schritte": {
+"distanceInMeters": 16514.0,
+"goal": 8950,
+"value": 13726
+},
+"stress": 25,
+"tief_min": 144,
+"vo2max": 62.7,
+"wach_min": 12
+},
+"2024-08-25": {
+"auf": "08:22",
+"bett": "22:26",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2006,
+"leicht_min": 442,
+"rem_min": 0,
+"ruhepuls": 46,
+"schlaf_min": 575,
+"schritte": {
+"distanceInMeters": 3855.0,
+"goal": 8950,
+"value": 4185
+},
+"stress": 18,
+"tief_min": 133,
+"wach_min": 21
+},
+"2024-08-26": {
+"int_mod": 11,
+"int_vig": 24,
+"kcal": 3572,
+"ruhepuls": 45,
+"schritte": {
+"distanceInMeters": 3394.0,
+"goal": 8950,
+"value": 3633
+},
+"stress": 29
+},
+"2024-08-27": {
+"auf": "07:41",
+"bett": "22:55",
+"int_mod": 10,
+"int_vig": 0,
+"kcal": 2372,
+"leicht_min": 381,
+"rem_min": 0,
+"ruhepuls": 45,
+"schlaf_min": 516,
+"schritte": {
+"distanceInMeters": 11193.0,
+"goal": 8950,
+"value": 12588
+},
+"stress": 16,
+"tief_min": 135,
+"wach_min": 10
+},
+"2024-08-28": {
+"auf": "07:01",
+"bett": "22:40",
+"int_mod": 121,
+"int_vig": 47,
+"kcal": 3079,
+"leicht_min": 352,
+"rem_min": 0,
+"ruhepuls": 45,
+"schlaf_min": 494,
+"schritte": {
+"distanceInMeters": 26790.0,
+"goal": 8950,
+"value": 27996
+},
+"stress": 31,
+"tief_min": 142,
+"wach_min": 7
+},
+"2024-08-29": {
+"auf": "08:08",
+"bett": "23:35",
+"int_mod": 25,
+"int_vig": 0,
+"kcal": 2378,
+"leicht_min": 415,
+"rem_min": 0,
+"ruhepuls": 50,
+"schlaf_min": 503,
+"schritte": {
+"distanceInMeters": 12200.0,
+"goal": 8950,
+"value": 13543
+},
+"stress": 20,
+"tief_min": 88,
+"wach_min": 10
+},
+"2024-08-30": {
+"int_mod": 44,
+"int_vig": 27,
+"kcal": 2741,
+"ruhepuls": 44,
+"schritte": {
+"distanceInMeters": 19080.0,
+"goal": 8950,
+"value": 20729
+},
+"stress": 16
+},
+"2024-08-31": {
+"auf": "07:48",
+"bett": "22:26",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2583,
+"leicht_min": 267,
+"rem_min": 0,
+"ruhepuls": 48,
+"schlaf_min": 547,
+"schritte": {
+"distanceInMeters": 16457.0,
+"goal": 8950,
+"value": 18083
+},
+"stress": 33,
+"tief_min": 280,
+"wach_min": 15
+},
+"2024-09-01": {
+"auf": "07:49",
+"bett": "23:57",
+"int_mod": 20,
+"int_vig": 66,
+"kcal": 2869,
+"leicht_min": 333,
+"rem_min": 0,
+"ruhepuls": 45,
+"schlaf_min": 463,
+"schritte": {
+"distanceInMeters": 1861.0,
+"goal": 8950,
+"value": 2265
+},
+"stress": 37,
+"tief_min": 130,
+"wach_min": 9
+},
+"2024-09-02": {
+"auf": "08:06",
+"bett": "22:54",
+"int_mod": 2,
+"int_vig": 75,
+"kcal": 3267,
+"leicht_min": 397,
+"rem_min": 0,
+"ruhepuls": 45,
+"schlaf_min": 552,
+"schritte": {
+"distanceInMeters": 8748.0,
+"goal": 8950,
+"value": 10322
+},
+"stress": 28,
+"tief_min": 155,
+"wach_min": 0
+},
+"2024-09-03": {
+"auf": "07:22",
+"bett": "23:25",
+"int_mod": 13,
+"int_vig": 0,
+"kcal": 2180,
+"leicht_min": 337,
+"rem_min": 0,
+"ruhepuls": 47,
+"schlaf_min": 438,
+"schritte": {
+"distanceInMeters": 5264.0,
+"goal": 8950,
+"value": 6148
+},
+"stress": 23,
+"tief_min": 101,
+"wach_min": 39
+},
+"2024-09-04": {
+"auf": "07:34",
+"bett": "22:45",
+"int_mod": 25,
+"int_vig": 0,
+"kcal": 2298,
+"leicht_min": 380,
+"rem_min": 0,
+"ruhepuls": 46,
+"schlaf_min": 520,
+"schritte": {
+"distanceInMeters": 7663.0,
+"goal": 8950,
+"value": 8418
+},
+"stress": 18,
+"tief_min": 140,
+"wach_min": 9
+},
+"2024-09-05": {
+"auf": "07:38",
+"bett": "23:14",
+"int_mod": 17,
+"int_vig": 12,
+"kcal": 2333,
+"leicht_min": 403,
+"rem_min": 0,
+"ruhepuls": 44,
+"schlaf_min": 501,
+"schritte": {
+"distanceInMeters": 9328.0,
+"goal": 8950,
+"value": 8990
+},
+"stress": 18,
+"tief_min": 98,
+"wach_min": 3
+},
+"2024-09-06": {
+"auf": "08:11",
+"bett": "23:04",
+"int_mod": 5,
+"int_vig": 36,
+"kcal": 2399,
+"leicht_min": 417,
+"rem_min": 0,
+"ruhepuls": 44,
+"schlaf_min": 540,
+"schritte": {
+"distanceInMeters": 11527.0,
+"goal": 8950,
+"value": 9097
+},
+"stress": 16,
+"tief_min": 123,
+"vo2max": 62.8,
+"wach_min": 7
+},
+"2024-09-07": {
+"auf": "07:21",
+"bett": "23:02",
+"int_mod": 11,
+"int_vig": 0,
+"kcal": 2359,
+"leicht_min": 396,
+"rem_min": 0,
+"ruhepuls": 43,
+"schlaf_min": 496,
+"schritte": {
+"distanceInMeters": 9065.0,
+"goal": 8950,
+"value": 9608
+},
+"stress": 27,
+"tief_min": 100,
+"wach_min": 3
+},
+"2024-09-08": {
+"auf": "07:26",
+"bett": "22:40",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2178,
+"leicht_min": 414,
+"rem_min": 0,
+"ruhepuls": 46,
+"schlaf_min": 526,
+"schritte": {
+"distanceInMeters": 6630.0,
+"goal": 8950,
+"value": 6876
+},
+"stress": 21,
+"tief_min": 112,
+"wach_min": 0
+},
+"2024-09-09": {
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2025,
+"ruhepuls": 46,
+"schritte": {
+"distanceInMeters": 4298.0,
+"goal": 8950,
+"value": 4432
+},
+"stress": 13
+},
+"2024-09-10": {
+"int_mod": 2,
+"int_vig": 27,
+"kcal": 2467,
+"ruhepuls": 46,
+"schritte": {
+"distanceInMeters": 12060.0,
+"goal": 8950,
+"value": 11546
+},
+"stress": 31,
+"vo2max": 62.3
+},
+"2024-09-11": {
+"auf": "07:12",
+"bett": "23:07",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2023,
+"leicht_min": 358,
+"rem_min": 0,
+"ruhepuls": 44,
+"schlaf_min": 478,
+"schritte": {
+"distanceInMeters": 4842.0,
+"goal": 8950,
+"value": 5918
+},
+"stress": 20,
+"tief_min": 120,
+"wach_min": 7
+},
+"2024-09-12": {
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2151,
+"ruhepuls": 45,
+"schritte": {
+"distanceInMeters": 8771.0,
+"goal": 8950,
+"value": 9067
+},
+"stress": 18
+},
+"2024-09-13": {
+"auf": "07:25",
+"bett": "22:51",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2043,
+"leicht_min": 272,
+"rem_min": 173,
+"ruhepuls": 43,
+"schlaf_min": 512,
+"schritte": {
+"distanceInMeters": 4408.0,
+"goal": 8950,
+"value": 5413
+},
+"stress": 17,
+"tief_min": 67,
+"wach_min": 2
+},
+"2024-09-14": {
+"auf": "08:02",
+"bett": "23:32",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1964,
+"leicht_min": 284,
+"rem_min": 134,
+"ruhepuls": 41,
+"schlaf_min": 510,
+"schritte": {
+"distanceInMeters": 1710.0,
+"goal": 8950,
+"value": 1962
+},
+"stress": 8,
+"tief_min": 92,
+"wach_min": 0
+},
+"2024-09-15": {
+"auf": "08:08",
+"bett": "23:38",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2069,
+"leicht_min": 274,
+"rem_min": 138,
+"ruhepuls": 41,
+"schlaf_min": 508,
+"schritte": {
+"distanceInMeters": 8112.0,
+"goal": 8950,
+"value": 8992
+},
+"stress": 16,
+"tief_min": 96,
+"wach_min": 2
+},
+"2024-09-16": {
+"auf": "07:21",
+"bett": "22:34",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2047,
+"leicht_min": 265,
+"rem_min": 160,
+"ruhepuls": 43,
+"schlaf_min": 526,
+"schritte": {
+"distanceInMeters": 5636.0,
+"goal": 8950,
+"value": 6856
+},
+"stress": 21,
+"tief_min": 101,
+"wach_min": 1
+},
+"2024-09-17": {
+"auf": "07:29",
+"bett": "22:43",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2252,
+"leicht_min": 217,
+"rem_min": 201,
+"ruhepuls": 43,
+"schlaf_min": 523,
+"schritte": {
+"distanceInMeters": 12725.0,
+"goal": 8950,
+"value": 13775
+},
+"stress": 26,
+"tief_min": 105,
+"wach_min": 3
+},
+"2024-09-18": {
+"auf": "05:28",
+"bett": "20:59",
+"int_mod": 6,
+"int_vig": 48,
+"kcal": 2858,
+"leicht_min": 289,
+"rem_min": 203,
+"ruhepuls": 47,
+"schlaf_min": 507,
+"schritte": {
+"distanceInMeters": 17935.0,
+"goal": 8950,
+"value": 15605
+},
+"stress": 27,
+"tief_min": 15,
+"vo2max": 61.9,
+"wach_min": 2
+},
+"2024-09-19": {
+"auf": "07:12",
+"bett": "22:58",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2140,
+"leicht_min": 379,
+"rem_min": 0,
+"ruhepuls": 44,
+"schlaf_min": 488,
+"schritte": {
+"distanceInMeters": 5145.0,
+"goal": 8950,
+"value": 6318
+},
+"stress": 25,
+"tief_min": 109,
+"wach_min": 6
+},
+"2024-09-20": {
+"auf": "06:59",
+"bett": "22:53",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2258,
+"leicht_min": 287,
+"rem_min": 0,
+"ruhepuls": 44,
+"schlaf_min": 469,
+"schritte": {
+"distanceInMeters": 9812.0,
+"goal": 8950,
+"value": 11453
+},
+"stress": 24,
+"tief_min": 182,
+"wach_min": 17
+},
+"2024-09-21": {
+"auf": "06:46",
+"bett": "22:29",
+"int_mod": 2,
+"int_vig": 35,
+"kcal": 2488,
+"leicht_min": 348,
+"rem_min": 0,
+"ruhepuls": 43,
+"schlaf_min": 489,
+"schritte": {
+"distanceInMeters": 15382.0,
+"goal": 8950,
+"value": 15985
+},
+"stress": 26,
+"tief_min": 141,
+"wach_min": 8
+},
+"2024-09-22": {
+"auf": "07:02",
+"bett": "22:58",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2265,
+"leicht_min": 264,
+"rem_min": 120,
+"ruhepuls": 46,
+"schlaf_min": 447,
+"schritte": {
+"distanceInMeters": 11346.0,
+"goal": 8950,
+"value": 12917
+},
+"stress": 15,
+"tief_min": 63,
+"wach_min": 4
+},
+"2024-09-23": {
+"auf": "07:25",
+"bett": "22:18",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2112,
+"leicht_min": 343,
+"rem_min": 167,
+"ruhepuls": 46,
+"schlaf_min": 543,
+"schritte": {
+"distanceInMeters": 5743.0,
+"goal": 9350,
+"value": 6838
+},
+"stress": 26,
+"tief_min": 33,
+"wach_min": 4
+},
+"2024-09-24": {
+"auf": "07:16",
+"bett": "22:39",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2194,
+"leicht_min": 245,
+"rem_min": 171,
+"ruhepuls": 46,
+"schlaf_min": 515,
+"schritte": {
+"distanceInMeters": 7527.0,
+"goal": 9100,
+"value": 9178
+},
+"stress": 28,
+"tief_min": 99,
+"wach_min": 2
+},
+"2024-09-25": {
+"auf": "06:47",
+"bett": "22:47",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2193,
+"leicht_min": 255,
+"rem_min": 136,
+"ruhepuls": 45,
+"schlaf_min": 479,
+"schritte": {
+"distanceInMeters": 10155.0,
+"goal": 9110,
+"value": 11186
+},
+"stress": 31,
+"tief_min": 88,
+"wach_min": 1
+},
+"2024-09-26": {
+"auf": "06:55",
+"bett": "22:59",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2111,
+"leicht_min": 271,
+"rem_min": 161,
+"ruhepuls": 45,
+"schlaf_min": 473,
+"schritte": {
+"distanceInMeters": 5708.0,
+"goal": 9530,
+"value": 6906
+},
+"stress": 26,
+"tief_min": 41,
+"wach_min": 3
+},
+"2024-09-27": {
+"auf": "06:36",
+"bett": "22:54",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2182,
+"leicht_min": 252,
+"rem_min": 158,
+"ruhepuls": 42,
+"schlaf_min": 461,
+"schritte": {
+"distanceInMeters": 9415.0,
+"goal": 9270,
+"value": 11350
+},
+"stress": 24,
+"tief_min": 51,
+"wach_min": 1
+},
+"2024-09-28": {
+"auf": "07:57",
+"bett": "23:16",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1970,
+"leicht_min": 312,
+"rem_min": 143,
+"ruhepuls": 44,
+"schlaf_min": 512,
+"schritte": {
+"distanceInMeters": 3032.0,
+"goal": 9480,
+"value": 3418
+},
+"stress": 13,
+"tief_min": 57,
+"wach_min": 9
+},
+"2024-09-29": {
+"auf": "07:32",
+"bett": "23:11",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2419,
+"leicht_min": 245,
+"rem_min": 113,
+"ruhepuls": 44,
+"schlaf_min": 499,
+"schritte": {
+"distanceInMeters": 11202.0,
+"goal": 8880,
+"value": 12270
+},
+"stress": 28,
+"tief_min": 141,
+"wach_min": 2
+},
+"2024-09-30": {
+"auf": "07:31",
+"bett": "22:23",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2160,
+"leicht_min": 270,
+"rem_min": 277,
+"ruhepuls": 48,
+"schlaf_min": 547,
+"schritte": {
+"distanceInMeters": 9185.0,
+"goal": 9220,
+"value": 11087
+},
+"stress": 29,
+"tief_min": 0,
+"wach_min": 1
+},
+"2024-10-01": {
+"auf": "07:17",
+"bett": "22:30",
+"int_mod": 14,
+"int_vig": 0,
+"kcal": 2563,
+"leicht_min": 288,
+"rem_min": 180,
+"ruhepuls": 49,
+"schlaf_min": 527,
+"schritte": {
+"distanceInMeters": 12874.0,
+"goal": 9600,
+"value": 13718
+},
+"stress": 37,
+"tief_min": 59,
+"wach_min": 0
+},
+"2024-10-02": {
+"auf": "06:57",
+"bett": "22:43",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2183,
+"leicht_min": 173,
+"rem_min": 314,
+"ruhepuls": 47,
+"schlaf_min": 487,
+"schritte": {
+"distanceInMeters": 10419.0,
+"goal": 10430,
+"value": 11533
+},
+"stress": 25,
+"tief_min": 0,
+"wach_min": 7
+},
+"2024-10-03": {
+"auf": "07:05",
+"bett": "23:37",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2057,
+"leicht_min": 269,
+"rem_min": 109,
+"ruhepuls": 48,
+"schlaf_min": 447,
+"schritte": {
+"distanceInMeters": 5436.0,
+"goal": 10650,
+"value": 5956
+},
+"stress": 22,
+"tief_min": 69,
+"wach_min": 1
+},
+"2024-10-04": {
+"auf": "07:20",
+"bett": "21:21",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2174,
+"leicht_min": 338,
+"rem_min": 229,
+"ruhepuls": 46,
+"schlaf_min": 581,
+"schritte": {
+"distanceInMeters": 7831.0,
+"goal": 10180,
+"value": 9388
+},
+"stress": 22,
+"tief_min": 14,
+"wach_min": 18
+},
+"2024-10-05": {
+"auf": "08:02",
+"bett": "22:58",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2248,
+"leicht_min": 290,
+"rem_min": 176,
+"ruhepuls": 46,
+"schlaf_min": 542,
+"schritte": {
+"distanceInMeters": 15718.0,
+"goal": 10030,
+"value": 17051
+},
+"stress": 18,
+"tief_min": 76,
+"wach_min": 2
+},
+"2024-10-06": {
+"auf": "08:21",
+"bett": "00:00",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2343,
+"leicht_min": 277,
+"rem_min": 167,
+"ruhepuls": 44,
+"schlaf_min": 493,
+"schritte": {
+"distanceInMeters": 10134.0,
+"goal": 10740,
+"value": 11133
+},
+"stress": 17,
+"tief_min": 49,
+"wach_min": 8
+},
+"2024-10-07": {
+"auf": "07:19",
+"bett": "22:46",
+"int_mod": 47,
+"int_vig": 0,
+"kcal": 2531,
+"leicht_min": 289,
+"rem_min": 151,
+"ruhepuls": 47,
+"schlaf_min": 513,
+"schritte": {
+"distanceInMeters": 11071.0,
+"goal": 10820,
+"value": 12063
+},
+"stress": 29,
+"tief_min": 73,
+"wach_min": 0
+},
+"2024-10-08": {
+"auf": "06:44",
+"bett": "21:46",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2657,
+"leicht_min": 306,
+"rem_min": 190,
+"ruhepuls": 48,
+"schlaf_min": 535,
+"schritte": {
+"distanceInMeters": 20762.0,
+"goal": 11070,
+"value": 23181
+},
+"stress": 28,
+"tief_min": 39,
+"wach_min": 3
+},
+"2024-10-09": {
+"auf": "07:20",
+"bett": "22:48",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2054,
+"leicht_min": 267,
+"rem_min": 201,
+"ruhepuls": 48,
+"schlaf_min": 510,
+"schritte": {
+"distanceInMeters": 3879.0,
+"goal": 13070,
+"value": 4691
+},
+"stress": 21,
+"tief_min": 42,
+"wach_min": 2
+},
+"2024-10-10": {
+"auf": "07:26",
+"bett": "22:25",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2199,
+"leicht_min": 346,
+"rem_min": 145,
+"ruhepuls": 50,
+"schlaf_min": 536,
+"schritte": {
+"distanceInMeters": 6829.0,
+"goal": 12240,
+"value": 8262
+},
+"stress": 31,
+"tief_min": 45,
+"wach_min": 5
+},
+"2024-10-11": {
+"auf": "07:02",
+"bett": "23:57",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2139,
+"leicht_min": 243,
+"rem_min": 128,
+"ruhepuls": 47,
+"schlaf_min": 424,
+"schritte": {
+"distanceInMeters": 7259.0,
+"goal": 11450,
+"value": 8654
+},
+"stress": 22,
+"tief_min": 53,
+"wach_min": 1
+},
+"2024-10-12": {
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2144,
+"ruhepuls": 50,
+"schritte": {
+"distanceInMeters": 4780.0,
+"goal": 10890,
+"value": 5430
+},
+"stress": 45
+},
+"2024-10-13": {
+"auf": "07:47",
+"bett": "23:21",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1991,
+"leicht_min": 276,
+"rem_min": 172,
+"ruhepuls": 47,
+"schlaf_min": 501,
+"schritte": {
+"distanceInMeters": 2781.0,
+"goal": 9800,
+"value": 3331
+},
+"stress": 27,
+"tief_min": 53,
+"wach_min": 5
+},
+"2024-10-14": {
+"auf": "07:17",
+"bett": "22:31",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2483,
+"leicht_min": 352,
+"rem_min": 132,
+"ruhepuls": 50,
+"schlaf_min": 524,
+"schritte": {
+"distanceInMeters": 7392.0,
+"goal": 8510,
+"value": 8852
+},
+"stress": 44,
+"tief_min": 40,
+"wach_min": 2
+},
+"2024-10-15": {
+"auf": "07:51",
+"bett": "22:26",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2016,
+"leicht_min": 176,
+"rem_min": 295,
+"ruhepuls": 52,
+"schlaf_min": 471,
+"schritte": {
+"distanceInMeters": 2299.0,
+"goal": 8550,
+"value": 2803
+},
+"stress": 24,
+"tief_min": 0,
+"wach_min": 94
+},
+"2024-10-16": {
+"auf": "07:19",
+"bett": "23:06",
+"int_mod": 29,
+"int_vig": 0,
+"kcal": 2321,
+"leicht_min": 292,
+"rem_min": 176,
+"ruhepuls": 54,
+"schlaf_min": 484,
+"schritte": {
+"distanceInMeters": 7213.0,
+"goal": 7980,
+"value": 8448
+},
+"stress": 35,
+"tief_min": 16,
+"wach_min": 9
+},
+"2024-10-17": {
+"auf": "07:20",
+"bett": "23:09",
+"int_mod": 19,
+"int_vig": 8,
+"kcal": 2360,
+"leicht_min": 277,
+"rem_min": 185,
+"ruhepuls": 53,
+"schlaf_min": 491,
+"schritte": {
+"distanceInMeters": 6814.0,
+"goal": 8030,
+"value": 8258
+},
+"stress": 31,
+"tief_min": 29,
+"wach_min": 0
+},
+"2024-10-18": {
+"auf": "07:13",
+"bett": "22:01",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2316,
+"leicht_min": 261,
+"rem_min": 280,
+"ruhepuls": 49,
+"schlaf_min": 541,
+"schritte": {
+"distanceInMeters": 7332.0,
+"goal": 8080,
+"value": 8691
+},
+"stress": 32,
+"tief_min": 0,
+"wach_min": 11
+},
+"2024-10-19": {
+"auf": "07:20",
+"bett": "22:58",
+"int_mod": 9,
+"int_vig": 2,
+"kcal": 2362,
+"leicht_min": 277,
+"rem_min": 203,
+"ruhepuls": 50,
+"schlaf_min": 502,
+"schritte": {
+"distanceInMeters": 10863.0,
+"goal": 8210,
+"value": 12239
+},
+"stress": 21,
+"tief_min": 22,
+"wach_min": 0
+},
+"2024-10-20": {
+"auf": "08:18",
+"bett": "23:31",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2095,
+"leicht_min": 290,
+"rem_min": 175,
+"ruhepuls": 48,
+"schlaf_min": 525,
+"schritte": {
+"distanceInMeters": 2790.0,
+"goal": 9020,
+"value": 3304
+},
+"stress": 26,
+"tief_min": 60,
+"vo2max": 61.8,
+"wach_min": 2
+},
+"2024-10-21": {
+"auf": "07:29",
+"bett": "23:03",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2414,
+"leicht_min": 124,
+"rem_min": 378,
+"ruhepuls": 51,
+"schlaf_min": 502,
+"schritte": {
+"distanceInMeters": 7968.0,
+"goal": 8450,
+"value": 9708
+},
+"stress": 34,
+"tief_min": 0,
+"wach_min": 4
+},
+"2024-10-22": {
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2123,
+"ruhepuls": 50,
+"schritte": {
+"distanceInMeters": 4296.0,
+"goal": 8580,
+"value": 5174
+},
+"stress": 21
+},
+"2024-10-23": {
+"auf": "07:16",
+"bett": "22:39",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2415,
+"leicht_min": 315,
+"rem_min": 201,
+"ruhepuls": 50,
+"schlaf_min": 517,
+"schritte": {
+"distanceInMeters": 11483.0,
+"goal": 8240,
+"value": 12623
+},
+"stress": 34,
+"tief_min": 1,
+"wach_min": 0
+},
+"2024-10-24": {
+"auf": "07:31",
+"bett": "23:01",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2168,
+"leicht_min": 278,
+"rem_min": 231,
+"ruhepuls": 47,
+"schlaf_min": 509,
+"schritte": {
+"distanceInMeters": 5340.0,
+"goal": 8680,
+"value": 6309
+},
+"stress": 24,
+"tief_min": 0,
+"vo2max": 62.2,
+"wach_min": 1
+},
+"2024-10-25": {
+"auf": "06:42",
+"bett": "22:58",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2105,
+"leicht_min": 218,
+"rem_min": 192,
+"ruhepuls": 48,
+"schlaf_min": 463,
+"schritte": {
+"distanceInMeters": 5024.0,
+"goal": 8450,
+"value": 5921
+},
+"stress": 25,
+"tief_min": 53,
+"wach_min": 1
+},
+"2024-10-26": {
+"auf": "07:16",
+"bett": "23:14",
+"int_mod": 17,
+"int_vig": 8,
+"kcal": 2288,
+"leicht_min": 248,
+"rem_min": 174,
+"ruhepuls": 48,
+"schlaf_min": 482,
+"schritte": {
+"distanceInMeters": 6977.0,
+"goal": 7950,
+"value": 6768
+},
+"stress": 20,
+"tief_min": 60,
+"wach_min": 0
+},
+"2024-10-27": {
+"auf": "07:19",
+"bett": "22:10",
+"int_mod": 19,
+"int_vig": 19,
+"kcal": 2740,
+"leicht_min": 313,
+"rem_min": 226,
+"ruhepuls": 49,
+"schlaf_min": 548,
+"schritte": {
+"distanceInMeters": 14001.0,
+"goal": 7720,
+"value": 14410
+},
+"stress": 17,
+"tief_min": 9,
+"vo2max": 61.6,
+"wach_min": 1
+},
+"2024-10-28": {
+"auf": "06:36",
+"bett": "22:22",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2471,
+"leicht_min": 310,
+"rem_min": 129,
+"ruhepuls": 53,
+"schlaf_min": 492,
+"schritte": {
+"distanceInMeters": 11357.0,
+"goal": 8390,
+"value": 12210
+},
+"stress": 37,
+"tief_min": 53,
+"wach_min": 2
+},
+"2024-10-29": {
+"auf": "06:54",
+"bett": "22:22",
+"int_mod": 31,
+"int_vig": 1,
+"kcal": 2498,
+"leicht_min": 280,
+"rem_min": 196,
+"ruhepuls": 52,
+"schlaf_min": 511,
+"schritte": {
+"distanceInMeters": 20474.0,
+"goal": 9160,
+"value": 13902
+},
+"stress": 30,
+"tief_min": 35,
+"vo2max": 61.7,
+"wach_min": 1
+},
+"2024-10-30": {
+"auf": "06:39",
+"bett": "22:42",
+"int_mod": 63,
+"int_vig": 1,
+"kcal": 2607,
+"leicht_min": 250,
+"rem_min": 227,
+"ruhepuls": 51,
+"schlaf_min": 477,
+"schritte": {
+"distanceInMeters": 14026.0,
+"goal": 10110,
+"value": 15545
+},
+"stress": 32,
+"tief_min": 0,
+"wach_min": 0
+},
+"2024-10-31": {
+"int_mod": 29,
+"int_vig": 2,
+"kcal": 3735,
+"ruhepuls": 50,
+"schritte": {
+"distanceInMeters": 8381.0,
+"goal": 11200,
+"value": 8476
+},
+"stress": 40
+},
+"2024-11-01": {
+"int_mod": 90,
+"int_vig": 4,
+"kcal": 2397,
+"ruhepuls": 50,
+"schritte": {
+"distanceInMeters": 10491.0,
+"goal": 10930,
+"value": 13137
+},
+"stress": 22,
+"vo2max": 60.2
+},
+"2024-11-02": {
+"auf": "07:51",
+"bett": "22:56",
+"int_mod": 41,
+"int_vig": 15,
+"kcal": 2470,
+"leicht_min": 277,
+"rem_min": 213,
+"ruhepuls": 48,
+"schlaf_min": 532,
+"schritte": {
+"distanceInMeters": 6362.0,
+"goal": 11150,
+"value": 7955
+},
+"stress": 18,
+"tief_min": 42,
+"vo2max": 60.4,
+"wach_min": 3
+},
+"2024-11-03": {
+"auf": "07:22",
+"bett": "22:25",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2039,
+"leicht_min": 285,
+"rem_min": 236,
+"ruhepuls": 46,
+"schlaf_min": 537,
+"schritte": {
+"distanceInMeters": 2064.0,
+"goal": 10830,
+"value": 2452
+},
+"stress": 19,
+"tief_min": 16,
+"wach_min": 0
+},
+"2024-11-04": {
+"auf": "07:11",
+"bett": "22:19",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2120,
+"leicht_min": 329,
+"rem_min": 0,
+"ruhepuls": 46,
+"schlaf_min": 516,
+"schritte": {
+"distanceInMeters": 5200.0,
+"goal": 9160,
+"value": 6280
+},
+"stress": 23,
+"tief_min": 187,
+"wach_min": 16
+},
+"2024-11-05": {
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2024,
+"ruhepuls": 41,
+"schritte": {
+"distanceInMeters": 2060.0,
+"goal": 8590,
+"value": 2471
+},
+"stress": 7
+},
+"2024-11-06": {
+"auf": "07:07",
+"bett": "22:49",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2094,
+"leicht_min": 303,
+"rem_min": 0,
+"ruhepuls": 44,
+"schlaf_min": 492,
+"schritte": {
+"distanceInMeters": 4318.0,
+"goal": 7370,
+"value": 5183
+},
+"stress": 15,
+"tief_min": 189,
+"wach_min": 6
+},
+"2024-11-07": {
+"auf": "06:50",
+"bett": "00:01",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2148,
+"leicht_min": 239,
+"rem_min": 99,
+"ruhepuls": 45,
+"schlaf_min": 408,
+"schritte": {
+"distanceInMeters": 5500.0,
+"goal": 6940,
+"value": 6606
+},
+"stress": 22,
+"tief_min": 70,
+"wach_min": 1
+},
+"2024-11-08": {
+"auf": "07:18",
+"bett": "23:09",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2223,
+"leicht_min": 274,
+"rem_min": 103,
+"ruhepuls": 44,
+"schlaf_min": 481,
+"schritte": {
+"distanceInMeters": 11414.0,
+"goal": 6880,
+"value": 13555
+},
+"stress": 24,
+"tief_min": 104,
+"wach_min": 8
+},
+"2024-11-09": {
+"auf": "07:48",
+"bett": "00:11",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2230,
+"leicht_min": 220,
+"rem_min": 167,
+"ruhepuls": 46,
+"schlaf_min": 457,
+"schritte": {
+"distanceInMeters": 10766.0,
+"goal": 7550,
+"value": 12389
+},
+"stress": 24,
+"tief_min": 70,
+"wach_min": 0
+},
+"2024-11-10": {
+"auf": "07:50",
+"bett": "22:55",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2012,
+"leicht_min": 264,
+"rem_min": 204,
+"ruhepuls": 46,
+"schlaf_min": 535,
+"schritte": {
+"distanceInMeters": 2291.0,
+"goal": 8520,
+"value": 2603
+},
+"stress": 18,
+"tief_min": 67,
+"wach_min": 0
+},
+"2024-11-11": {
+"auf": "07:20",
+"bett": "22:12",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2120,
+"leicht_min": 342,
+"rem_min": 150,
+"ruhepuls": 46,
+"schlaf_min": 531,
+"schritte": {
+"distanceInMeters": 4254.0,
+"goal": 7930,
+"value": 5118
+},
+"stress": 28,
+"tief_min": 39,
+"wach_min": 17
+},
+"2024-11-12": {
+"auf": "07:21",
+"bett": "23:14",
+"int_mod": 31,
+"int_vig": 2,
+"kcal": 2445,
+"leicht_min": 230,
+"rem_min": 193,
+"ruhepuls": 46,
+"schlaf_min": 486,
+"schritte": {
+"distanceInMeters": 8186.0,
+"goal": 7370,
+"value": 9809
+},
+"stress": 35,
+"tief_min": 63,
+"wach_min": 1
+},
+"2024-11-13": {
+"auf": "07:42",
+"bett": "01:52",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2431,
+"leicht_min": 26,
+"rem_min": 0,
+"ruhepuls": 49,
+"schlaf_min": 350,
+"schritte": {
+"distanceInMeters": 15922.0,
+"goal": 7620,
+"value": 17637
+},
+"stress": 43,
+"tief_min": 324,
+"wach_min": 0
+},
+"2024-11-14": {
+"auf": "06:56",
+"bett": "23:03",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2139,
+"leicht_min": 269,
+"rem_min": 164,
+"ruhepuls": 51,
+"schlaf_min": 473,
+"schritte": {
+"distanceInMeters": 5475.0,
+"goal": 9220,
+"value": 6511
+},
+"stress": 28,
+"tief_min": 40,
+"wach_min": 0
+},
+"2024-11-15": {
+"auf": "07:20",
+"bett": "22:58",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2155,
+"leicht_min": 291,
+"rem_min": 185,
+"ruhepuls": 48,
+"schlaf_min": 502,
+"schritte": {
+"distanceInMeters": 5116.0,
+"goal": 8950,
+"value": 6090
+},
+"stress": 25,
+"tief_min": 26,
+"wach_min": 0
+},
+"2024-11-16": {
+"auf": "07:34",
+"bett": "23:05",
+"int_mod": 12,
+"int_vig": 0,
+"kcal": 2302,
+"leicht_min": 276,
+"rem_min": 173,
+"ruhepuls": 49,
+"schlaf_min": 502,
+"schritte": {
+"distanceInMeters": 5085.0,
+"goal": 8380,
+"value": 5984
+},
+"stress": 24,
+"tief_min": 53,
+"wach_min": 7
+},
+"2024-11-17": {
+"auf": "07:20",
+"bett": "23:01",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2030,
+"leicht_min": 257,
+"rem_min": 174,
+"ruhepuls": 49,
+"schlaf_min": 498,
+"schritte": {
+"distanceInMeters": 2548.0,
+"goal": 7900,
+"value": 2824
+},
+"stress": 21,
+"tief_min": 67,
+"wach_min": 1
+},
+"2024-11-18": {
+"auf": "07:24",
+"bett": "22:37",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2307,
+"leicht_min": 336,
+"rem_min": 139,
+"ruhepuls": 46,
+"schlaf_min": 524,
+"schritte": {
+"distanceInMeters": 7478.0,
+"goal": 6890,
+"value": 8982
+},
+"stress": 31,
+"tief_min": 49,
+"wach_min": 3
+},
+"2024-11-19": {
+"auf": "07:32",
+"bett": "23:18",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2098,
+"leicht_min": 267,
+"rem_min": 169,
+"ruhepuls": 45,
+"schlaf_min": 493,
+"schritte": {
+"distanceInMeters": 4104.0,
+"goal": 7100,
+"value": 4951
+},
+"stress": 12,
+"tief_min": 57,
+"wach_min": 1
+},
+"2024-11-20": {
+"auf": "07:46",
+"bett": "23:23",
+"int_mod": 8,
+"int_vig": 9,
+"kcal": 2236,
+"leicht_min": 237,
+"rem_min": 170,
+"ruhepuls": 47,
+"schlaf_min": 499,
+"schritte": {
+"distanceInMeters": 4188.0,
+"goal": 6890,
+"value": 4956
+},
+"stress": 29,
+"tief_min": 92,
+"wach_min": 4
+},
+"2024-11-21": {
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2102,
+"ruhepuls": 48,
+"schritte": {
+"distanceInMeters": 5012.0,
+"goal": 6510,
+"value": 5902
+},
+"stress": 26
+},
+"2024-11-22": {
+"auf": "06:50",
+"bett": "22:01",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2159,
+"leicht_min": 195,
+"rem_min": 329,
+"ruhepuls": 52,
+"schlaf_min": 524,
+"schritte": {
+"distanceInMeters": 6447.0,
+"goal": 6390,
+"value": 7645
+},
+"stress": 28,
+"tief_min": 0,
+"wach_min": 5
+},
+"2024-11-23": {
+"auf": "07:50",
+"bett": "23:05",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2158,
+"leicht_min": 272,
+"rem_min": 178,
+"ruhepuls": 47,
+"schlaf_min": 521,
+"schritte": {
+"distanceInMeters": 7137.0,
+"goal": 6520,
+"value": 8570
+},
+"stress": 23,
+"tief_min": 71,
+"wach_min": 4
+},
+"2024-11-24": {
+"auf": "08:04",
+"bett": "22:55",
+"int_mod": 11,
+"int_vig": 19,
+"kcal": 2952,
+"leicht_min": 353,
+"rem_min": 135,
+"ruhepuls": 52,
+"schlaf_min": 547,
+"schritte": {
+"distanceInMeters": 8761.0,
+"goal": 6940,
+"value": 8452
+},
+"stress": 33,
+"tief_min": 59,
+"wach_min": 2
+},
+"2024-11-25": {
+"auf": "07:24",
+"bett": "22:33",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2876,
+"leicht_min": 319,
+"rem_min": 207,
+"ruhepuls": 47,
+"schlaf_min": 526,
+"schritte": {
+"distanceInMeters": 8594.0,
+"goal": 6400,
+"value": 10197
+},
+"stress": 30,
+"tief_min": 0,
+"wach_min": 5
+},
+"2024-11-26": {
+"auf": "07:18",
+"bett": "23:05",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2195,
+"leicht_min": 270,
+"rem_min": 186,
+"ruhepuls": 48,
+"schlaf_min": 491,
+"schritte": {
+"distanceInMeters": 6437.0,
+"goal": 6780,
+"value": 7722
+},
+"stress": 26,
+"tief_min": 35,
+"wach_min": 2
+},
+"2024-11-27": {
+"auf": "07:10",
+"bett": "23:12",
+"int_mod": 15,
+"int_vig": 4,
+"kcal": 2484,
+"leicht_min": 278,
+"rem_min": 152,
+"ruhepuls": 49,
+"schlaf_min": 477,
+"schritte": {
+"distanceInMeters": 10356.0,
+"goal": 6970,
+"value": 11111
+},
+"stress": 31,
+"tief_min": 47,
+"wach_min": 1
+},
+"2024-11-28": {
+"auf": "07:09",
+"bett": "22:17",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2249,
+"leicht_min": 258,
+"rem_min": 255,
+"ruhepuls": 47,
+"schlaf_min": 513,
+"schritte": {
+"distanceInMeters": 6503.0,
+"goal": 7800,
+"value": 7757
+},
+"stress": 32,
+"tief_min": 0,
+"wach_min": 19
+},
+"2024-11-29": {
+"auf": "07:22",
+"bett": "23:03",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2249,
+"leicht_min": 269,
+"rem_min": 162,
+"ruhepuls": 45,
+"schlaf_min": 495,
+"schritte": {
+"distanceInMeters": 7747.0,
+"goal": 7800,
+"value": 9150
+},
+"stress": 25,
+"tief_min": 64,
+"wach_min": 4
+},
+"2024-11-30": {
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2081,
+"ruhepuls": 46,
+"schritte": {
+"distanceInMeters": 3683.0,
+"goal": 7940,
+"value": 4347
+},
+"stress": 31
+},
+"2024-12-01": {
+"auf": "07:16",
+"bett": "23:16",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2305,
+"leicht_min": 290,
+"rem_min": 143,
+"ruhepuls": 49,
+"schlaf_min": 479,
+"schritte": {
+"distanceInMeters": 5814.0,
+"goal": 7580,
+"value": 6805
+},
+"stress": 35,
+"tief_min": 46,
+"wach_min": 1
+},
+"2024-12-02": {
+"auf": "07:22",
+"bett": "22:37",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2203,
+"leicht_min": 368,
+"rem_min": 126,
+"ruhepuls": 48,
+"schlaf_min": 525,
+"schritte": {
+"distanceInMeters": 5580.0,
+"goal": 7430,
+"value": 6668
+},
+"stress": 31,
+"tief_min": 31,
+"wach_min": 0
+},
+"2024-12-03": {
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1994,
+"ruhepuls": 49,
+"schritte": {
+"distanceInMeters": 1944.0,
+"goal": 7280,
+"value": 2303
+},
+"stress": 18
+},
+"2024-12-04": {
+"auf": "07:23",
+"bett": "23:12",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2378,
+"leicht_min": 252,
+"rem_min": 173,
+"ruhepuls": 50,
+"schlaf_min": 490,
+"schritte": {
+"distanceInMeters": 12218.0,
+"goal": 6290,
+"value": 13052
+},
+"stress": 34,
+"tief_min": 65,
+"vo2max": 61.1,
+"wach_min": 1
+},
+"2024-12-05": {
+"auf": "07:24",
+"bett": "23:00",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2233,
+"leicht_min": 112,
+"rem_min": 391,
+"ruhepuls": 52,
+"schlaf_min": 503,
+"schritte": {
+"distanceInMeters": 5731.0,
+"goal": 6970,
+"value": 6816
+},
+"stress": 33,
+"tief_min": 0,
+"wach_min": 1
+},
+"2024-12-06": {
+"auf": "06:37",
+"bett": "22:35",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2419,
+"leicht_min": 248,
+"rem_min": 206,
+"ruhepuls": 44,
+"schlaf_min": 480,
+"schritte": {
+"distanceInMeters": 12852.0,
+"goal": 6960,
+"value": 15057
+},
+"stress": 36,
+"tief_min": 26,
+"wach_min": 2
+},
+"2024-12-07": {
+"auf": "07:33",
+"bett": "23:03",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2284,
+"leicht_min": 282,
+"rem_min": 203,
+"ruhepuls": 47,
+"schlaf_min": 510,
+"schritte": {
+"distanceInMeters": 6339.0,
+"goal": 7770,
+"value": 7568
+},
+"stress": 24,
+"tief_min": 25,
+"vo2max": 61.0,
+"wach_min": 0
+},
+"2024-12-08": {
+"auf": "07:21",
+"bett": "23:10",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1993,
+"leicht_min": 309,
+"rem_min": 135,
+"ruhepuls": 48,
+"schlaf_min": 490,
+"schritte": {
+"distanceInMeters": 1076.0,
+"goal": 7750,
+"value": 1267
+},
+"stress": 16,
+"tief_min": 46,
+"wach_min": 1
+},
+"2024-12-09": {
+"auf": "06:50",
+"bett": "22:24",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2427,
+"leicht_min": 266,
+"rem_min": 161,
+"ruhepuls": 49,
+"schlaf_min": 506,
+"schritte": {
+"distanceInMeters": 8073.0,
+"goal": 6460,
+"value": 9749
+},
+"stress": 42,
+"tief_min": 79,
+"wach_min": 0
+},
+"2024-12-10": {
+"auf": "07:26",
+"bett": "22:48",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2209,
+"leicht_min": 311,
+"rem_min": 141,
+"ruhepuls": 48,
+"schlaf_min": 517,
+"schritte": {
+"distanceInMeters": 5952.0,
+"goal": 6790,
+"value": 7102
+},
+"stress": 23,
+"tief_min": 65,
+"vo2max": 61.6,
+"wach_min": 1
+},
+"2024-12-11": {
+"auf": "06:52",
+"bett": "23:20",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2505,
+"leicht_min": 221,
+"rem_min": 150,
+"ruhepuls": 52,
+"schlaf_min": 423,
+"schritte": {
+"distanceInMeters": 15053.0,
+"goal": 6860,
+"value": 16743
+},
+"stress": 40,
+"tief_min": 52,
+"wach_min": 2
+},
+"2024-12-12": {
+"auf": "07:09",
+"bett": "22:05",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2201,
+"leicht_min": 228,
+"rem_min": 309,
+"ruhepuls": 50,
+"schlaf_min": 537,
+"schritte": {
+"distanceInMeters": 6585.0,
+"goal": 8840,
+"value": 7772
+},
+"stress": 33,
+"tief_min": 0,
+"vo2max": 62.2,
+"wach_min": 7
+},
+"2024-12-13": {
+"auf": "08:25",
+"bett": "23:57",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2169,
+"leicht_min": 284,
+"rem_min": 181,
+"ruhepuls": 49,
+"schlaf_min": 491,
+"schritte": {
+"distanceInMeters": 6383.0,
+"goal": 8740,
+"value": 7623
+},
+"stress": 28,
+"tief_min": 26,
+"vo2max": 62.4,
+"wach_min": 17
+},
+"2024-12-14": {
+"auf": "08:33",
+"bett": "23:09",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2004,
+"leicht_min": 286,
+"rem_min": 237,
+"ruhepuls": 47,
+"schlaf_min": 563,
+"schritte": {
+"distanceInMeters": 2622.0,
+"goal": 8520,
+"value": 2921
+},
+"stress": 16,
+"tief_min": 40,
+"wach_min": 1
+},
+"2024-12-15": {
+"auf": "08:59",
+"bett": "00:28",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2176,
+"leicht_min": 297,
+"rem_min": 144,
+"ruhepuls": 45,
+"schlaf_min": 509,
+"schritte": {
+"distanceInMeters": 5696.0,
+"goal": 7400,
+"value": 6862
+},
+"stress": 13,
+"tief_min": 68,
+"wach_min": 2
+},
+"2024-12-16": {
+"auf": "07:26",
+"bett": "23:43",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2205,
+"leicht_min": 252,
+"rem_min": 138,
+"ruhepuls": 45,
+"schlaf_min": 461,
+"schritte": {
+"distanceInMeters": 6393.0,
+"goal": 7300,
+"value": 7599
+},
+"stress": 22,
+"tief_min": 71,
+"vo2max": 62.6,
+"wach_min": 2
+},
+"2024-12-17": {
+"auf": "07:21",
+"bett": "22:56",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2189,
+"leicht_min": 288,
+"rem_min": 158,
+"ruhepuls": 46,
+"schlaf_min": 502,
+"schritte": {
+"distanceInMeters": 5834.0,
+"goal": 7330,
+"value": 6975
+},
+"stress": 28,
+"tief_min": 56,
+"vo2max": 62.6,
+"wach_min": 3
+},
+"2024-12-18": {
+"auf": "07:12",
+"bett": "23:38",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2251,
+"leicht_min": 259,
+"rem_min": 120,
+"ruhepuls": 48,
+"schlaf_min": 453,
+"schritte": {
+"distanceInMeters": 10793.0,
+"goal": 7300,
+"value": 12058
+},
+"stress": 33,
+"tief_min": 74,
+"wach_min": 1
+},
+"2024-12-19": {
+"auf": "07:23",
+"bett": "23:01",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2225,
+"leicht_min": 142,
+"rem_min": 356,
+"ruhepuls": 47,
+"schlaf_min": 498,
+"schritte": {
+"distanceInMeters": 5314.0,
+"goal": 7780,
+"value": 6374
+},
+"stress": 47,
+"tief_min": 0,
+"wach_min": 4
+},
+"2024-12-20": {
+"auf": "07:21",
+"bett": "22:32",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2001,
+"leicht_min": 271,
+"rem_min": 245,
+"ruhepuls": 55,
+"schlaf_min": 516,
+"schritte": {
+"distanceInMeters": 1344.0,
+"goal": 7640,
+"value": 1568
+},
+"stress": 38,
+"tief_min": 0,
+"wach_min": 13
+},
+"2024-12-21": {
+"auf": "07:12",
+"bett": "23:02",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2078,
+"leicht_min": 237,
+"rem_min": 250,
+"ruhepuls": 49,
+"schlaf_min": 487,
+"schritte": {
+"distanceInMeters": 2861.0,
+"goal": 6430,
+"value": 3334
+},
+"stress": 44,
+"tief_min": 0,
+"wach_min": 3
+},
+"2024-12-22": {
+"auf": "07:00",
+"bett": "23:13",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2010,
+"leicht_min": 294,
+"rem_min": 102,
+"ruhepuls": 49,
+"schlaf_min": 467,
+"schritte": {
+"distanceInMeters": 2332.0,
+"goal": 5810,
+"value": 2746
+},
+"stress": 24,
+"tief_min": 71,
+"wach_min": 0
+},
+"2024-12-23": {
+"auf": "07:37",
+"bett": "23:05",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2089,
+"leicht_min": 271,
+"rem_min": 149,
+"ruhepuls": 48,
+"schlaf_min": 509,
+"schritte": {
+"distanceInMeters": 5267.0,
+"goal": 5200,
+"value": 6144
+},
+"stress": 17,
+"tief_min": 89,
+"wach_min": 3
+},
+"2024-12-24": {
+"auf": "07:54",
+"bett": "22:47",
+"int_mod": 21,
+"int_vig": 0,
+"kcal": 2353,
+"leicht_min": 332,
+"rem_min": 166,
+"ruhepuls": 48,
+"schlaf_min": 538,
+"schritte": {
+"distanceInMeters": 7845.0,
+"goal": 5300,
+"value": 9014
+},
+"stress": 31,
+"tief_min": 40,
+"wach_min": 9
+},
+"2024-12-25": {
+"auf": "02:31",
+"bett": "23:57",
+"int_mod": 10,
+"int_vig": 0,
+"kcal": 2256,
+"leicht_min": 84,
+"rem_min": 45,
+"ruhepuls": 49,
+"schlaf_min": 151,
+"schritte": {
+"distanceInMeters": 1583.0,
+"goal": 6050,
+"value": 1937
+},
+"stress": 18,
+"tief_min": 22,
+"wach_min": 3
+},
+"2024-12-26": {
+"auf": "07:07",
+"bett": "23:30",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2408,
+"leicht_min": 272,
+"rem_min": 95,
+"ruhepuls": 51,
+"schlaf_min": 415,
+"schritte": {
+"distanceInMeters": 8365.0,
+"goal": 6050,
+"value": 10214
+},
+"stress": 26,
+"tief_min": 48,
+"wach_min": 42
+},
+"2024-12-27": {
+"auf": "04:47",
+"bett": "22:25",
+"int_mod": 32,
+"int_vig": 0,
+"kcal": 2458,
+"leicht_min": 241,
+"rem_min": 116,
+"ruhepuls": 52,
+"schlaf_min": 381,
+"schritte": {
+"distanceInMeters": 6770.0,
+"goal": 6050,
+"value": 8609
+},
+"stress": 23,
+"tief_min": 24,
+"wach_min": 1
+},
+"2024-12-28": {
+"auf": "07:22",
+"bett": "23:14",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2312,
+"leicht_min": 312,
+"rem_min": 125,
+"ruhepuls": 48,
+"schlaf_min": 452,
+"schritte": {
+"distanceInMeters": 2595.0,
+"goal": 6050,
+"value": 2964
+},
+"stress": 21,
+"tief_min": 15,
+"wach_min": 9
+},
+"2024-12-29": {
+"auf": "07:29",
+"bett": "23:13",
+"int_mod": 14,
+"int_vig": 0,
+"kcal": 2185,
+"leicht_min": 322,
+"rem_min": 169,
+"ruhepuls": 47,
+"schlaf_min": 491,
+"schritte": {
+"distanceInMeters": 4889.0,
+"goal": 6050,
+"value": 5002
+},
+"stress": 16,
+"tief_min": 0,
+"wach_min": 5
+},
+"2024-12-30": {
+"auf": "08:26",
+"bett": "23:00",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 2385,
+"leicht_min": 320,
+"rem_min": 161,
+"ruhepuls": 46,
+"schlaf_min": 556,
+"schritte": {
+"distanceInMeters": 7200.0,
+"goal": 6050,
+"value": 7062
+},
+"stress": 24,
+"tief_min": 75,
+"wach_min": 10
+},
+"2024-12-31": {
+"auf": "08:05",
+"bett": "22:49",
+"int_mod": 80,
+"int_vig": 2,
+"kcal": 2480,
+"leicht_min": 350,
+"rem_min": 168,
+"ruhepuls": 47,
+"schlaf_min": 551,
+"schritte": {
+"distanceInMeters": 10678.0,
+"goal": 6050,
+"value": 10669
+},
+"stress": 20,
+"tief_min": 33,
+"wach_min": 5
+},
 "2025-01-01": {
 "auf": "07:32",
 "bett": "00:06",

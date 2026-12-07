@@ -67,11 +67,11 @@
   "activityUUID": "dd3d35b0-9096-4b71-815c-d3a633e3bead",
   "parent": false,
   "decoDive": false,
-  "pr": false,
-  "favorite": false,
-  "manualActivity": false,
   "elevationCorrected": false,
-  "autoCalcCalories": false
+  "autoCalcCalories": false,
+  "favorite": false,
+  "pr": false,
+  "manualActivity": false
  },
  {
   "activityId": 25297513906,
@@ -153,11 +153,11 @@
   "activityUUID": "ac20086d-a569-475f-8e99-39f33db453fe",
   "parent": false,
   "decoDive": false,
-  "pr": false,
-  "favorite": false,
-  "manualActivity": false,
   "elevationCorrected": false,
-  "autoCalcCalories": false
+  "autoCalcCalories": false,
+  "favorite": false,
+  "pr": false,
+  "manualActivity": false
  },
  {
   "activityId": 25173802278,
@@ -269,11 +269,11 @@
   "avgSeatedPower": 192.0,
   "parent": false,
   "decoDive": false,
-  "pr": false,
-  "favorite": false,
-  "manualActivity": false,
   "elevationCorrected": false,
-  "autoCalcCalories": false
+  "autoCalcCalories": false,
+  "favorite": false,
+  "pr": false,
+  "manualActivity": false
  },
  {
   "activityId": 24953395111,
@@ -350,11 +350,11 @@
   "activityUUID": "0120881e-463b-4f9d-85a1-e353e1f8189e",
   "parent": false,
   "decoDive": false,
-  "pr": false,
-  "favorite": false,
-  "manualActivity": false,
   "elevationCorrected": false,
-  "autoCalcCalories": false
+  "autoCalcCalories": false,
+  "favorite": false,
+  "pr": false,
+  "manualActivity": false
  },
  {
   "activityId": 24421515018,
@@ -434,11 +434,11 @@
   "activityUUID": "1f1d0b24-5d21-4da3-957e-f6f10c399fef",
   "parent": false,
   "decoDive": false,
-  "pr": false,
-  "favorite": false,
-  "manualActivity": false,
   "elevationCorrected": false,
-  "autoCalcCalories": false
+  "autoCalcCalories": false,
+  "favorite": false,
+  "pr": false,
+  "manualActivity": false
  },
  {
   "activityId": 22946342148,
@@ -554,12 +554,12 @@
   "endTimeGMT": "2026-05-20 10:57:09",
   "qualifyingDive": false,
   "activityUUID": "6a2bf5d7-62ae-4ee8-9922-d30ba21b5839",
-  "autoCalcCalories": false,
-  "elevationCorrected": false,
-  "favorite": false,
-  "pr": false,
   "parent": false,
   "decoDive": false,
-  "manualActivity": false
+  "pr": false,
+  "favorite": false,
+  "manualActivity": false,
+  "elevationCorrected": false,
+  "autoCalcCalories": false
  }
 ]
