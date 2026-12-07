@@ -4,14 +4,16 @@
 Eingabe:  template/training-os.html  Dein Dashboard (Design und Rechenlogik)
           data/raw_activities.json   von scripts/fetch_garmin.py
           data/shoes.json            manuelle Schuhliste (optional)
+          data/health.json           von scripts/fetch_health.py (optional)
 Ausgabe:  training-os.html           Daten eingebettet, laeuft offline
 
-Die Vorlage wird nie veraendert. Das Skript ersetzt nur drei Stellen in der Kopie:
+Die Vorlage wird nie veraendert. Das Skript ersetzt nur vier Stellen in der Kopie:
   1. SEED       Aktivitaeten ab dem Tag der Vorlage (der Mechanismus, den das
                 Dashboard schon kennt: Duplikaterkennung, Last, Fitness usw.
                 rechnet das Dashboard beim Oeffnen selbst)
   2. D          nur rad.shoes, der Schuh-Hinweis unter ins sowie stand
   3. Fusszeile  zeigt "Garmin-Daten bis <Datum>"
+  4. HJ         Gesundheitsdaten fuer den Tab "Erholung" (data/health.json)
 
 Rekorde, Prognosen, Zonen und Rad-Auswertung bleiben auf dem Stand der Vorlage.
 """
@@ -25,6 +27,7 @@ TEMPLATE = os.environ.get("TEMPLATE", os.path.join("template", "training-os.html
 OUTPUT = os.environ.get("OUTPUT", "training-os.html")
 RAW_FILE = os.environ.get("RAW_FILE", os.path.join("data", "raw_activities.json"))
 SHOES_FILE = os.environ.get("SHOES_FILE", os.path.join("data", "shoes.json"))
+HEALTH_FILE = os.environ.get("HEALTH_FILE", os.path.join("data", "health.json"))
 
 # Garmin-Feld fuer die Zeit: "duration" (Timerzeit, wie "Zeit" im CSV-Export)
 # oder "movingDuration" (ohne Pausen).
@@ -46,6 +49,7 @@ SPORT_MAP = {
 AUSGESCHLOSSEN = {"resort_skiing", "resort_snowboarding", "alpine_skiing"}
 
 D_RE = re.compile(r'(<script type="application/json" id="D">)(.*?)(</script>)', re.S)
+HJ_RE = re.compile(r'(<script type="application/json" id="HJ">)(.*?)(</script>)', re.S)
 FOOTER_ALT = "+' · Deine Trainingsdaten liegen in dieser Datei"
 FOOTER_NEU = ("+(D.stand?' · Garmin-Daten bis '+D.stand:'')"
               "+' · Deine Trainingsdaten liegen in dieser Datei")
@@ -241,6 +245,27 @@ def main():
         print(f"Hinweis: {SHOES_FILE} fehlt, Schuhe bleiben auf dem Stand der Vorlage.")
     html = D_RE.sub(lambda mm: mm.group(1) + js(D) + mm.group(3), html, count=1)
 
+    health_info = "Gesundheitsdaten: keine (data/health.json fehlt)"
+    if os.path.exists(HEALTH_FILE):
+        try:
+            with open(HEALTH_FILE, encoding="utf-8") as f:
+                health = json.load(f)
+        except json.JSONDecodeError as e:
+            health = None
+            print(f"Hinweis: {HEALTH_FILE} ist kein gueltiges JSON ({e}), Tab Erholung bleibt leer.")
+        if health is not None:
+            tage = health.get("tage") if isinstance(health, dict) else None
+            if not isinstance(tage, dict) or not tage:
+                print("Hinweis: health.json enthaelt keine Tage, Tab Erholung bleibt leer.")
+            elif not HJ_RE.search(html):
+                print("Hinweis: In der Vorlage fehlt <script id=\"HJ\">. Tab Erholung bleibt leer.")
+            else:
+                html = HJ_RE.sub(lambda mm: mm.group(1) + js(health, separators=(",", ":")) + mm.group(3),
+                                 html, count=1)
+                health_info = f"Gesundheitsdaten: {len(tage)} Tage, neuester {max(tage)}"
+    else:
+        print(f"Hinweis: {HEALTH_FILE} fehlt, Tab Erholung bleibt leer.")
+
     if html.count(FOOTER_ALT) != 1:
         print("Hinweis: Fusszeile in der Vorlage nicht gefunden, 'Garmin-Daten bis' fehlt.")
     else:
@@ -260,6 +285,7 @@ def main():
     print(f"Neu im Dashboard (ab {D['today']}): {len(seed)} " + json.dumps(zaehl, ensure_ascii=False))
     if unbek:
         print("Hinweis: nicht zugeordnete Sporttypen (zaehlen als Sonstiges): " + ", ".join(unbek))
+    print(health_info)
     print(f"Garmin-Daten bis {D['stand']} -> {OUTPUT} ({os.path.getsize(OUTPUT) // 1024} KB)")
 
 
