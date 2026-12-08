@@ -19851,15 +19851,23 @@
 "wach_min": 17
 },
 "2026-12-08": {
+"auf": "07:20",
+"bett": "00:13",
 "int_mod": 0,
 "int_vig": 0,
-"kcal": 164,
-"ruhepuls": 56,
+"kcal": 670,
+"leicht_min": 225,
+"rem_min": 130,
+"ruhepuls": 43,
+"schlaf_min": 423,
 "schritte": {
-"distanceInMeters": 0.0,
-"goal": 7150
+"distanceInMeters": 45.0,
+"goal": 7150,
+"value": 53
 },
-"stress": 12
+"stress": 13,
+"tief_min": 68,
+"wach_min": 4
 }
 }
 }
