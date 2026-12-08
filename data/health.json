@@ -19833,22 +19833,33 @@
 },
 "2026-12-07": {
 "auf": "07:19",
-"bett": "23:49",
+"bett": "22:34",
 "int_mod": 0,
 "int_vig": 0,
-"kcal": 792,
-"leicht_min": 321,
-"rem_min": 111,
+"kcal": 2435,
+"leicht_min": 351,
+"rem_min": 157,
 "ruhepuls": 42,
-"schlaf_min": 440,
+"schlaf_min": 508,
 "schritte": {
-"distanceInMeters": 69.0,
+"distanceInMeters": 6231.0,
 "goal": 7150,
-"value": 82
+"value": 7309
 },
-"stress": 9,
-"tief_min": 8,
-"wach_min": 10
+"stress": 21,
+"tief_min": 0,
+"wach_min": 17
+},
+"2026-12-08": {
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 164,
+"ruhepuls": 56,
+"schritte": {
+"distanceInMeters": 0.0,
+"goal": 7150
+},
+"stress": 12
 }
 }
 }
