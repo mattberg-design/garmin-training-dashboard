@@ -1,6 +1,6 @@
 name: Garmin-Daten aktualisieren
 
-# Taeglich um 05:00 UTC (06:00 oder 07:00 in Deutschland) und manuell
+# Taeglich um 06:00 UTC (06:00 oder 07:00 in Deutschland) und manuell
 # ("Run workflow" im Actions-Tab). Beim manuellen Start kannst du ein Startdatum
 # setzen. Leer lassen = automatisch ab 14 Tage vor der letzten gespeicherten Aktivitaet.
 on:
