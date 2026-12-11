@@ -1096,4 +1096,69 @@ init();
 })();
 
 </script>
+<script>
+/* Ausdauer-Score (nach Garmin-Prinzip): VO2max × gewichtete Langzeitlast, optional an einen Garmin-Wert angeglichen */
+(function(){
+var CKEY='tos_endurance_cal_v1',WGT={Lauf:1,Trail:1,Rad:.85,Schwimmen:.85,Sonstiges:.8,Tennis:.5,Wandern:.5,Kraft:.3},TAU=42,NS='http://www.w3.org/2000/svg';
+function E(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function S(t,a,p,x){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);if(x!=null)e.textContent=x;if(p)p.appendChild(e);return e}
+function iso(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function add(k,n){var d=new Date(k+'T12:00:00');d.setDate(d.getDate()+n);return iso(d)}
+function n0(v){return Math.round(v).toLocaleString('de-DE')}
+function sg(v){return(v>0?'+':v<0?'−':'±')+n0(Math.abs(v))}
+function health(){try{var e=document.getElementById('HJ');if(e){var o=JSON.parse(e.textContent);if(o&&o.tage)return o.tage}}catch(x){}try{var o2=JSON.parse(localStorage.getItem('tos_health_v1')||'null');if(o2&&o2.tage)return o2.tage}catch(x){}return{}}
+function cal(){try{return JSON.parse(localStorage.getItem(CKEY)||'null')}catch(x){return null}}
+function series(){
+ var log=(D.log||[]).filter(function(x){return x&&x[0]}),T=health(),daily={},spd={};
+ log.forEach(function(x){var k=x[0].slice(0,10),w=WGT[x[2]]!=null?WGT[x[2]]:.6,v=(Number(x[7])||0)*w;daily[k]=(daily[k]||0)+v;(spd[k]=spd[k]||{})[x[2]]=(spd[k][x[2]]||0)+v});
+ var ks=Object.keys(daily).sort();if(!ks.length)return null;
+ var end=new Date();end=iso(end);var k=ks[0],L=0,vo=null,out=[],hasVo=false;
+ Object.keys(T).forEach(function(q){if(typeof T[q].vo2max==='number')hasVo=true});
+ while(k<=end){L=L*(TAU-1)/TAU+(daily[k]||0)/TAU;if(T[k]&&typeof T[k].vo2max==='number')vo=T[k].vo2max;
+  var v=vo!=null?vo:(hasVo?null:D.vdot||null);
+  if(v!=null)out.push({k:k,vo:v,L:L,raw:v*(.7+.3*Math.tanh(L/60))*100});k=add(k,1)}
+ return{a:out,spd:spd,src:hasVo?'Garmin-VO2max':'VDOT'};
+}
+function render(){
+ var view=document.querySelector('.view[data-v=form]');if(!view||typeof D==='undefined')return;
+ var old=document.getElementById('esSec');if(old)old.remove();
+ var R=series(),sec=E('section','grid');sec.id='esSec';sec.style.marginTop='14px';
+ var c=E('div','c12 card');sec.appendChild(c);view.appendChild(sec);
+ c.appendChild(E('h3','','Ausdauer-Score'));
+ if(!R||!R.a.length){c.appendChild(E('p','er-fine','Für den Ausdauer-Score fehlen VO2max-Werte oder Aktivitäten.'));return}
+ var C=cal(),a=R.a,f=1;if(C){var ref=a.filter(function(q){return q.k<=C.d}).pop();if(ref&&ref.raw>0)f=C.v/ref.raw}
+ a.forEach(function(q){q.s=q.raw*f});
+ var cur=a[a.length-1],m4=a[Math.max(0,a.length-29)],y1=a[Math.max(0,a.length-366)];
+ c.appendChild(E('div','sub',C?'An deinen Garmin-Wert vom '+new Date(C.d+'T12:00:00').toLocaleDateString('de-DE')+' angeglichen ('+n0(C.v)+')':'Eigene Skala nach Garmin-Prinzip · noch nicht mit Garmin vergleichbar, unten angleichen'));
+ var big=E('div','er-big'),b=E('b','',n0(cur.s));b.style.color='var(--fit)';big.appendChild(b);big.appendChild(E('span','','Stand '+new Date(cur.k+'T12:00:00').toLocaleDateString('de-DE',{day:'numeric',month:'numeric'})));c.appendChild(big);
+ // Verlauf 12 Monate
+ var pts=a.slice(-365),W=1000,H=200,l=46,r=14,lo=Math.min.apply(0,pts.map(function(q){return q.s})),hi=Math.max.apply(0,pts.map(function(q){return q.s})),pad=(hi-lo)*.1||50;lo-=pad;hi+=pad;
+ var s=S('svg',{viewBox:'0 0 '+W+' '+H,role:'img','aria-label':'Ausdauer-Score der letzten 12 Monate'});
+ var X=function(i){return l+i/Math.max(1,pts.length-1)*(W-l-r)},Y=function(v){return H-26-(v-lo)/(hi-lo)*(H-40)};
+ for(var g=0;g<=3;g++){var v=lo+(hi-lo)*g/3;S('line',{x1:l,x2:W-r,y1:Y(v),y2:Y(v),stroke:'rgba(177,196,225,.14)'},s);S('text',{x:l-6,y:Y(v)+4,'text-anchor':'end'},s,n0(v))}
+ S('path',{d:pts.map(function(q,i){return(i?'L':'M')+X(i).toFixed(1)+' '+Y(q.s).toFixed(1)}).join(''),fill:'none',stroke:'#5ED4C4','stroke-width':2,'stroke-linejoin':'round'},s);
+ for(var t=0;t<pts.length;t+=Math.round(pts.length/6)||1)S('text',{x:X(t),y:H-6,'text-anchor':'middle'},s,new Date(pts[t].k+'T12:00:00').toLocaleDateString('de-DE',{month:'short',year:'2-digit'}));
+ var hit=S('rect',{x:l,y:0,width:W-l-r,height:H,fill:'transparent'},s);
+ hit.addEventListener('mousemove',function(e){var bb=s.getBoundingClientRect(),i=Math.max(0,Math.min(pts.length-1,Math.round(((e.clientX-bb.left)/bb.width*W-l)/(W-l-r)*(pts.length-1)))),q=pts[i];if(typeof tipOn=='function')tipOn(e,new Date(q.k+'T12:00:00').toLocaleDateString('de-DE')+' · Score '+n0(q.s)+' · VO2max '+q.vo.toFixed(1)+' · Langzeitlast '+q.L.toFixed(1))});
+ hit.addEventListener('mouseleave',function(){if(typeof tipOff=='function')tipOff()});
+ c.appendChild(s);
+ var kz=E('div','er-kz');[[sg(cur.s-m4.s),'seit 4 Wochen'],[sg(cur.s-y1.s),'seit 12 Monaten'],[cur.vo.toFixed(1),R.src],[cur.L.toFixed(1),'gewichtete Langzeitlast (42 Tage)']].forEach(function(q){var d=E('div');d.appendChild(E('b','',q[0]));d.appendChild(E('span','',q[1]));kz.appendChild(d)});c.appendChild(kz);
+ // Beitrag der Sportarten, letzte 6 Wochen
+ var sum={},tot=0;for(var i=0;i<42;i++){var o=R.spd[add(cur.k,-i)]||{};for(var sp in o){sum[sp]=(sum[sp]||0)+o[sp];tot+=o[sp]}}
+ if(tot>0){var p=E('p','er-fine','Beitrag zur Last, letzte 6 Wochen: '+Object.keys(sum).sort(function(x,y){return sum[y]-sum[x]}).map(function(k){return k+' '+Math.round(sum[k]/tot*100)+' %'}).join(' · '));c.appendChild(p)}
+ // Angleichen
+ var f2=E('div','datefilters');f2.style.marginTop='12px';
+ var l1=E('label','','Garmin-Wert');var iv=E('input');iv.type='number';iv.min=1000;iv.max=15000;iv.placeholder='z. B. 7400';if(C)iv.value=C.v;l1.appendChild(iv);
+ var l2=E('label','','vom');var id=E('input');id.type='date';id.value=C?C.d:cur.k;l2.appendChild(id);
+ var bs=E('button','chip','Angleichen');bs.type='button';bs.onclick=function(){var v=Number(iv.value);if(!(v>0)||!id.value)return;try{localStorage.setItem(CKEY,JSON.stringify({v:v,d:id.value}))}catch(x){}render()};
+ f2.appendChild(l1);f2.appendChild(l2);f2.appendChild(bs);
+ if(C){var br=E('button','chip','Angleichung entfernen');br.type='button';br.onclick=function(){try{localStorage.removeItem(CKEY)}catch(x){}render()};f2.appendChild(br)}
+ c.appendChild(f2);
+ c.appendChild(E('p','er-fine','Schätzung nach dem Prinzip des Garmin Endurance Score, nicht Garmins Algorithmus: '+R.src+' multipliziert mit einem Faktor aus der gewichteten Langzeitlast (Laufen und Trail 100 %, Rad 85 %, Langlauf und Sonstiges 80 %, Wandern und Tennis 50 %, Kraft 30 %). Mit einem Wert von deiner Uhr wird die Kurve auf Garmins Skala verschoben; der Verlauf bleibt eine Schätzung. Die Last vor dem 7.11.2026 ist geschätzt.'));
+}
+render();
+var s1=document.getElementById('s1');if(s1)new MutationObserver(render).observe(s1,{childList:true,characterData:true,subtree:true});
+})();
+</script>
+
 </body></html>
