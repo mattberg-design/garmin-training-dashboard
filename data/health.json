@@ -2,7 +2,7 @@
 "pulszonen": [
 {
 "max": 205,
-"ruhe": 45,
+"ruhe": 44,
 "schwelle": 182,
 "sport": "DEFAULT",
 "zonen": [
@@ -15,7 +15,7 @@
 },
 {
 "max": 205,
-"ruhe": 45,
+"ruhe": 44,
 "schwelle": 182,
 "sport": "RUNNING",
 "zonen": [
@@ -28,7 +28,7 @@
 },
 {
 "max": 205,
-"ruhe": 45,
+"ruhe": 44,
 "schwelle": 0,
 "sport": "CYCLING",
 "zonen": [
@@ -19891,21 +19891,40 @@
 "2026-12-10": {
 "auf": "07:11",
 "bett": "23:59",
-"int_mod": 3,
-"int_vig": 23,
-"kcal": 2401,
+"int_mod": 8,
+"int_vig": 28,
+"kcal": 3139,
 "leicht_min": 248,
 "rem_min": 167,
 "ruhepuls": 40,
 "schlaf_min": 430,
 "schritte": {
-"distanceInMeters": 15297.0,
+"distanceInMeters": 16713.0,
 "goal": 7150,
-"value": 14800
+"value": 16426
 },
-"stress": 22,
+"stress": 24,
 "tief_min": 15,
 "wach_min": 2
+},
+"2026-12-11": {
+"auf": "06:57",
+"bett": "23:42",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 704,
+"leicht_min": 282,
+"rem_min": 111,
+"ruhepuls": 47,
+"schlaf_min": 421,
+"schritte": {
+"distanceInMeters": 137.0,
+"goal": 7150,
+"value": 163
+},
+"stress": 11,
+"tief_min": 28,
+"wach_min": 14
 }
 }
 }
