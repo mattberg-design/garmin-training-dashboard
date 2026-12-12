@@ -84,11 +84,19 @@ jobs:
       - name: Dashboard bauen
         run: python scripts/build_dashboard.py
 
+      # GitHub Pages veroeffentlicht den Ordner /docs. Die gebaute Datei wird dort
+      # als index.html abgelegt, damit Pages immer das aktuelle Dashboard zeigt.
+      - name: Fuer GitHub Pages kopieren
+        run: |
+          mkdir -p docs
+          cp training-os.html docs/index.html
+          touch docs/.nojekyll
+
       - name: Geaenderte Daten committen
         run: |
           git config user.name "dashboard-bot"
           git config user.email "dashboard-bot@users.noreply.github.com"
-          git add data training-os.html
+          git add data training-os.html docs/index.html docs/.nojekyll
           if git diff --cached --quiet; then
             echo "Keine Aenderungen."
           else
