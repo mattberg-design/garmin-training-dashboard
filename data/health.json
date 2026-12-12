@@ -19927,21 +19927,23 @@
 "wach_min": 14
 },
 "2026-12-12": {
-"auf": "03:22",
-"bett": "23:48",
+"auf": "06:17",
+"bett": "23:54",
 "int_mod": 0,
 "int_vig": 0,
-"kcal": 298,
-"leicht_min": 126,
-"rem_min": 0,
+"kcal": 651,
+"leicht_min": 232,
+"rem_min": 117,
 "ruhepuls": 46,
-"schlaf_min": 214,
+"schlaf_min": 367,
 "schritte": {
-"goal": 7150
+"distanceInMeters": 271.0,
+"goal": 7150,
+"value": 240
 },
-"stress": 8,
-"tief_min": 88,
-"wach_min": 0
+"stress": 14,
+"tief_min": 18,
+"wach_min": 16
 }
 }
 }
