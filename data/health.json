@@ -19908,23 +19908,40 @@
 "wach_min": 2
 },
 "2026-12-11": {
-"auf": "06:57",
-"bett": "23:42",
+"auf": "07:18",
+"bett": "23:41",
+"int_mod": 3,
+"int_vig": 60,
+"kcal": 3361,
+"leicht_min": 312,
+"rem_min": 119,
+"ruhepuls": 47,
+"schlaf_min": 443,
+"schritte": {
+"distanceInMeters": 10212.0,
+"goal": 7150,
+"value": 12056
+},
+"stress": 26,
+"tief_min": 12,
+"wach_min": 14
+},
+"2026-12-12": {
+"auf": "03:22",
+"bett": "23:48",
 "int_mod": 0,
 "int_vig": 0,
-"kcal": 704,
-"leicht_min": 282,
-"rem_min": 111,
-"ruhepuls": 47,
-"schlaf_min": 421,
+"kcal": 298,
+"leicht_min": 126,
+"rem_min": 0,
+"ruhepuls": 46,
+"schlaf_min": 214,
 "schritte": {
-"distanceInMeters": 137.0,
-"goal": 7150,
-"value": 163
+"goal": 7150
 },
-"stress": 11,
-"tief_min": 28,
-"wach_min": 14
+"stress": 8,
+"tief_min": 88,
+"wach_min": 0
 }
 }
 }
