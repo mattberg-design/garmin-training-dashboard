@@ -1199,6 +1199,7 @@ function ring(o){ // o:{p,c,n,u,l,s,go,zone}
  var n=E('div','rn');n.appendChild(document.createTextNode(o.n));if(o.u)n.appendChild(E('small','',o.u));w.appendChild(n);b.appendChild(w);b.appendChild(E('b','',o.l));if(o.s)b.appendChild(E('span','rs',o.s));
  if(o.go)b.onclick=function(){var a=document.querySelector('#tabs a[data-v='+o.go+']');if(a)a.click();scrollTo(0,0)};
  return b}
+window.__tosRing=ring;
 function data(){
  var T=health(),ks=Object.keys(T).sort(),k=null,i;for(i=ks.length-1;i>=0;i--){var x=T[ks[i]];if(x&&(x.schlaf_min>0||typeof x.ruhepuls==='number')){k=ks[i];break}}
  var rd=null,sl=null,er=window.__ER;
@@ -1230,6 +1231,104 @@ var t=null;function later(){clearTimeout(t);t=setTimeout(render,60)}
 render();
 var s1=document.getElementById('s1');if(s1)new MutationObserver(later).observe(s1,{childList:true,characterData:true,subtree:true});
 var er=document.getElementById('erholung');if(er)new MutationObserver(later).observe(er,{childList:true,subtree:true});
+})();
+</script>
+
+<style id="goalsUI">
+.gl{margin-top:4px}
+.gl .gg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 10px;margin:6px 0 18px}
+.gl .gw{display:flex;gap:8px;align-items:flex-end;flex-wrap:wrap;margin:-4px 0 16px}
+.gl .gw label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--t3)}
+.gl .gw input{width:130px}
+.gl .fd{border-top:1px solid var(--ln);padding:16px 0}
+.gl .fd:first-of-type{border-top:0;padding-top:4px}
+.gl .fh{display:flex;gap:10px;align-items:center;margin-bottom:6px}
+.gl .fh em{font-style:normal;font-size:12px;font-weight:650;padding:3px 10px;border-radius:99px;background:var(--soft);color:var(--ac2)}
+.gl .fh em.r{background:rgba(245,162,93,.16);color:#F5A25D}.gl .fh em.b{background:rgba(109,159,247,.16);color:#8DB5FA}.gl .fh em.x{background:rgba(94,212,196,.14);color:#5ED4C4}
+.gl .fh b{font-size:16px;line-height:1.3;color:var(--tx)}
+.gl .fd p{margin:0 0 6px;font-size:14.5px;line-height:1.5;color:var(--t2)}
+.gl .fd p.n{color:#8FE0B3}
+.gl .fd p.n:before{content:"Nutzen · ";font-weight:650}
+.gl .fd p.s:before{content:"Nächster Schritt · ";font-weight:650;color:var(--tx)}
+.gl .gf{font-size:12.5px;color:var(--t3);margin-top:8px;line-height:1.5}
+</style>
+<script>
+(function(){
+var WKEY='tos_weight_v1',HM=5100,WKG=5,RUN=['Lauf','Trail'],DW=66,FPEAK=295,HMD=new Date('2027-06-15T12:00:00');
+function E(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function f1(v,d){return Number(v).toLocaleString('de-DE',{minimumFractionDigits:d==null?0:d,maximumFractionDigits:d==null?0:d}).replace('-','−')}
+function iso(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function dd(s){return new Date(s.slice(0,10)+'T12:00:00')}
+function mon(s){var d=dd(s);d.setDate(d.getDate()-(d.getDay()+6)%7);return iso(d)}
+function pc(s){return Math.floor(s/60)+':'+String(Math.round(s%60)).padStart(2,'0')}
+function tm(s){s=Math.round(s);var h=Math.floor(s/3600),m=Math.floor(s%3600/60),c=s%60;return(h?h+':'+String(m).padStart(2,'0'):m)+':'+String(c).padStart(2,'0')}
+function ts(s){var p=String(s).split(':').map(Number);return p.length==3?p[0]*3600+p[1]*60+p[2]:p[0]*60+p[1]}
+function vdot(sec,m){var t=sec/60,v=m/t,vo=-4.6+.182258*v+.000104*v*v,p=.8+.1894393*Math.exp(-.012778*t)+.2989558*Math.exp(-.1932605*t);return vo/p}
+function wt(){try{var v=+localStorage.getItem(WKEY);return v>30&&v<200?v:DW}catch(e){return DW}}
+var Q=/seuil|intervall|vo2|threshold|tempo|speed|norwegian|4x4|schwelle|test|reco|fartlek|sub |km speed|hörnle|bélier|belier/i,HQ=/intervall|sweet|ftp|\btt\b|threshold|vo2|seuil|kom|all out|all in|speed|schwelle|test|\d\s*x\s*\d|\d+\s*['’′]\s*\+/i;
+function calc(){
+ var L=(D.log||[]).filter(function(x){return x&&x[0]}),end=L.reduce(function(m,x){return x[0].slice(0,10)>m?x[0].slice(0,10):m},'');if(!end)return null;
+ var from=dd(end);from.setDate(from.getDate()-83);var f=iso(from),W=L.filter(function(x){return x[0].slice(0,10)>=f&&x[0].slice(0,10)<=end});
+ var runs=W.filter(function(x){return RUN.indexOf(x[2])>=0&&x[3]>0}),lauf=W.filter(function(x){return x[2]=='Lauf'&&x[3]>0}),rad=W.filter(function(x){return x[2]=='Rad'&&x[4]>0});
+ var wk={};runs.forEach(function(x){var m=mon(x[0]);wk[m]=(wk[m]||0)+1});var n3=0,nw=12;Object.keys(wk).forEach(function(k){if(wk[k]>=3)n3++});
+ var km=runs.reduce(function(s,x){return s+x[3]},0)/12,easyLo=D.easyrange?ts(D.easyrange[0]):287;
+ var pace=function(x){return x[4]/x[3]},q=lauf.filter(function(x){return Q.test(x[1])||(pace(x)<=255&&x[3]>=5)}),easy=lauf.filter(function(x){return q.indexOf(x)<0&&x[3]>=4}),fast=easy.filter(function(x){return pace(x)<easyLo-2});
+ var longest=lauf.reduce(function(m,x){return Math.max(m,x[3])},0),l16=lauf.filter(function(x){return x[3]>=16}).length,hmp=lauf.filter(function(x){return x[3]>=10&&pace(x)<=HM/21.0975+12}).length;
+ var s4r=(function(){var d=dd(end);d.setDate(d.getDate()-27);return iso(d)})();
+ var rh=rad.reduce(function(s,x){return s+x[4]},0)/3600/12,hard=rad.filter(function(x){return HQ.test(x[1]+' '+(x[8]||''))}).length,hard4=rad.filter(function(x){return x[0].slice(0,10)>=s4r&&HQ.test(x[1]+' '+(x[8]||''))}).length,long3=rad.filter(function(x){return x[4]>=10800}).length,pr=D.recs&&D.recs.Halbmarathon?ts(D.recs.Halbmarathon):null;
+ var f4=dd(end);f4.setDate(f4.getDate()-27);var s4=iso(f4),r4=runs.filter(function(x){return x[0].slice(0,10)>=s4}),km4=r4.reduce(function(s,x){return s+x[3]},0)/4,lg4=r4.reduce(function(m,x){return x[2]=='Lauf'?Math.max(m,x[3]):m},0);
+ return{km4:km4,n4:r4.length/4,lg4:lg4,end:end,km:km,runsN:runs.length,n3:n3,nw:nw,q:q.length,easyN:easy.length,fast:fast.length,longest:longest,l16:l16,hmp:hmp,rh:rh,radN:rad.length,hard:hard,hard4:hard4,long3:long3,pr:pr,easyLo:easyLo}}
+function L0(c){return (D.log||[]).some(function(x){return x&&x[8]})}
+function findings(c){
+ var rd=D.rad||{},ifb=rd.ifb||[0,0,0,0],ifn=ifb.reduce(function(a,b){return a+b},0)||1,w=wt(),out=[];
+ var prog=D.prog&&D.prog.HM?ts(D.prog.HM[0]):null,p5=D.prog&&D.prog['5 km']&&D.prog.HM?ts(D.prog.HM[1]):null;
+ // Laufen
+ if(c.km<35)out.push({a:'Laufen',k:'r',p:100,t:'Laufumfang reicht für 1:25 noch nicht',b:f1(c.km,0)+' km pro Woche in den letzten 12 Wochen, nur '+c.n3+' von '+c.nw+' Wochen mit 3 oder mehr Läufen. Zuletzt (4 Wochen) waren es '+f1(c.km4,0)+' km pro Woche. Übliche Pläne für einen Halbmarathon unter 1:25 liegen bei etwa 40 bis 55 km pro Woche (Faustwert).',n:'Mehr Laufkilometer verbessern Laufökonomie und Belastbarkeit der Beine. Dein Rad-Training trägt den Kreislauf, aber nicht die Stoßbelastung beim Laufen.',s:'Erst auf drei Läufe pro Woche kommen, dann den Umfang um höchstens 10 % pro Woche steigern.'});
+ if(p5&&c.pr&&c.pr-p5>60)out.push({a:'Laufen',k:'r',p:95,t:'Ausdauer hinkt der Schnelligkeit hinterher',b:'Dein 5-km-Rekord ergäbe nach Riegel '+tm(p5)+' im Halbmarathon, dein Rekord liegt bei '+tm(c.pr)+' ('+tm(c.pr-p5)+' Unterschied).',n:'Genau diese Lücke ist dein größter Hebel. Wer sie schließt, läuft ohne mehr Grundschnelligkeit deutlich schneller.',s:'Wöchentlich einen Dauerlauf von 8 bis 12 km im Halbmarathon-Tempo ('+pc(HM/21.0975)+' /km).'});
+ if(c.l16<2||c.longest<18)out.push({a:'Laufen',k:'r',p:85,t:'Lange Läufe fehlen',b:'Längster Lauf in 12 Wochen: '+f1(c.longest,1)+' km, Läufe ab 16 km: '+c.l16+'.',n:'Lange Läufe bauen die Ermüdungswiderstandsfähigkeit auf, die in den letzten 5 km eines Halbmarathons entscheidet.',s:'Alle ein bis zwei Wochen 16 bis 20 km, die letzten 4 bis 5 km im Zieltempo.'});
+ if(c.hmp<3)out.push({a:'Laufen',k:'r',p:80,t:'Wenig renntempo-spezifische Läufe',b:'Läufe ab 10 km im Tempo '+pc(HM/21.0975+12)+' /km oder schneller: '+c.hmp+' in 12 Wochen. Qualitätseinheiten insgesamt: '+c.q+' (nach Namen und Tempo).',n:'Gleichmäßiges Tempo unter Ermüdung ist die beste Vorbereitung auf die Renngeschwindigkeit.',s:'Eine feste Qualitätseinheit pro Woche: abwechselnd Schwelle (3×10 min) und Halbmarathon-Tempo.'});
+ if(c.easyN>=4&&c.fast/c.easyN>.4)out.push({a:'Laufen',k:'r',p:75,t:'Lockere Läufe sind zu schnell',b:c.fast+' von '+c.easyN+' lockeren Läufen waren schneller als '+pc(c.easyLo)+' /km (dein lockerer Bereich nach VDOT).',n:'Wirklich lockere Läufe machen die harten Tage besser und senken das Verletzungsrisiko. Das schafft Platz für mehr Umfang.',s:'Lockere Läufe bei 5:00 bis 5:20 /km oder unter Zone 2 halten.'});
+ // Rad
+ out.push({a:'Rad',k:'b',p:90,t:'Intervalle zählen, nicht der Fahrtschnitt',b:c.hard+' Fahrten mit Intervallen in 12 Wochen ('+f1(c.hard/12,1)+' pro Woche), davon '+c.hard4+' in den letzten 4 Wochen. Erkannt an Name'+(L0(c)?' und Beschreibung':'')+'. Der Schnitt einer Fahrt zeigt Intervalle kaum: 50 Minuten Sweet Spot mit Pausen ergeben im Fahrtschnitt oft nur 75 bis 80 % der FTP.',n:'Für die FTP zählt die Zeit in den Blöcken. Dass du in München nur etwa 20 Minuten am Stück fahren kannst, ist kein Nachteil: Blöcke von 10 bis 20 Minuten mit kurzen Pausen bringen dafür fast dasselbe wie lange Blöcke.',s:'Im Radblock zwei Blockeinheiten pro Woche: 3×15 bis 20 min Sweet Spot (88 bis 94 %) und 4×10 bis 12 min Schwelle (97 bis 102 %), je 5 min Pause. Die Blöcke im Namen oder in der Beschreibung festhalten, zum Beispiel „3x15 Seuil“.'});
+ if(rd.pc&&rd.pc[2]){var p5m=rd.pc[2][1];out.push({a:'Rad',k:'b',p:70,t:'Gute Spitze, Schwelle ist die Lücke',b:'Beste 5 Minuten: '+p5m+' W ('+Math.round(p5m/rd.ftp*100)+' % der FTP), beste 20 Minuten: '+rd.pc[3][1]+' W. Die FTP von '+rd.ftp+' W entspricht etwa 95 % der 20-Minuten-Leistung.',n:'Deine kurzen Leistungen sind stark. Der Gewinn liegt in der Dauer: mehr Zeit nahe der FTP.',s:'Die FTP erst nach einem Schwellenblock neu testen, nicht vorher. Ein 20-Minuten-Test passt zu deinem Gelände.'})}
+ if(c.hard<6)out.push({a:'Rad',k:'b',p:65,t:'Harte Radeinheiten sind selten',b:c.hard+' Fahrten mit Intervall, Sweet Spot oder Test im Namen in 12 Wochen (nach Namen).',n:'Ohne regelmäßige harte Tage steigt die FTP kaum, auch bei vielen Stunden.',s:'Mindestens zwei harte Radeinheiten pro Woche im Radblock.'});
+ // Gewicht und Ziel
+ {var wkg=rd.ftp/w,need=WKG*w,gap=need-rd.ftp,gp=need-FPEAK;out.push({a:'Rad',k:'b',p:88,t:'5 W/kg: '+f1(need,0)+' W sind das Ziel',b:'Bei '+f1(w,0)+' kg sind für 5 W/kg '+f1(need,0)+' W nötig. Mit der hinterlegten FTP von '+rd.ftp+' W bist du bei '+f1(wkg,2)+' W/kg ('+f1(gap,0)+' W fehlen). Deine September-Spitze (geschätzt '+FPEAK+' W) lag bei '+f1(FPEAK/w,2)+' W/kg, davon fehlen '+f1(gp,0)+' W (+'+f1(gp/FPEAK*100,0)+' %).',n:'Ambitioniert, aber nicht ausgeschlossen. Mit einem strukturierten Schwellenblock ab Februar sind einige Prozent realistisch. 330 W erreichst du eher über mehrere Blöcke bis zum Herbst. Jedes Kilogramm weniger senkt die nötige FTP um 5 W, solange die Energie fürs Training reicht (Einschätzung, keine Prognose).',s:'Zu Beginn des Radblocks im Februar die FTP neu messen (20-Minuten-Test oder Ramp-Test) und den Block daran ausrichten.'})}
+ // Beides
+ out.push({a:'Beides',k:'x',p:92,t:'Risiko: Die Laufform im Radblock verlieren',b:'Halbmarathon im Juni, Radfokus ab Februar. Die Gefahr liegt in der Mitte: Läufst du von Februar bis April weniger als zwei Mal pro Woche, geht die Ausdauer wieder verloren, die du jetzt aufbaust. In den letzten 12 Wochen waren es im Schnitt '+f1(c.rh,1)+' Stunden Rad und '+f1(c.km,0)+' km Laufen pro Woche.',n:'Mit einem Mindestprogramm im Radblock (zwei Läufe pro Woche, ein langer Lauf, ein Tempolauf alle zwei Wochen) hältst du die Grundlage mit wenig Aufwand und kannst im Mai gezielt aufbauen.',s:'Den Fahrplan unten nutzen und zwischendurch an den Prüfsteinen messen.'});
+ out.push({a:'Beides',k:'x',p:50,t:'Dein Radumfang ist eine Stärke',b:f1(c.rh,1)+' Stunden Rad pro Woche, '+c.long3+' Fahrten ab 3 Stunden in 12 Wochen, VDOT '+f1(D.vdot||0,1)+'.',n:'Das ist ein sehr breites aerobes Fundament. Es hilft dir, Laufumfang schneller aufzubauen, als es der Laufumfang allein zulässt.',s:'Ruhige Radstunden als Erholung nach harten Lauftagen nutzen.'});
+ out.sort(function(a,b){return b.p-a.p});return out}
+function plan(c){
+ var w=E('div','fd'),h=E('div','fh');h.appendChild(E('em','x','Fahrplan'));h.appendChild(E('b','','Bis zum Halbmarathon im Juni'));w.appendChild(h);
+ var wl=Math.max(0,Math.round((HMD-new Date())/6048e5));w.appendChild(E('p','','Noch etwa '+wl+' Wochen bis Mitte Juni. Den genauen Termin habe ich nicht, rechne also grob.'));
+ var ph=[['Jetzt bis Ende Januar · Laufblock','3 Läufe pro Woche, 30 bis 40 km, ein langer Lauf mit 14 bis 18 km, eine Qualitätseinheit (Schwelle oder Halbmarathon-Tempo). Rad: eine lockere Ausfahrt und eine Sweet-Spot-Einheit zum Halten.'],
+ ['Februar bis April · Radblock','Rad im Fokus: zwei Blockeinheiten (3×15 bis 20 min Sweet Spot, 4×10 bis 12 min Schwelle, je 5 min Pause) und eine lange Fahrt, wenn es geht. Fehlen in München lange Strecken, passt auch die Rolle. Laufen als Mindestprogramm: zwei Läufe, 20 bis 30 km, einer davon 10 bis 14 km, alle zwei Wochen 6 bis 8 km im Halbmarathon-Tempo.'],
+ ['Mai bis Juni · Halbmarathon-Spitze','Laufen wieder im Fokus: drei Läufe, 35 bis 45 km, zwei lange Läufe mit 18 bis 20 km und Halbmarathon-Tempo im Mittelteil. Rad auf Erhalt. In den letzten 10 Tagen den Umfang senken.']];
+ ph.forEach(function(p){var q=E('p','');q.appendChild(E('b','',p[0]+': '));q.lastChild.style.color='var(--tx)';q.appendChild(document.createTextNode(p[1]));w.appendChild(q)});
+ var m10=D.prog&&D.prog['10 km']?D.prog['10 km'][0]:null;
+ w.appendChild(E('p','s','Prüfsteine: Ende Januar 3 Läufe pro Woche und ein 16-km-Lauf. Im April oder Mai ein 10-km-Test'+(m10?' in etwa '+m10+' oder schneller (das entspricht deiner Prognose für 1:25)':'')+'. Plane ein Testrennen ein.'));
+ w.appendChild(E('p','','Jetzt (Ø der letzten 4 Wochen): '+f1(c.n4,1)+' Läufe pro Woche, '+f1(c.km4,0)+' km pro Woche, längster Lauf '+f1(c.lg4,1)+' km. Ziel im Laufblock: 3 Läufe, 30 bis 40 km, 14 bis 18 km.'));
+ w.appendChild(E('p','','Einordnung: Einen Erfolg kann niemand garantieren. Deine Prognose liegt bei 1:25:15, dein 5-km-Rekord spricht für 1:24:25. Die Zeit hängt jetzt vor allem von Umfang und Konstanz im Mai und Juni ab, und im Juni kann es warm sein.'));
+ return w}
+function render(){
+ var hv=document.querySelector('.view[data-v=heute]');if(!hv||typeof D==='undefined'||!D.log)return;
+ var old=document.getElementById('glSec');if(old)old.remove();
+ var c=calc();if(!c)return;var sec=E('section','grid');sec.id='glSec';sec.style.marginTop='12px';var card=E('div','c12 card gl');sec.appendChild(card);
+ card.appendChild(E('h3','','Ziele und Lücken'));card.appendChild(E('div','sub','Halbmarathon unter 1:25 und 5 W/kg FTP. Folgerungen aus deinen Aktivitäten, Stand '+dd(c.end).toLocaleDateString('de-DE',{day:'numeric',month:'long'})));
+ var gg=E('div','gg'),w=wt(),R=window.__tosRing,pr=c.pr||ts(D.recs.Halbmarathon),v1=vdot(HM,21097.5),v0=D.vdot||0;
+ if(R){gg.appendChild(R({p:HM/pr,c:'#F5A25D',c2:'#FFCB9A',n:'−'+tm(pr-HM),l:'Halbmarathon',s:'Rekord '+tm(pr)+' → '+tm(HM)+' · VDOT '+f1(v1,1)+' nötig, du '+f1(v0,1),go:'laufen'}));
+  var wkg=w?(D.rad.ftp/w):0;gg.appendChild(R({p:Math.min(1,wkg/WKG),c:'#F5A25D',c2:'#FFCB9A',n:f1(wkg,2),l:'FTP in W/kg',s:'Ziel '+f1(WKG*w,0)+' W · hinterlegt '+D.rad.ftp+' W · Spitze '+FPEAK+' W',go:'rad'}))}
+ card.appendChild(gg);
+ var gw=E('div','gw'),lb=E('label','','Dein Gewicht (kg)'),inp=E('input');inp.type='number';inp.min=30;inp.max=200;inp.step=.1;inp.placeholder='z. B. 68';inp.inputMode='decimal';if(w)inp.value=w;lb.appendChild(inp);var bt=E('button','chip','Speichern');bt.type='button';bt.onclick=function(){var v=parseFloat(String(inp.value).replace(',','.'));try{if(v>30&&v<200)localStorage.setItem(WKEY,String(v));else localStorage.removeItem(WKEY)}catch(e){}render()};gw.appendChild(lb);gw.appendChild(bt);card.appendChild(gw);
+ card.appendChild(plan(c));
+ findings(c).forEach(function(f){var d=E('div','fd'),h=E('div','fh'),e=E('em',f.k,f.a);h.appendChild(e);h.appendChild(E('b','',f.t));d.appendChild(h);d.appendChild(E('p','',f.b));d.appendChild(E('p','n',f.n));d.appendChild(E('p','s',f.s));card.appendChild(d)});
+ card.appendChild(E('div','gf','Das sind Folgerungen aus deinem Logbuch und Faustwerten für Trainingsumfang, keine Prognose und keine ärztliche oder trainerische Beratung. Qualitätseinheiten und harte Radfahrten werden an den Namen deiner Aktivitäten erkannt und können abweichen.'));
+ var rg=document.getElementById('rgToday'),anchor=rg&&rg.parentNode&&rg.parentNode.parentNode===hv?rg.parentNode:document.getElementById('heute');
+ hv.insertBefore(sec,anchor?anchor.nextSibling:hv.firstChild);
+}
+(function(){var s=document.getElementById('rfs');if(!s)return;function note(){if(s.getAttribute('data-n'))return;s.setAttribute('data-n','1');s.textContent=s.textContent+' · Fahrtschnitt: Intervalle mit Pausen erscheinen hier niedriger, als sie waren';setTimeout(function(){s.removeAttribute('data-n')},0)}new MutationObserver(note).observe(s,{childList:true});note()})();
+var t=null;function later(){clearTimeout(t);t=setTimeout(render,120)}
+render();var s1=document.getElementById('s1');if(s1)new MutationObserver(later).observe(s1,{childList:true,characterData:true,subtree:true});
 })();
 </script>
 
