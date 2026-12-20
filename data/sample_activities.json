@@ -78,13 +78,13 @@
   "endTimeGMT": "2026-12-19 11:29:07",
   "qualifyingDive": false,
   "activityUUID": "a50e1aaa-567d-4fc3-a542-28fd7356b8a6",
+  "elevationCorrected": false,
+  "autoCalcCalories": false,
   "pr": true,
+  "favorite": false,
   "decoDive": false,
   "manualActivity": false,
-  "parent": false,
-  "autoCalcCalories": false,
-  "elevationCorrected": false,
-  "favorite": false
+  "parent": false
  },
  {
   "activityId": 25426563057,
@@ -152,13 +152,13 @@
   "endTimeGMT": "2026-12-17 17:35:34",
   "qualifyingDive": false,
   "activityUUID": "f42be435-7b73-4187-aef9-f9943b9aae0a",
+  "elevationCorrected": false,
+  "autoCalcCalories": false,
   "pr": false,
+  "favorite": false,
   "decoDive": false,
   "manualActivity": false,
-  "parent": false,
-  "autoCalcCalories": false,
-  "elevationCorrected": false,
-  "favorite": false
+  "parent": false
  },
  {
   "activityId": 25403512463,
@@ -266,13 +266,13 @@
   "maxSeatedPower": 529.0,
   "avgStandingPower": 178.0,
   "avgSeatedPower": 218.0,
+  "elevationCorrected": false,
+  "autoCalcCalories": false,
   "pr": false,
+  "favorite": false,
   "decoDive": false,
   "manualActivity": false,
-  "parent": false,
-  "autoCalcCalories": false,
-  "elevationCorrected": false,
-  "favorite": false
+  "parent": false
  },
  {
   "activityId": 25383470153,
@@ -366,13 +366,13 @@
   "endTimeGMT": "2026-12-13 14:00:31",
   "qualifyingDive": false,
   "activityUUID": "dc82d196-12c4-46e1-bcd3-0509cece1ee2",
+  "elevationCorrected": false,
+  "autoCalcCalories": false,
   "pr": false,
+  "favorite": false,
   "decoDive": false,
   "manualActivity": false,
-  "parent": false,
-  "autoCalcCalories": false,
-  "elevationCorrected": false,
-  "favorite": false
+  "parent": false
  },
  {
   "activityId": 24953395111,
