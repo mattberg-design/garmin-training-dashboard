@@ -84,6 +84,10 @@ jobs:
       - name: Dashboard bauen
         run: python scripts/build_dashboard.py
 
+      # Traegt Trainingsbeschreibungen (z. B. Intervall-Aufbau) ins Dashboard ein.
+      - name: Beschreibungen einbetten
+        run: python scripts/add_descriptions.py
+
       # GitHub Pages veroeffentlicht den Ordner /docs. Die gebaute Datei wird dort
       # als index.html abgelegt, damit Pages immer das aktuelle Dashboard zeigt.
       - name: Fuer GitHub Pages kopieren
