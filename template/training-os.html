@@ -1275,10 +1275,11 @@ function calc(){
  var pace=function(x){return x[4]/x[3]},q=lauf.filter(function(x){return Q.test(x[1])||(pace(x)<=255&&x[3]>=5)}),easy=lauf.filter(function(x){return q.indexOf(x)<0&&x[3]>=4}),fast=easy.filter(function(x){return pace(x)<easyLo-2});
  var longest=lauf.reduce(function(m,x){return Math.max(m,x[3])},0),l16=lauf.filter(function(x){return x[3]>=16}).length,hmp=lauf.filter(function(x){return x[3]>=10&&pace(x)<=HM/21.0975+12}).length;
  var s4r=(function(){var d=dd(end);d.setDate(d.getDate()-27);return iso(d)})();
- var rh=rad.reduce(function(s,x){return s+x[4]},0)/3600/12,hard=rad.filter(function(x){return HQ.test(x[1]+' '+(x[8]||''))}).length,hard4=rad.filter(function(x){return x[0].slice(0,10)>=s4r&&HQ.test(x[1]+' '+(x[8]||''))}).length,long3=rad.filter(function(x){return x[4]>=10800}).length,pr=D.recs&&D.recs.Halbmarathon?ts(D.recs.Halbmarathon):null;
+ var rh=rad.reduce(function(s,x){return s+x[4]},0)/3600/12,hard=rad.filter(function(x){return HQ.test(x[1]+' '+desc(x))}).length,hard4=rad.filter(function(x){return x[0].slice(0,10)>=s4r&&HQ.test(x[1]+' '+desc(x))}).length,long3=rad.filter(function(x){return x[4]>=10800}).length,pr=D.recs&&D.recs.Halbmarathon?ts(D.recs.Halbmarathon):null;
  var f4=dd(end);f4.setDate(f4.getDate()-27);var s4=iso(f4),r4=runs.filter(function(x){return x[0].slice(0,10)>=s4}),km4=r4.reduce(function(s,x){return s+x[3]},0)/4,lg4=r4.reduce(function(m,x){return x[2]=='Lauf'?Math.max(m,x[3]):m},0);
  return{km4:km4,n4:r4.length/4,lg4:lg4,end:end,km:km,runsN:runs.length,n3:n3,nw:nw,q:q.length,easyN:easy.length,fast:fast.length,longest:longest,l16:l16,hmp:hmp,rh:rh,radN:rad.length,hard:hard,hard4:hard4,long3:long3,pr:pr,easyLo:easyLo}}
-function L0(c){return (D.log||[]).some(function(x){return x&&x[8]})}
+var DM=null;function desc(x){if(DM===null){try{DM=JSON.parse(document.getElementById('DESC').textContent)||{}}catch(e){DM={}}}return DM[String(x[0]).slice(0,16)]||x[8]||''}
+function L0(c){desc(['']);return Object.keys(DM).length>0}
 function findings(c){
  var rd=D.rad||{},ifb=rd.ifb||[0,0,0,0],ifn=ifb.reduce(function(a,b){return a+b},0)||1,w=wt(),out=[];
  var prog=D.prog&&D.prog.HM?ts(D.prog.HM[0]):null,p5=D.prog&&D.prog['5 km']&&D.prog.HM?ts(D.prog.HM[1]):null;
