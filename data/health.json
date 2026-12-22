@@ -20103,19 +20103,38 @@
 "bett": "23:30",
 "int_mod": 0,
 "int_vig": 0,
-"kcal": 725,
-"leicht_min": 334,
-"rem_min": 89,
-"ruhepuls": 44,
+"kcal": 2509,
+"leicht_min": 325,
+"rem_min": 99,
+"ruhepuls": 43,
 "schlaf_min": 458,
 "schritte": {
-"distanceInMeters": 32.0,
+"distanceInMeters": 8154.0,
 "goal": 11350,
-"value": 38
+"value": 9654
 },
-"stress": 13,
-"tief_min": 35,
+"stress": 18,
+"tief_min": 34,
 "wach_min": 1
+},
+"2026-12-22": {
+"auf": "07:18",
+"bett": "23:22",
+"int_mod": 0,
+"int_vig": 0,
+"kcal": 1142,
+"leicht_min": 257,
+"rem_min": 132,
+"ruhepuls": 42,
+"schlaf_min": 461,
+"schritte": {
+"distanceInMeters": 2122.0,
+"goal": 11180,
+"value": 2459
+},
+"stress": 24,
+"tief_min": 72,
+"wach_min": 2
 }
 }
 }
