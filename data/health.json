@@ -20141,17 +20141,17 @@
 "bett": "23:41",
 "int_mod": 15,
 "int_vig": 70,
-"kcal": 2034,
+"kcal": 2149,
 "leicht_min": 278,
 "rem_min": 130,
 "ruhepuls": 48,
 "schlaf_min": 447,
 "schritte": {
-"distanceInMeters": 15771.0,
+"distanceInMeters": 16310.0,
 "goal": 10950,
-"value": 12024
+"value": 12665
 },
-"stress": 21,
+"stress": 23,
 "tief_min": 39,
 "vo2max": 63.7,
 "wach_min": 13
