@@ -1,0 +1,9 @@
+{
+  // Cloudflare veroeffentlicht nur den Ordner /docs (die gebaute index.html).
+  "name": "training-os",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./docs" },
+  "workers_dev": true,
+  // Keine Vorschau-Adressen: sie waeren sonst neben der geschuetzten Seite erreichbar.
+  "preview_urls": false
+}
