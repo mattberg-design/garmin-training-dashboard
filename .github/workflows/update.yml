@@ -74,6 +74,16 @@ jobs:
           START_DATE: ${{ inputs.start_date }}
         run: python scripts/fetch_health.py
 
+      # Berechnet aus Strava die Bloecke (Intervalle) jeder Einheit. Ein Fehler hier
+      # (z. B. Abruflimit) stoppt den Rest nicht.
+      - name: Strava-Analyse (Intervalle)
+        continue-on-error: true
+        env:
+          STRAVA_CLIENT_ID: ${{ secrets.STRAVA_CLIENT_ID }}
+          STRAVA_CLIENT_SECRET: ${{ secrets.STRAVA_CLIENT_SECRET }}
+          STRAVA_REFRESH_TOKEN: ${{ secrets.STRAVA_REFRESH_TOKEN }}
+        run: python scripts/fetch_strava.py
+
       # Deaktiviert: schreibt bei jedem Lauf einen neuen Zeitstempel in
       # data/dashboard.json und wuerde so taeglich einen Commit ausloesen.
       # Das Dashboard braucht diese Datei nicht. Zum Reaktivieren die
@@ -87,6 +97,9 @@ jobs:
       # Traegt Trainingsbeschreibungen (z. B. Intervall-Aufbau) ins Dashboard ein.
       - name: Beschreibungen einbetten
         run: python scripts/add_descriptions.py
+
+      - name: Strava-Analyse einbetten
+        run: python scripts/embed_strava.py
 
       # GitHub Pages veroeffentlicht den Ordner /docs. Die gebaute Datei wird dort
       # als index.html abgelegt, damit Pages immer das aktuelle Dashboard zeigt.
