@@ -6,61 +6,61 @@
   ]
  },
  "activityId": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "int"
   ]
  },
  "activityName": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "str"
   ]
  },
  "activityTrainingLoad": {
-  "gefuellt": 90,
+  "gefuellt": 91,
   "typen": [
    "float"
   ]
  },
  "activityType": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "dict"
   ]
  },
  "activityUUID": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "str"
   ]
  },
  "aerobicTrainingEffect": {
-  "gefuellt": 373,
+  "gefuellt": 374,
   "typen": [
    "float"
   ]
  },
  "aerobicTrainingEffectMessage": {
-  "gefuellt": 373,
+  "gefuellt": 374,
   "typen": [
    "str"
   ]
  },
  "anaerobicTrainingEffect": {
-  "gefuellt": 373,
+  "gefuellt": 374,
   "typen": [
    "float"
   ]
  },
  "anaerobicTrainingEffectMessage": {
-  "gefuellt": 373,
+  "gefuellt": 374,
   "typen": [
    "str"
   ]
  },
  "autoCalcCalories": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "bool"
   ]
@@ -72,7 +72,7 @@
   ]
  },
  "averageHR": {
-  "gefuellt": 528,
+  "gefuellt": 529,
   "typen": [
    "float"
   ]
@@ -84,7 +84,7 @@
   ]
  },
  "averageSpeed": {
-  "gefuellt": 548,
+  "gefuellt": 549,
   "typen": [
    "float"
   ]
@@ -102,7 +102,7 @@
   ]
  },
  "avgElevation": {
-  "gefuellt": 198,
+  "gefuellt": 199,
   "typen": [
    "float"
   ]
@@ -150,7 +150,7 @@
   ]
  },
  "beginTimestamp": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "int"
   ]
@@ -162,13 +162,13 @@
   ]
  },
  "calories": {
-  "gefuellt": 548,
+  "gefuellt": 549,
   "typen": [
    "float"
   ]
  },
  "decoDive": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "bool"
   ]
@@ -180,61 +180,61 @@
   ]
  },
  "distance": {
-  "gefuellt": 548,
+  "gefuellt": 549,
   "typen": [
    "float"
   ]
  },
  "duration": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "float"
   ]
  },
  "elapsedDuration": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "float"
   ]
  },
  "elevationCorrected": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "bool"
   ]
  },
  "elevationGain": {
-  "gefuellt": 525,
+  "gefuellt": 526,
   "typen": [
    "float"
   ]
  },
  "elevationLoss": {
-  "gefuellt": 524,
+  "gefuellt": 525,
   "typen": [
    "float"
   ]
  },
  "endLatitude": {
-  "gefuellt": 530,
+  "gefuellt": 531,
   "typen": [
    "float"
   ]
  },
  "endLongitude": {
-  "gefuellt": 530,
+  "gefuellt": 531,
   "typen": [
    "float"
   ]
  },
  "endTimeGMT": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "str"
   ]
  },
  "eventType": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "dict"
   ]
@@ -282,49 +282,49 @@
   ]
  },
  "favorite": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "bool"
   ]
  },
  "hasImages": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "bool"
   ]
  },
  "hasVideo": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "bool"
   ]
  },
  "hrTimeInZone_1": {
-  "gefuellt": 373,
+  "gefuellt": 374,
   "typen": [
    "float"
   ]
  },
  "hrTimeInZone_2": {
-  "gefuellt": 373,
+  "gefuellt": 374,
   "typen": [
    "float"
   ]
  },
  "hrTimeInZone_3": {
-  "gefuellt": 373,
+  "gefuellt": 374,
   "typen": [
    "float"
   ]
  },
  "hrTimeInZone_4": {
-  "gefuellt": 373,
+  "gefuellt": 374,
   "typen": [
    "float"
   ]
  },
  "hrTimeInZone_5": {
-  "gefuellt": 373,
+  "gefuellt": 374,
   "typen": [
    "float"
   ]
@@ -336,43 +336,43 @@
   ]
  },
  "isAutoCalcCalories": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "bool"
   ]
  },
  "isDecoDive": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "bool"
   ]
  },
  "isElevationCorrected": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "bool"
   ]
  },
  "isFavorite": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "bool"
   ]
  },
  "isManualActivity": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "bool"
   ]
  },
  "isPR": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "bool"
   ]
  },
  "isParent": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "bool"
   ]
@@ -390,25 +390,25 @@
   ]
  },
  "lapCount": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "int"
   ]
  },
  "locationName": {
-  "gefuellt": 530,
+  "gefuellt": 531,
   "typen": [
    "str"
   ]
  },
  "manualActivity": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "bool"
   ]
  },
  "manufacturer": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "str"
   ]
@@ -522,7 +522,7 @@
   ]
  },
  "maxElevation": {
-  "gefuellt": 530,
+  "gefuellt": 531,
   "typen": [
    "float"
   ]
@@ -534,7 +534,7 @@
   ]
  },
  "maxHR": {
-  "gefuellt": 528,
+  "gefuellt": 529,
   "typen": [
    "float"
   ]
@@ -558,7 +558,7 @@
   ]
  },
  "maxSpeed": {
-  "gefuellt": 538,
+  "gefuellt": 539,
   "typen": [
    "float"
   ]
@@ -576,37 +576,37 @@
   ]
  },
  "maxTemperature": {
-  "gefuellt": 376,
+  "gefuellt": 377,
   "typen": [
    "float"
   ]
  },
  "maxVerticalSpeed": {
-  "gefuellt": 530,
+  "gefuellt": 531,
   "typen": [
    "float"
   ]
  },
  "minActivityLapDuration": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "float"
   ]
  },
  "minElevation": {
-  "gefuellt": 530,
+  "gefuellt": 531,
   "typen": [
    "float"
   ]
  },
  "minTemperature": {
-  "gefuellt": 376,
+  "gefuellt": 377,
   "typen": [
    "float"
   ]
  },
  "movingDuration": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "float"
   ]
@@ -618,7 +618,7 @@
   ]
  },
  "parent": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "bool"
   ]
@@ -666,19 +666,19 @@
   ]
  },
  "pr": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "bool"
   ]
  },
  "privacy": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "dict"
   ]
  },
  "qualifyingDive": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "bool"
   ]
@@ -690,13 +690,13 @@
   ]
  },
  "splitSummaries": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "list"
   ]
  },
  "sportTypeId": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "int"
   ]
@@ -708,13 +708,13 @@
   ]
  },
  "startTimeGMT": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "str"
   ]
  },
  "startTimeLocal": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "str"
   ]
@@ -732,7 +732,7 @@
   ]
  },
  "summarizedDiveInfo": {
-  "gefuellt": 549,
+  "gefuellt": 550,
   "typen": [
    "dict"
   ]
@@ -756,7 +756,7 @@
   ]
  },
  "trainingEffectLabel": {
-  "gefuellt": 90,
+  "gefuellt": 91,
   "typen": [
    "str"
   ]
