@@ -1,7 +1,8 @@
 {
-  // Cloudflare veroeffentlicht nur den Ordner /docs (die gebaute index.html).
-  "name": "training-os",
+  // Der Name muss genau so heissen wie der Worker in Cloudflare.
+  "name": "garmin-training-dashboard",
   "compatibility_date": "2026-12-01",
+  // Cloudflare veroeffentlicht nur den Ordner /docs (die gebaute index.html).
   "assets": { "directory": "./docs" },
   "workers_dev": true,
   // Keine Vorschau-Adressen: sie waeren sonst neben der geschuetzten Seite erreichbar.
